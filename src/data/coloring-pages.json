@@ -1,5 +1,35 @@
 [
   {
+    "slug": "ladybug-flower-field-coloring",
+    "title": "【無料ぬりえ】お花畑で遊ぶパタパタてんとう虫さん",
+    "description": "色とりどりのお花畑で楽しそうに遊ぶ、かわいいパタパタてんとう虫さんのぬりえです。小さなお子様でも楽しく塗れる、シンプルな線画イラスト。",
+    "category": "動物・生き物",
+    "tags": [
+      "てんとう虫",
+      "お花畑",
+      "春",
+      "無料ぬりえ",
+      "幼児向け"
+    ],
+    "prompt": "children coloring book sketch, clean thick outlines, bold black line-art, cute happy ladybug with big round eyes, gently flapping wings, playing among simplified large flowers such as daisies and tulips, in a sunny flower field, pure white background, no shading, no gray fills, zero gradients, thick borders, highly simplified for toddlers, SVG vector look, beautiful ink lines --ar 3:4",
+    "article": "### こんにちは！お花畑のてんとう虫さんと遊ぼう！\n\nポカポカお花畑に、かわいい「パタパタてんとう虫」さんがやってきたよ！\n赤くてまるい体に黒い水玉模様がチャームポイントのてんとう虫さん。ちっちゃな羽で、お花のまわりを元気いっぱいに飛び回っているよ。どんなお花に囲まれて、何をしているのかな？\n\nさあ、クレヨンや色鉛筆を手に取って、てんとう虫さんをかわいく塗ってあげよう！体は赤色かな？好きな色でもいいんだよ！お花の色も、赤、黄、ピンク、青、紫…と、自由に想像力を働かせて、世界で一番きれいなお花畑を作ってね。黒い水玉模様も忘れずに！\nぬりえをしながら、てんとう虫さんがお花の上で遊んでいる姿を想像してみて。きっともっと楽しくなるはずだよ！\n\n#### 保護者の皆様へ：ぬりえで育む学びと成長\n\nこの「お花畑のてんとう虫」ぬりえは、お子様の指先の巧緻性（こうちせい）を高め、色彩感覚を養うのに最適です。シンプルな線画なので、小さなお子様でも集中して楽しめます。\n\nぬりえは、集中力や創造力を育むだけでなく、てんとう虫やお花といった自然への興味を引き出し、学びのきっかけにもなります。\nぜひ、お子様との会話を楽しみながら、親子のコミュニケーションを深めてください。完成した作品は、お子様の成長の証として大切に飾ってあげてくださいね。",
+    "seo": {
+      "h1": "【無料ダウンロード】お花畑で遊ぶかわいい「てんとう虫」ぬりえ（子供・幼児向け）",
+      "metaDescription": "無料でダウンロードできる、お花畑のてんとう虫さんのぬりえです。お子様の集中力や色彩感覚を育む知育教材として最適。かわいいてんとう虫と一緒に春を感じよう！",
+      "keywords": [
+        "ぬりえ 無料",
+        "子供 ぬりえ",
+        "かんたん ぬりえ",
+        "てんとう虫 ぬりえ",
+        "お花 ぬりえ"
+      ]
+    },
+    "image": "/coloring-pages/ladybug-flower-field-coloring.svg",
+    "imageType": "svg",
+    "createdAt": "2026-12-01T00:33:14.042Z",
+    "id": "349"
+  },
+  {
     "slug": "colorful-coral-reef-fish",
     "title": "きらきらサンゴの海！なかよしお魚さんのぬりえ",
     "description": "海の底には、カラフルなサンゴ礁と、たくさんの可愛いお魚さんたちが住んでいるよ！鮮やかな色で、自分だけの素敵な海の世界を描いてみよう。",
