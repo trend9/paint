@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <!-- Background -->
+  <rect width="800" height="1000" fill="white" />
+
+  <g id="scene" stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="white">
+    
+    <!-- Ground / Hills -->
+    <path d="M 0 850 Q 200 800 450 850 T 800 830 L 800 1000 L 0 1000 Z" />
+    <path d="M 100 900 Q 250 870 350 920" />
+    <path d="M 550 880 Q 680 850 750 910" />
+
+    <!-- Whimsical Mushroom House -->
+    <g id="mushroom-house">
+      <!-- House Stem/Cap base -->
+      <path d="M 250 600 Q 250 480 320 450 L 480 450 Q 550 480 550 600 Z" />
+      
+      <!-- Stem/Body -->
+      <path d="M 290 600 L 290 870 Q 400 890 510 870 L 510 600 Z" />
+
+      <!-- Wooden Door -->
+      <path d="M 360 870 L 360 740 Q 400 700 440 740 L 440 870 Z" />
+      <circle cx="420" cy="810" r="8" />
+
+      <!-- Round Window Left -->
+      <circle cx="330" cy="650" r="30" />
+      <path d="M 330 620 L 330 680" />
+      <path d="M 300 650 L 360 650" />
+
+      <!-- Round Window Right -->
+      <circle cx="470" cy="650" r="30" />
+      <path d="M 470 620 L 470 680" />
+      <path d="M 440 650 L 500 650" />
+
+      <!-- Mushroom Spots (Cap decoration) -->
+      <circle cx="330" cy="500" r="25" />
+      <circle cx="470" cy="500" r="20" />
+      <circle cx="400" cy="540" r="35" />
+      <circle cx="280" cy="560" r="18" />
+      <circle cx="520" cy="560" r="22" />
+    </g>
+
+    <!-- Cute Tiny Fairy -->
+    <g id="fairy" transform="translate(100, 30)">
+      <!-- Left Wing -->
+      <path d="M 350 630 Q 240 600 270 530 Q 300 480 360 560 Z" />
+      <path d="M 330 660 Q 230 680 260 740 Q 290 790 350 720 Z" />
+
+      <!-- Right Wing -->
+      <path d="M 450 630 Q 560 600 530 530 Q 500 480 440 560 Z" />
+      <path d="M 470 660 Q 570 680 540 740 Q 510 790 450 720 Z" />
+
+      <!-- Fairy Body/Dress -->
+      <path d="M 360 630 Q 400 600 440 630 L 460 750 Q 400 780 340 750 Z" />
+
+      <!-- Fairy Head -->
+      <circle cx="400" cy="570" r="45" />
+
+      <!-- Cute Hair -->
+      <path d="M 355 550 Q 330 590 355 615" />
+      <path d="M 445 550 Q 470 590 445 615" />
+      <path d="M 370 535 Q 400 515 430 535" />
+
+      <!-- Cute Face -->
+      <circle cx="385" cy="565" r="5" fill="black" />
+      <circle cx="415" cy="565" r="5" fill="black" />
+      <path d="M 390 585 Q 400 595 410 585" />
+      <!-- Rosy Cheeks -->
+      <circle cx="375" cy="578" r="8" />
+      <circle cx="425" cy="578" r="8" />
+
+      <!-- Arms -->
+      <path d="M 360 650 Q 320 670 330 710" />
+      <path d="M 440 650 Q 480 670 470 710" />
+
+      <!-- Magic Wand -->
+      <path d="M 475 720 L 515 680" stroke-width="3" />
+      <polygon points="515,660 525,680 545,685 530,700 535,720 515,710 495,720 500,700 485,685 505,680" />
+
+      <!-- Wand Sparkles -->
+      <circle cx="555" cy="660" r="4" />
+      <circle cx="525" cy="635" r="3" />
+    </g>
+
+    <!-- Foreground Details (Magical Forest Elements) -->
+    <!-- Small mushrooms foreground left -->
+    <g id="small-shrooms-left" transform="translate(100, 750)">
+      <path d="M 50 150 Q 50 100 80 80 L 120 80 Q 150 100 150 150 Z" />
+      <path d="M 70 150 L 70 220 Q 100 230 130 220 L 130 150 Z" />
+      <circle cx="100" cy="110" r="10" />
+      
+      <!-- Tiny second shroom -->
+      <path d="M 140 180 Q 140 140 160 130 L 190 130 Q 210 140 210 180 Z" />
+      <path d="M 160 180 L 160 230 Q 175 235 190 230 L 190 180 Z" />
+      <circle cx="175" cy="155" r="6" />
+    </g>
+
+    <!-- Small flowers foreground right -->
+    <g id="flowers-right" transform="translate(580, 780)">
+      <!-- Flower 1 -->
+      <path d="M 50 120 L 50 200" />
+      <circle cx="50" cy="100" r="15" />
+      <circle cx="30" cy="100" r="12" />
+      <circle cx="70" cy="100" r="12" />
+      <circle cx="50" cy="80" r="12" />
+      <circle cx="50" cy="120" r="12" />
+      <circle cx="50" cy="100" r="8" />
+
+      <!-- Flower 2 -->
+      <path d="M 120 140 L 120 210" />
+      <circle cx="120" cy="120" r="12" />
+      <circle cx="102" cy="120" r="10" />
+      <circle cx="138" cy="120" r="10" />
+      <circle cx="120" cy="102" r="10" />
+      <circle cx="120" cy="138" r="10" />
+      <circle cx="120" cy="120" r="6" />
+    </g>
+
+    <!-- Grass Tufts -->
+    <path d="M 30 900 Q 40 870 50 900" />
+    <path d="M 45 895 Q 55 865 65 900" />
+    
+    <path d="M 720 890 Q 730 860 740 895" />
+    <path d="M 735 890 Q 745 865 755 895" />
+
+    <!-- Cute Bush / Foliage left -->
+    <path d="M 0 780 Q 20 730 60 750 Q 90 710 130 750 Q 170 720 200 770 L 200 860 L 0 860 Z" />
+
+    <!-- Little Friendly Snail on the mushroom house -->
+    <g id="snail" transform="translate(480, 830)">
+      <!-- Snail Shell -->
+      <circle cx="30" cy="25" r="22" />
+      <path d="M 30 13 A 12 12 0 0 1 42 25 A 6 6 0 0 1 36 31 A 2 2 0 0 1 34 29" />
+      <!-- Snail Body -->
+      <path d="M 10 40 Q 5 45 15 48 L 55 48 Q 65 48 60 40 Q 55 35 45 35 L 15 35 Z" />
+      <!-- Antennas -->
+      <path d="M 50 35 Q 55 25 58 20" />
+      <path d="M 54 35 Q 62 27 66 23" />
+      <circle cx="59" cy="18" r="3" />
+      <circle cx="67" cy="21" r="3" />
+      <!-- Smile -->
+      <path d="M 50 40 Q 53 43 56 40" stroke-width="2" />
+    </g>
+
+    <!-- Sky Elements (Simple Clouds and Stars for Toddlers) -->
+    <g id="sky-elements">
+      <!-- Cloud Top Left -->
+      <path d="M 80 150 Q 80 120 110 120 Q 130 100 160 120 Q 190 110 200 140 Q 220 150 210 180 Q 80 190 80 150 Z" />
+
+      <!-- Cloud Top Right -->
+      <path d="M 580 100 Q 580 75 605 75 Q 620 55 645 75 Q 670 65 680 90 Q 700 100 690 125 Q 580 135 580 100 Z" />
+
+      <!-- Simple Sun -->
+      <circle cx="700" cy="250" r="50" />
+      <path d="M 700 170 L 700 150" />
+      <path d="M 700 330 L 700 350" />
+      <path d="M 620 250 L 600 250" />
+      <path d="M 780 250 L 800 250" />
+      <path d="M 645 195 L 630 180" />
+      <path d="M 755 305 L 770 320" />
+      <path d="M 645 305 L 630 320" />
+      <path d="M 755 195 L 770 180" />
+
+      <!-- Simple Star 1 -->
+      <path d="M 150 320 L 158 340 L 180 342 L 162 355 L 168 375 L 150 362 L 132 375 L 138 355 L 120 342 L 142 340 Z" transform="scale(0.6) translate(100, 150)" />
+
+      <!-- Simple Star 2 -->
+      <path d="M 150 320 L 158 340 L 180 342 L 162 355 L 168 375 L 150 362 L 132 375 L 138 355 L 120 342 L 142 340 Z" transform="scale(0.4) translate(950, 400)" />
+    </g>
+
+  </g>
+</svg>
