@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <defs>
+    <style>
+      .outline {
+        stroke: black;
+        stroke-width: 5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: white;
+      }
+      .outline-none {
+        stroke: black;
+        stroke-width: 5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+    </style>
+  </defs>
+
+  <!-- Pure White Background -->
+  <rect width="800" height="1000" fill="white" />
+
+  <!-- BACKGROUND STARS -->
+  <g class="outline">
+    <!-- Star Top Left -->
+    <path d="M 150,150 Q 165,185 200,190 Q 165,195 150,230 Q 135,195 100,190 Q 135,185 150,150 Z" />
+    <!-- Star Top Right -->
+    <path d="M 680,120 Q 690,145 720,150 Q 690,155 680,180 Q 670,155 640,150 Q 670,145 680,120 Z" />
+    <!-- Star Mid Right -->
+    <path d="M 650,450 Q 660,470 685,475 Q 660,480 650,505 Q 640,480 615,475 Q 640,470 650,450 Z" />
+    <!-- Star Bottom Left -->
+    <path d="M 130,750 Q 142,775 170,780 Q 142,785 130,810 Q 118,785 90,780 Q 118,775 130,750 Z" />
+  </g>
+
+  <!-- FLUFFY CLOUD BASE -->
+  <g class="outline">
+    <path d="M 180,750 
+             C 140,750 120,700 150,660 
+             C 120,600 180,550 240,580 
+             C 280,520 380,520 420,580 
+             C 480,540 560,600 530,670 
+             C 580,710 560,770 510,770 
+             L 180,770 Z" />
+  </g>
+
+  <!-- CUPCAKES -->
+  <!-- Left Cupcake -->
+  <g class="outline">
+    <path d="M 150,700 L 175,760 C 200,763 200,763 225,760 L 250,700 Z" />
+    <!-- Frosting swirl left -->
+    <path d="M 140,700 C 130,680 160,650 180,680 C 200,640 240,660 230,700 Z" />
+    <!-- Cherry left -->
+    <circle cx="185" cy="635" r="15" />
+    <path class="outline-none" d="M 185,620 C 195,605 200,600 205,590" />
+  </g>
+
+  <!-- Right Cupcake -->
+  <g class="outline">
+    <path d="M 550,680 L 570,740 C 590,743 590,743 610,740 L 630,680 Z" />
+    <!-- Frosting swirl right -->
+    <path d="M 540,680 C 530,660 560,630 580,660 C 600,620 640,640 630,680 Z" />
+    <!-- Cherry right -->
+    <circle cx="585" cy="615" r="15" />
+    <path class="outline-none" d="M 585,600 C 595,585 600,580 605,570" />
+  </g>
+
+
+  <!-- UNICORN -->
+  <g id="unicorn">
+    
+    <!-- Unicorn Body & Legs (Sitting on cloud) -->
+    <g class="outline">
+      <!-- Back body / rump -->
+      <path d="M 280,560 C 240,500 280,400 350,400 C 320,480 340,540 380,570" />
+      <!-- Front legs / chest sitting down -->
+      <path d="M 450,420 C 490,440 510,500 480,570 L 320,570" />
+    </g>
+
+    <!-- Unicorn Head & Neck -->
+    <g class="outline">
+      <!-- Neck -->
+      <path d="M 350,430 C 340,350 370,280 430,260 C 450,300 460,350 450,420" />
+      <!-- Head / Snout -->
+      <path d="M 430,260 C 500,250 540,290 530,340 C 510,360 480,340 450,350" />
+      <!-- Cute Closed Happy Eye (Arc with lashes) -->
+      <path class="outline-none" d="M 460,290 Q 475,310 490,295" />
+      <path class="outline-none" d="M 468,304 L 465,315" />
+      <path class="outline-none" d="M 478,310 L 478,322" />
+      <path class="outline-none" d="M 488,303 L 493,313" />
+      <!-- Rosy Cheeks -->
+      <ellipse cx="505" cy="325" rx="15" ry="10" />
+      <!-- Smiling mouth eating a sweet/donut -->
+      <path class="outline-none" d="M 510,340 Q 520,355 530,345" />
+    </g>
+
+    <!-- Sweet / Donut held in mouth -->
+    <g class="outline">
+      <ellipse cx="535" cy="355" rx="25" ry="18" />
+      <ellipse cx="535" cy="355" rx="8" ry="6" />
+      <!-- Sprinkle lines on donut -->
+      <line x1="518" y1="348" x2="522" y2="352" />
+      <line x1="548" y1="360" x2="552" y2="364" />
+      <line x1="525" y1="362" x2="530" y2="358" />
+    </g>
+
+    <!-- Unicorn Ears -->
+    <g class="outline">
+      <!-- Back Ear -->
+      <path d="M 400,265 C 390,220 410,200 425,210 C 435,225 430,250 415,260 Z" />
+      <!-- Front Ear -->
+      <path d="M 435,255 C 435,200 460,190 475,205 C 480,225 465,250 450,260 Z" />
+      <!-- Inner ear details -->
+      <path class="outline-none" d="M 445,235 C 450,220 460,215 465,225 C 465,235 455,245 450,245 Z" />
+    </g>
+
+    <!-- Unicorn Horn -->
+    <g class="outline">
+      <path d="M 455,220 C 460,170 480,120 500,90 C 490,130 475,170 465,210 Z" />
+      <!-- Horn spiral stripes -->
+      <path class="outline-none" d="M 463,190 Q 480,185 490,175" />
+      <path class="outline-none" d="M 468,160 Q 482,152 493,142" />
+      <path class="outline-none" d="M 477,130 Q 487,122 497,112" />
+    </g>
+
+    <!-- Unicorn Mane (Flowing fluffy hair) -->
+    <g class="outline">
+      <path d="M 370,270 C 330,280 320,320 350,340 C 330,360 330,400 370,420 C 340,440 350,480 390,490" />
+      <path d="M 410,255 C 370,240 350,270 380,290" />
+    </g>
+
+    <!-- Unicorn Tail -->
+    <g class="outline">
+      <path d="M 260,450 C 200,430 170,480 200,520 C 150,530 150,580 210,600 C 180,630 210,670 260,630" />
+    </g>
+
+  </g>
+
+  <!-- FLOATING CANDIES & HEARTS -->
+  <!-- Small Candy Top Left -->
+  <g class="outline">
+    <circle cx="250" cy="220" r="15" />
+    <path d="M 230,210 L 210,200 L 210,230 L 230,220 Z" />
+    <path d="M 270,210 L 290,200 L 290,230 L 270,220 Z" />
+  </g>
+
+  <!-- Small Heart Right -->
+  <g class="outline">
+    <path d="M 630,240 
+             C 610,210 570,240 600,270 
+             L 630,300 
+             L 660,270 
+             C 690,240 650,210 630,240 Z" />
+  </g>
+
+  <!-- Small Star Near Mouth -->
+  <g class="outline">
+    <path d="M 430,380 Q 438,400 460,405 Q 438,410 430,430 Q 422,410 400,405 Q 422,400 430,380 Z" />
+  </g>
+
+</svg>
