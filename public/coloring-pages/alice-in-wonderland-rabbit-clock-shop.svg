@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1333" width="1000" height="1333">
+  <!-- 
+    Children's Coloring Book: Anthropomorphic Rabbit in a Clock Shop
+    Requirements:
+    - Pure white background, no shading/gradients/gray fills.
+    - Clean, thick black outlines (stroke="black" stroke-width="4" or "5").
+    - Toddler-friendly, cute, simple shapes.
+    - No text.
+    - SVG-only output.
+  -->
+
+  <style>
+    .outline {
+      stroke: black;
+      stroke-width: 5;
+      fill: white;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .thick-line {
+      stroke: black;
+      stroke-width: 5;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .thin-line {
+      stroke: black;
+      stroke-width: 3;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+  </style>
+
+  <!-- Background Layer -->
+  <rect width="1000" height="1333" fill="white" />
+
+  <!-- Outer Border Frame -->
+  <rect x="40" y="40" width="920" height="1253" rx="30" class="thick-line" stroke-width="8" />
+
+  <!-- ================= BACKGROUND & SHOP ENVIRONMENT ================= -->
+  <g id="shop-background">
+    <!-- Wooden Floor Line -->
+    <path d="M 40 1150 L 960 1150" class="thick-line" />
+    
+    <!-- Shelf Top Left -->
+    <path d="M 40 450 L 300 450 L 300 470 L 40 470 Z" class="outline" />
+    <!-- Shelf Bottom Left -->
+    <path d="M 40 750 L 260 750 L 260 770 L 40 770 Z" class="outline" />
+    
+    <!-- Shelf Top Right -->
+    <path d="M 700 420 L 960 420 L 960 440 L 700 440 Z" class="outline" />
+    <!-- Shelf Bottom Right -->
+    <path d="M 740 720 L 960 720 L 960 740 L 740 740 Z" class="outline" />
+
+    <!-- Hanging Wall Clock 1 (Top Left) -->
+    <circle cx="150" cy="250" r="70" class="outline" />
+    <circle cx="150" cy="250" r="10" class="outline" />
+    <path d="M 150 160 L 150 180" class="thick-line" />
+    <path d="M 150 250 L 180 230" class="thick-line" />
+    <path d="M 150 250 L 140 210" class="thick-line" />
+    <!-- Pendulum -->
+    <path d="M 150 320 L 150 380" class="thick-line" />
+    <circle cx="150" cy="395" r="18" class="outline" />
+
+    <!-- Hanging Cuckoo Clock (Top Right) -->
+    <g id="cuckoo-clock">
+      <path d="M 800 180 L 850 130 L 900 180 L 900 320 L 800 320 Z" class="outline" />
+      <circle cx="850" cy="240" r="40" class="outline" />
+      <circle cx="850" cy="240" r="5" class="outline" />
+      <path d="M 850 240 L 870 230" class="thin-line" />
+      <circle cx="850" cy="170" r="15" class="outline" /> <!-- little bird door -->
+      <path d="M 850 320 L 850 370" class="thick-line" />
+      <circle cx="850" cy="385" r="12" class="outline" />
+    </g>
+
+    <!-- Shelf Clock 1 (Left Shelf) -->
+    <rect x="80" y="370" width="80" height="80" rx="15" class="outline" />
+    <circle cx="120" cy="410" r="25" class="outline" />
+    <circle cx="120" cy="410" r="3" class="outline" />
+    <path d="M 120 410 L 130 400" class="thin-line" />
+    <!-- Little feet for clock -->
+    <circle cx="95" cy="455" r="6" class="outline" />
+    <circle cx="145" cy="455" r="6" class="outline" />
+
+    <!-- Shelf Clock 2 (Right Shelf top) -->
+    <path d="M 780 320 L 840 320 L 860 420 L 760 420 Z" class="outline" />
+    <circle cx="810" cy="370" r="25" class="outline" />
+    <circle cx="810" cy="370" r="3" class="outline" />
+    <path d="M 810 370 L 820 360" class="thin-line" />
+
+    <!-- Stack of Gears on Shelf -->
+    <g id="gear-stack">
+      <circle cx="200" cy="430" r="20" class="outline" />
+      <circle cx="200" cy="430" r="8" class="outline" />
+      <circle cx="230" cy="440" r="15" class="outline" />
+      <circle cx="230" cy="440" r="5" class="outline" />
+      <circle cx="215" cy="410" r="12" class="outline" />
+    </g>
+
+    <!-- Grandfather Clock (Background Right) -->
+    <g id="grandfather-clock">
+      <rect x="620" y="500" width="120" height="650" rx="10" class="outline" />
+      <!-- Hood -->
+      <path d="M 610 500 L 680 430 L 750 500 Z" class="outline" />
+      <circle cx="680" cy="560" r="35" class="outline" />
+      <circle cx="680" cy="560" r="4" class="outline" />
+      <path d="M 680 560 L 700 550" class="thin-line" />
+      <!-- Glass door window for pendulum -->
+      <rect x="645" y="620" width="70" height="480" rx="20" class="outline" />
+      <!-- Pendulum inside -->
+      <path d="M 680 640 L 680 950" class="thick-line" />
+      <circle cx="680" cy="970" r="30" class="outline" />
+    </g>
+
+    <!-- Table / Counter -->
+    <g id="counter">
+      <path d="M 150 950 L 550 950 L 580 1150 L 120 1150 Z" class="outline" />
+      <!-- Counter Drawer Knob -->
+      <circle cx="350" cy="1020" r="12" class="outline" />
+      <!-- Gears on Counter -->
+      <circle cx="200" cy="930" r="25" class="outline" />
+      <circle cx="200" cy="930" r="8" class="outline" />
+      <rect x="235" y="910" width="30" height="40" rx="5" class="outline" /> <!-- small tool box -->
+      <path d="M 235 930 L 265 930" class="thin-line" />
+    </g>
+  </g>
+
+  <!-- ================= ANTHROPOMORPHIC RABBIT ================= -->
+  <g id="cute-rabbit">
+    <!-- Rabbit Body & Waistcoat -->
+    <!-- Head Position: Center ~500, Y ~400 -->
+    
+    <!-- Long Cute Ears -->
+    <!-- Left Ear -->
+    <path d="M 430 310 C 390 150 340 120 370 100 C 400 80 450 180 470 280 Z" class="outline" />
+    <path d="M 425 250 C 405 180 375 140 385 135 C 395 130 425 180 445 250" class="thin-line" /> <!-- Inner ear -->
+
+    <!-- Right Ear (Floppy/Cute angle) -->
+    <path d="M 540 310 C 580 160 630 140 650 165 C 670 190 610 250 565 310 Z" class="outline" />
+    <path d="M 555 260 C 585 190 615 175 625 185 C 635 195 600 240 575 285" class="thin-line" /> <!-- Inner ear -->
+
+    <!-- Head Outline (Round & Chubby) -->
+    <circle cx="500" cy="380" r="95" class="outline" />
+
+    <!-- Cute Cheeks & Face Features -->
+    <!-- Eyes (Big, friendly cartoon eyes with highlights) -->
+    <circle cx="465" cy="370" r="16" class="outline" fill="black" />
+    <circle cx="460" cy="364" r="5" fill="white" />
+    <circle cx="535" cy="370" r="16" class="outline" fill="black" />
+    <circle cx="530" cy="364" r="5" fill="white" />
+
+    <!-- Cute Little Nose & Mouth -->
+    <path d="M 492 395 C 492 390 508 390 508 395 C 508 402 492 402 492 395 Z" class="outline" fill="black" />
+    <path d="M 500 402 L 500 415" class="thick-line" />
+    <path d="M 480 420 C 490 430 500 430 500 420 C 500 430 510 430 520 420" class="thin-line" /> <!-- Smile W-shape split -->
+
+    <!-- Whiskers -->
+    <path d="M 430 395 L 390 390" class="thin-line" />
+    <path d="M 430 410 L 390 415" class="thin-line" />
+    <path d="M 570 395 L 610 390" class="thin-line" />
+    <path d="M 570 410 L 610 415" class="thin-line" />
+
+    <!-- Collar / Neck -->
+    <path d="M 470 470 L 530 470 L 520 500 L 480 500 Z" class="outline" /> <!-- Shirt collar / bow tie space -->
+    <circle cx="500" cy="485" r="8" class="outline" /> <!-- Little bow tie center -->
+    <path d="M 480 480 L 460 495 L 480 500 Z" class="outline" />
+    <path d="M 520 480 L 540 495 L 520 500 Z" class="outline" />
+
+    <!-- Waistcoat / Vest -->
+    <path d="M 430 490 C 410 520 380 650 390 730 L 440 730 L 450 600 L 550 600 L 560 730 L 610 730 C 620 650 590 520 570 490 Z" class="outline" />
+
+    <!-- Waistcoat Buttons -->
+    <circle cx="500" cy="550" r="8" class="outline" />
+    <circle cx="500" cy="590" r="8" class="outline" />
+    <circle cx="500" cy="630" r="8" class="outline" />
+    <circle cx="500" cy="670" r="8" class="outline" />
+
+    <!-- Vest Pockets -->
+    <path d="M 425 680 L 455 680 L 455 700 L 425 700 Z" class="outline" />
+    <path d="M 545 680 L 575 680 L 575 700 L 545 700 Z" class="outline" />
+    <!-- Pocket Watch Chain coming from pocket -->
+    <path d="M 440 680 C 460 720 480 720 500 670" class="thin-line" stroke-dasharray="6,4" />
+
+    <!-- Arms & Hands -->
+    <!-- Left Arm (Holding a tool/screwdriver or gear) -->
+    <path d="M 410 520 C 370 540 330 580 360 620 C 380 640 410 600 430 570" class="outline" />
+    <!-- Right Arm (Raised playfully or holding something) -->
+    <path d="M 590 520 C 630 540 660 580 630 610 C 610 630 580 590 560 570" class="outline" />
+
+    <!-- Cute Paws/Hands holding a pocket watch -->
+    <!-- Pocket watch held in hands in front -->
+    <g id="pocket-watch-held">
+      <circle cx="500" cy="740" r="45" class="outline" />
+      <path d="M 500 695 L 500 680" class="thick-line" />
+      <circle cx="500" cy="670" r="8" class="outline" />
+      <circle cx="500" cy="740" r="4" class="outline" />
+      <path d="M 500 740 L 520 730" class="thin-line" />
+      <path d="M 500 740 L 490 715" class="thin-line" />
+    </g>
+
+    <!-- Lower Body / Pants / Sitting Position behind counter -->
+    <!-- Legs are behind the counter, but let's draw fluffy rabbit feet at the bottom or keep obscured by the counter -->
+  </g>
+
+  <!-- ================= PROPS ON COUNTER NEAR RABBIT ================= -->
+  <!-- Magnifying Glass for clock repair -->
+  <g id="magnifying-glass">
+    <circle cx="320" cy="850" r="35" class="outline" />
+    <circle cx="320" cy="850" r="28" class="thin-line" />
+    <path d="M 345 875 L 390 920" class="thick-line" />
+    <path d="M 355 865 L 400 910" class="thick-line" />
+    <path d="M 390 920 C 400 930 405 920 395 910 Z" class="outline" /> <!-- Handle end -->
+  </g>
+
+  <!-- Little Gear on Table -->
+  <g id="table-gear">
+    <circle cx="450" cy="880" r="25" class="outline" />
+    <circle cx="450" cy="880" r="10" class="outline" />
+    <!-- Gear teeth representation simplified -->
+    <path d="M 450 850 L 450 855" class="thick-line" />
+    <path d="M 450 905 L 450 910" class="thick-line" />
+    <path d="M 420 880 L 425 880" class="thick-line" />
+    <path d="M 475 880 L 480 880" class="thick-line" />
+    <path d="M 429 859 L 433 863" class="thick-line" />
+    <path d="M 467 897 L 471 901" class="thick-line" />
+    <path d="M 429 901 L 433 897" class="thick-line" />
+    <path d="M 467 863 L 471 859" class="thick-line" />
+  </g>
+
+  <!-- Screwdriver / Tool -->
+  <g id="screwdriver">
+    <path d="M 580 860 L 680 820" class="thick-line" />
+    <path d="M 580 850 L 560 860 L 560 870 L 580 880 Z" class="outline" /> <!-- handle -->
+    <path d="M 680 820 L 695 815 L 685 830 Z" class="outline" /> <!-- tip -->
+  </g>
+
+  <!-- ================= EXTRA WHIMSICAL ELEMENTS ================= -->
+  <!-- Floating/Hanging Pendulums or Spare Parts -->
+  <path d="M 300 150 L 300 220" class="thick-line" />
+  <circle cx="300" cy="235" r="15" class="outline" />
+
+  <path d="M 680 170 L 680 250" class="thick-line" />
+  <circle cx="680" cy="265" r="15" class="outline" />
+
+  <!-- A tiny mouse wearing a tiny hat sitting near the grandfather clock (adds extreme cuteness for kids) -->
+  <g id="cute-mouse">
+    <!-- Mouse body -->
+    <ellipse cx="580" cy="1110" rx="20" ry="25" class="outline" />
+    <!-- Mouse head -->
+    <circle cx="570" cy="1070" r="15" class="outline" />
+    <!-- Mouse ears -->
+    <circle cx="555" cy="1055" r="10" class="outline" />
+    <circle cx="585" cy="1050" r="10" class="outline" />
+    <!-- Mouse nose -->
+    <circle cx="563" cy="1075" r="3" class="outline" fill="black" />
+    <!-- Mouse tail -->
+    <path d="M 600 1120 C 630 1130 640 1100 660 1115" class="thin-line" />
+    <!-- Tiny Gear the mouse is holding -->
+    <circle cx="550" cy="1100" r="10" class="outline" />
+    <circle cx="550" cy="1100" r="4" class="outline" />
+  </g>
+
+  <!-- Little Stars / Sparkles for magical shop feel -->
+  <g id="sparkles">
+    <!-- Sparkle 1 near top left clock -->
+    <path d="M 80 180 L 90 190 L 80 200 L 70 190 Z" class="outline" />
+    <!-- Sparkle 2 near right ear -->
+    <path d="M 650 280 L 660 290 L 650 300 L 640 290 Z" class="outline" />
+    <!-- Sparkle 3 near counter -->
+    <path d="M 280 780 L 288 788 L 280 796 L 272 788 Z" class="outline" />
+  </g>
+
+</svg>
