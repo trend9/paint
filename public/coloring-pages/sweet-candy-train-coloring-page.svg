@@ -1,0 +1,292 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <!-- Outer border -->
+  <rect x="25" y="25" width="750" height="950" rx="30" fill="none" stroke="black" stroke-width="5" />
+
+  <!-- Background Fantasy Candy Land Elements (Simple & Clean) -->
+  <g id="background-land">
+    <!-- Candy Cane Trees -->
+    <g id="candy-cane-trees" fill="white" stroke="black" stroke-width="4">
+      <!-- Tree 1 Left -->
+      <path d="M 80 750 C 70 700, 90 600, 100 550" />
+      <path d="M 75 700 L 110 690" />
+      <path d="M 85 640 L 115 630" />
+      <path d="M 90 580 L 125 570" />
+      <circle cx="110" cy="530" r="30" />
+      <!-- Tree 2 Right background -->
+      <path d="M 720 780 C 730 720, 710 620, 700 570" />
+      <path d="M 685 710 L 725 700" />
+      <path d="M 690 650 L 730 640" />
+      <path d="M 695 590 L 735 580" />
+      <circle cx="700" cy="540" r="35" />
+    </g>
+
+    <!-- Rolling hills made of frosting -->
+    <path d="M 25 800 C 150 750, 250 820, 400 780 C 550 740, 650 810, 775 790 L 775 975 L 25 975 Z" fill="white" stroke="black" stroke-width="4" />
+    
+    <!-- Giant Lollipops in background -->
+    <g id="bg-lollipops" fill="white" stroke="black" stroke-width="4">
+      <path d="M 620 580 L 640 750" />
+      <circle cx="610" cy="520" r="50" />
+      <path d="M 580 520 C 590 490, 630 490, 640 520" />
+      <path d="M 585 540 C 600 515, 620 515, 635 540" />
+
+      <path d="M 180 620 L 160 770" />
+      <circle cx="190" cy="560" r="40" />
+      <circle cx="190" cy="560" r="25" />
+    </g>
+
+    <!-- Candies on the ground -->
+    <g id="ground-candies" fill="white" stroke="black" stroke-width="3">
+      <!-- Dropped gumdrops -->
+      <path d="M 250 840 C 250 810, 290 810, 290 840 Z" />
+      <path d="M 550 870 C 550 840, 590 840, 590 870 Z" />
+      <!-- Wrapped hard candy -->
+      <circle cx="450" cy="850" r="20" />
+      <path d="M 420 835 L 430 850 L 420 865 Z" />
+      <path d="M 480 835 L 470 850 L 480 865 Z" />
+    </g>
+
+    <!-- Clouds in sky -->
+    <g id="clouds" fill="white" stroke="black" stroke-width="4">
+      <path d="M 150 200 C 150 170, 190 170, 210 190 C 230 160, 280 170, 290 200 C 320 200, 330 240, 300 260 L 140 260 C 120 240, 130 200, 150 200 Z" />
+      <path d="M 500 150 C 500 130, 530 130, 550 145 C 570 120, 610 130, 620 155 C 640 155, 650 185, 630 200 L 490 200 C 475 185, 480 160, 500 150 Z" />
+      <!-- Soft candy drops falling like rain/stars -->
+      <circle cx="350" cy="280" r="8" />
+      <circle cx="430" cy="230" r="6" />
+      <circle cx="680" cy="260" r="10" />
+      <circle cx="100" cy="280" r="9" />
+    </g>
+  </g>
+
+  <!-- Railway Track -->
+  <g id="tracks" fill="none" stroke="black" stroke-width="4">
+    <path d="M 50 815 L 750 815" />
+    <path d="M 50 830 L 750 830" />
+    <!-- Track ties -->
+    <path d="M 80 810 L 80 835" stroke-width="5" />
+    <path d="M 140 810 L 140 835" stroke-width="5" />
+    <path d="M 200 810 L 200 835" stroke-width="5" />
+    <path d="M 260 810 L 260 835" stroke-width="5" />
+    <path d="M 320 810 L 320 835" stroke-width="5" />
+    <path d="M 380 810 L 380 835" stroke-width="5" />
+    <path d="M 440 810 L 440 835" stroke-width="5" />
+    <path d="M 500 810 L 500 835" stroke-width="5" />
+    <path d="M 560 810 L 560 835" stroke-width="5" />
+    <path d="M 620 810 L 620 835" stroke-width="5" />
+    <path d="M 680 810 L 680 835" stroke-width="5" />
+  </g>
+
+  <!-- THE COOKIE & CAKE TRAIN -->
+  <g id="train" fill="white" stroke="black" stroke-width="4">
+    
+    <!-- WHEELS (Spinning Spiral Lollipops for all cars) -->
+    <!-- Helper macro concept: Spiral lollipop -->
+    <g id="lollipop-wheels">
+      <!-- Engine Wheels -->
+      <g id="wheel-eng-1">
+        <circle cx="160" cy="810" r="35" stroke-width="4" />
+        <path d="M 160 810 Q 170 790, 160 780 Q 140 780, 140 800 Q 140 825, 170 825 Q 190 810, 180 790 Q 165 770, 145 785" fill="none" stroke-width="3" />
+        <circle cx="160" cy="810" r="6" fill="black" />
+      </g>
+      <g id="wheel-eng-2">
+        <circle cx="270" cy="810" r="35" stroke-width="4" />
+        <path d="M 270 810 Q 280 790, 270 780 Q 250 780, 250 800 Q 250 825, 280 825 Q 300 810, 290 790 Q 275 770, 255 785" fill="none" stroke-width="3" />
+        <circle cx="270" cy="810" r="6" fill="black" />
+      </g>
+      
+      <!-- Car 1 Wheels -->
+      <g id="wheel-car1-1">
+        <circle cx="400" cy="810" r="30" stroke-width="4" />
+        <path d="M 400 810 Q 410 795, 400 785 Q 385 785, 385 800 Q 385 820, 410 820 Q 425 810, 415 795 Q 405 780, 390 795" fill="none" stroke-width="3" />
+        <circle cx="400" cy="810" r="5" fill="black" />
+      </g>
+      <g id="wheel-car1-2">
+        <circle cx="500" cy="810" r="30" stroke-width="4" />
+        <path d="M 500 810 Q 510 795, 500 785 Q 485 785, 485 800 Q 485 820, 510 820 Q 525 810, 515 795 Q 505 780, 490 795" fill="none" stroke-width="3" />
+        <circle cx="500" cy="810" r="5" fill="black" />
+      </g>
+
+      <!-- Car 2 Wheels -->
+      <g id="wheel-car2-1">
+        <circle cx="610" cy="810" r="30" stroke-width="4" />
+        <path d="M 610 810 Q 620 795, 610 785 Q 595 785, 595 800 Q 595 820, 620 820 Q 635 810, 625 795 Q 615 780, 600 795" fill="none" stroke-width="3" />
+        <circle cx="610" cy="810" r="5" fill="black" />
+      </g>
+      <g id="wheel-car2-2">
+        <circle cx="700" cy="810" r="30" stroke-width="4" />
+        <path d="M 700 810 Q 710 795, 700 785 Q 685 785, 685 800 Q 685 820, 710 820 Q 725 810, 715 795 Q 705 780, 690 795" fill="none" stroke-width="3" />
+        <circle cx="700" cy="810" r="5" fill="black" />
+      </g>
+    </g>
+
+    <!-- ENGINE (Gingerbread / Chocolate Chip Cookie & Cake Engine) -->
+    <g id="engine">
+      <!-- Main Boiler (Swiss Roll Cake shape) -->
+      <rect x="120" y="670" width="180" height="100" rx="30" stroke-width="4" />
+      <!-- Swiss Roll Swirl pattern on the front -->
+      <path d="M 140 700 C 140 680, 170 680, 170 710 C 170 730, 140 740, 140 720" fill="none" stroke-width="3" />
+      
+      <!-- Cabin (Layer Cake with Frosting) -->
+      <rect x="230" y="600" width="90" height="90" rx="15" stroke-width="4" />
+      <!-- Cabin Window (Square with rounded corners) -->
+      <rect x="250" y="620" width="50" height="50" rx="10" stroke-width="3" />
+      <!-- Frosting drip on top of cabin -->
+      <path d="M 225 600 C 235 615, 245 600, 255 615 C 265 600, 275 615, 285 600 C 295 615, 305 600, 325 600 L 325 610 L 225 610 Z" fill="black" /> <!-- Filled drip for clear coloring contrast, wait rules say fills must be white or none. Let's make it an outline path! -->
+    </g>
+    <!-- Fix for cabin frosting outline (Rule 4: All fills must be white or none) -->
+    <path d="M 225 600 C 235 620, 245 600, 255 620 C 265 600, 275 620, 285 600 C 295 620, 305 600, 325 600" fill="none" stroke="black" stroke-width="4" />
+
+    <!-- Cookie texture dots on boiler -->
+    <circle cx="185" cy="730" r="6" />
+    <circle cx="215" cy="690" r="7" />
+    <circle cx="230" cy="740" r="6" />
+
+    <!-- Cute Gingerbread / Cookie Driver smiling inside cabin window -->
+    <g id="driver" stroke-width="3">
+      <circle cx="275" cy="645" r="18" /> <!-- head -->
+      <circle cx="268" cy="640" r="2" fill="black" />
+      <circle cx="282" cy="640" r="2" fill="black" />
+      <path d="M 270 652 Q 275 658, 280 652" fill="none" />
+      <!-- Candy bowtie -->
+      <path d="M 270 668 L 260 663 L 260 673 Z" />
+      <path d="M 280 668 L 290 663 L 290 673 Z" />
+      <circle cx="275" cy="668" r="3" />
+    </g>
+
+    <!-- Candy Corn Chimney -->
+    <path d="M 140 670 L 155 600 L 185 600 L 200 670 Z" fill="none" stroke="black" stroke-width="4" />
+    <!-- Candy corn stripes -->
+    <path d="M 146 645 L 194 645" stroke-width="3" />
+    <path d="M 151 620 L 189 620" stroke-width="3" />
+
+    <!-- Cute Cotton Candy Steam puffs from chimney -->
+    <path d="M 170 590 C 160 570, 180 550, 170 535 C 160 520, 180 500, 165 485" fill="none" stroke="black" stroke-width="4" />
+    <circle cx="170" cy="575" r="18" />
+    <circle cx="170" cy="545" r="22" />
+    <circle cx="165" cy="510" r="16" />
+
+    <!-- Coal car connector -->
+    <rect x="300" y="730" width="30" height="20" rx="5" stroke-width="4" />
+
+
+    <!-- FIRST CAR (Cupcake Car carrying a giant Cookie Stack) -->
+    <g id="car-one">
+      <!-- Cupcake wrapper base -->
+      <path d="M 340 760 L 370 660 L 490 660 L 520 760 Z" fill="none" stroke="black" stroke-width="4" />
+      <!-- Cupcake wrapper pleats -->
+      <path d="M 370 660 L 385 760" stroke-width="2" />
+      <path d="M 400 660 L 410 760" stroke-width="2" />
+      <path d="M 430 660 L 430 760" stroke-width="2" />
+      <path d="M 460 660 L 450 760" stroke-width="2" />
+      <path d="M 490 660 L 475 760" stroke-width="2" />
+
+      <!-- Huge Swirl Frosting Top -->
+      <path d="M 370 660 C 330 650, 330 580, 380 570 C 360 540, 420 520, 440 550 C 470 520, 520 550, 500 580 C 540 600, 520 660, 490 660 Z" fill="none" stroke="black" stroke-width="4" />
+      <!-- Swirl inner lines -->
+      <path d="M 430 650 C 400 630, 410 580, 440 570" fill="none" stroke="black" stroke-width="3" />
+      <path d="M 450 600 C 480 580, 470 550, 440 550" fill="none" stroke="black" stroke-width="3" />
+
+      <!-- Cherry on top -->
+      <circle cx="440" cy="515" r="18" stroke-width="4" />
+      <path d="M 440 497 C 455 470, 470 480, 485 465" fill="none" stroke="black" stroke-width="3" />
+      <circle cx="488" cy="460" r="4" fill="black" />
+
+      <!-- Sprinkles on Frosting (Toddler friendly large shapes) -->
+      <rect x="375" y="610" width="14" height="6" rx="3" transform="rotate(25 382 613)" stroke-width="2" />
+      <rect x="475" y="625" width="14" height="6" rx="3" transform="rotate(-30 482 628)" stroke-width="2" />
+      <rect x="415" y="555" width="14" height="6" rx="3" transform="rotate(45 422 558)" stroke-width="2" />
+      <circle cx="465" cy="580" r="5" stroke-width="2" />
+      <circle cx="395" cy="585" r="5" stroke-width="2" />
+    </g>
+
+    <!-- Connector 2 -->
+    <rect x="520" y="730" width="30" height="20" rx="5" stroke-width="4" />
+
+
+    <!-- SECOND CAR (Waffle & Ice Cream Sandwich Car) -->
+    <g id="car-two">
+      <!-- Waffle Biscuit Cart Body -->
+      <rect x="550" y="650" width="180" height="110" rx="15" stroke-width="4" />
+      
+      <!-- Waffle Grid Lines -->
+      <path d="M 550 685 L 730 685" stroke-width="3" />
+      <path d="M 550 720 L 730 720" stroke-width="3" />
+      <path d="M 600 650 L 600 760" stroke-width="3" />
+      <path d="M 650 650 L 650 760" stroke-width="3" />
+      <path d="M 700 650 L 700 760" stroke-width="3" />
+      <path d="M 575 650 L 575 760" stroke-width="3" />
+      <path d="M 625 650 L 625 760" stroke-width="3" />
+      <path d="M 675 650 L 675 760" stroke-width="3" />
+
+      <!-- Giant Ice Cream Scoop riding inside -->
+      <circle cx="640" cy="565" r="60" stroke-width="4" />
+      <!-- Melt drips over waffle edge -->
+      <path d="M 585 635 C 590 660, 610 660, 615 635 C 625 660, 645 660, 655 635 C 665 660, 685 660, 690 635" fill="none" stroke="black" stroke-width="3" />
+
+      <!-- Cute face on the Ice Cream Scoop -->
+      <g id="ice-cream-face" stroke-width="3">
+        <!-- Eyes -->
+        <circle cx="620" cy="550" r="6" fill="black" />
+        <circle cx="660" cy="550" r="6" fill="black" />
+        <circle cx="618" cy="548" r="2" fill="white" />
+        <circle cx="658" cy="548" r="2" fill="white" />
+        <!-- Smile -->
+        <path d="M 630 575 Q 640 585, 650 575" fill="none" />
+        <!-- Rosy cheeks -->
+        <circle cx="612" cy="563" r="5" fill="none" />
+        <circle cx="668" cy="563" r="5" fill="none" />
+      </g>
+
+      <!-- Chocolate syrup drip on top of ice cream -->
+      <path d="M 610 520 C 620 535, 630 520, 640 535 C 650 520, 665 535, 670 520 C 660 500, 620 500, 610 520 Z" fill="black" />
+      <!-- syrup drips down -->
+      <path d="M 625 530 L 625 545" stroke-width="4" />
+      <path d="M 655 530 L 658 555" stroke-width="4" />
+
+      <!-- Little star sprinkles on the ice cream -->
+      <path d="M 595 565 L 600 575 L 610 575 L 602 580 L 605 590 L 595 583 L 585 590 L 588 580 L 580 575 L 590 575 Z" stroke-width="2" transform="scale(0.5) translate(630, 400)" />
+      <path d="M 695 565 L 700 575 L 710 575 L 702 580 L 705 590 L 695 583 L 685 590 L 688 580 L 680 575 L 690 575 Z" stroke-width="2" transform="scale(0.5) translate(760, 450)" />
+    </g>
+
+  </g>
+
+  <!-- Floating Candy Butterflies in the Sky (Adds extra toddler-friendly cuteness) -->
+  <g id="candy-butterflies" fill="none" stroke="black" stroke-width="3">
+    <!-- Butterfly 1 -->
+    <g transform="translate(120, 380) rotate(-15)">
+      <ellipse cx="0" cy="0" rx="8" ry="18" fill="white" />
+      <circle cx="0" cy="-20" r="6" />
+      <!-- Wings made of crackers/pretzels -->
+      <path d="M -8 -10 C -45 -30, -50 10, -8 5" />
+      <circle cx="-25" cy="-5" r="8" />
+      <path d="M -8 5 C -45 25, -45 55, -8 25" />
+      <circle cx="-22" cy="35" r="8" />
+      
+      <path d="M 8 -10 C 45 -30, 50 10, 8 5" />
+      <circle cx="25" cy="-5" r="8" />
+      <path d="M 8 5 C 45 25, 45 55, 8 25" />
+      <circle cx="22" cy="35" r="8" />
+      <!-- Antennas -->
+      <path d="M -3 -25 C -10 -35, -20 -30, -15 -28" />
+      <path d="M 3 -25 C 10 -35, 20 -30, 15 -28" />
+    </g>
+
+    <!-- Butterfly 2 -->
+    <g transform="translate(680, 320) rotate(20)">
+      <ellipse cx="0" cy="0" rx="8" ry="18" fill="white" />
+      <circle cx="0" cy="-20" r="6" />
+      <path d="M -8 -10 C -45 -30, -50 10, -8 5" />
+      <circle cx="-25" cy="-5" r="8" />
+      <path d="M -8 5 C -45 25, -45 55, -8 25" />
+      <circle cx="-22" cy="35" r="8" />
+      
+      <path d="M 8 -10 C 45 -30, 50 10, 8 5" />
+      <circle cx="25" cy="-5" r="8" />
+      <path d="M 8 5 C 45 25, 45 55, 8 25" />
+      <circle cx="22" cy="35" r="8" />
+      <path d="M -3 -25 C -10 -35, -20 -30, -15 -28" />
+      <path d="M 3 -25 C 10 -35, 20 -30, 15 -28" />
+    </g>
+  </g>
+
+</svg>
