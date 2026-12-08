@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <defs>
+    <style>
+      .outline {
+        fill: white;
+        stroke: black;
+        stroke-width: 4;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+      }
+      .no-fill {
+        fill: none;
+        stroke: black;
+        stroke-width: 4;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+      }
+    </style>
+  </defs>
+
+  <!-- Background / Page border -->
+  <rect x="20" y="20" width="760" height="960" rx="30" class="no-fill" stroke-width="6"/>
+
+  <!-- GARDEN BACKGROUND ELEMENTS -->
+  <g id="background-garden">
+    <!-- Castle Towers silhouette/outline in background -->
+    <path d="M 120 400 L 120 250 L 170 200 L 220 250 L 220 400 Z" class="outline"/>
+    <path d="M 580 400 L 580 220 L 630 170 L 680 220 L 680 400 Z" class="outline"/>
+    <rect x="200" y="300" width="400" height="150" class="outline"/>
+    
+    <!-- Castle Windows -->
+    <path d="M 150 280 Q 170 260 190 280 L 190 330 L 150 330 Z" class="outline"/>
+    <path d="M 610 250 Q 630 230 650 250 L 650 300 L 610 300 Z" class="outline"/>
+    <rect x="360" y="340" width="80" height="110" rx="40" class="outline"/>
+
+    <!-- Clouds -->
+    <path d="M 100 120 Q 80 100 110 80 Q 130 50 160 70 Q 190 50 220 80 Q 250 100 230 120 Z" class="outline"/>
+    <path d="M 550 90 Q 530 70 560 50 Q 580 20 610 40 Q 640 20 670 50 Q 700 70 680 90 Z" class="outline"/>
+
+    <!-- Sun -->
+    <circle cx="700" cy="120" r="45" class="outline"/>
+    <path d="M 700 55 L 700 35 M 700 185 L 700 205 M 635 120 L 615 120 M 765 120 L 785 120 M 655 75 L 640 60 M 745 165 L 760 180 M 655 165 L 640 180 M 745 75 L 760 60" class="no-fill"/>
+
+    <!-- Flowers in Garden -->
+    <g id="flowers">
+      <!-- Flower 1 -->
+      <circle cx="100" cy="850" r="15" class="outline"/>
+      <circle cx="70" cy="830" r="12" class="outline"/>
+      <circle cx="130" cy="830" r="12" class="outline"/>
+      <circle cx="70" cy="870" r="12" class="outline"/>
+      <circle cx="130" cy="870" r="12" class="outline"/>
+      <circle cx="100" cy="850" r="6" class="outline"/>
+      <path d="M 100 865 L 100 930" class="no-fill"/>
+      
+      <!-- Flower 2 -->
+      <circle cx="700" cy="880" r="18" class="outline"/>
+      <circle cx="665" cy="860" r="14" class="outline"/>
+      <circle cx="735" cy="860" r="14" class="outline"/>
+      <circle cx="665" cy="900" r="14" class="outline"/>
+      <circle cx="735" cy="900" r="14" class="outline"/>
+      <circle cx="700" cy="880" r="8" class="outline"/>
+      <path d="M 700 898 L 700 950" class="no-fill"/>
+
+      <!-- Grass Tufts -->
+      <path d="M 40 930 Q 50 900 60 930 M 55 930 Q 65 910 75 930 M 720 940 Q 735 915 745 940 M 740 940 Q 755 920 765 940" class="no-fill"/>
+    </g>
+  </g>
+
+  <!-- TEA PARTY TABLE & PICNIC BLANKET -->
+  <g id="table-and-blanket">
+    <!-- Picnic Blanket (Oval/Rounded shape on ground) -->
+    <ellipse cx="400" cy="820" rx="280" ry="110" class="outline"/>
+    <!-- Blanket pattern (simple checkerboard/dots) -->
+    <path d="M 220 800 Q 400 740 580 800" class="no-fill"/>
+    <path d="M 170 830 Q 400 780 630 830" class="no-fill"/>
+    <path d="M 250 860 Q 400 820 550 860" class="no-fill"/>
+
+    <!-- Table -->
+    <ellipse cx="400" cy="650" rx="140" ry="60" class="outline"/>
+    <!-- Table cloth drape -->
+    <path d="M 260 650 Q 250 740 280 750 Q 300 760 320 740 L 320 670" class="outline"/>
+    <path d="M 540 650 Q 550 740 520 750 Q 500 760 480 740 L 480 670" class="outline"/>
+    <path d="M 280 750 Q 400 780 520 750" class="outline"/>
+
+    <!-- Teapot -->
+    <path d="M 380 580 C 370 550 430 550 420 580 L 430 630 C 430 645 370 645 370 630 Z" class="outline"/> <!-- Body -->
+    <path d="M 425 590 Q 470 580 460 610 Q 450 630 420 620" class="no-fill"/> <!-- Spout -->
+    <path d="M 375 590 Q 340 580 345 610 Q 350 625 375 615" class="no-fill"/> <!-- Handle -->
+    <circle cx="400" cy="565" r="10" class="outline"/> <!-- Lid knob -->
+
+    <!-- Tea Cups -->
+    <!-- Cup 1 (Princess side) -->
+    <path d="M 290 620 L 300 650 Q 330 655 340 650 L 350 620 Z" class="outline"/>
+    <ellipse cx="320" cy="620" rx="30" ry="8" class="outline"/>
+    <path d="M 345 630 Q 365 630 360 645" class="no-fill"/>
+
+    <!-- Cup 2 (Teddy side) -->
+    <path d="M 450 620 L 460 650 Q 490 655 500 650 L 510 620 Z" class="outline"/>
+    <ellipse cx="480" cy="620" rx="30" ry="8" class="outline"/>
+    <path d="M 450 630 Q 430 630 435 645" class="no-fill"/>
+
+    <!-- Plate with Cookie/Cake -->
+    <ellipse cx="400" cy="660" rx="45" ry="15" class="outline"/>
+    <circle cx="400" cy="655" r="20" class="outline"/>
+  </g>
+
+  <!-- CUTE PRINCESS -->
+  <g id="princess">
+    <!-- Princess Head & Face -->
+    <circle cx="260" cy="420" r="65" class="outline"/>
+
+    <!-- Tiara / Crown -->
+    <path d="M 220 365 L 230 330 L 250 355 L 260 320 L 270 355 L 290 330 L 300 365 Z" class="outline"/>
+
+    <!-- Hair -->
+    <path d="M 205 410 Q 195 470 230 510 L 210 520 Q 180 470 190 400 Z" class="outline"/>
+    <path d="M 315 410 Q 325 470 290 510 L 310 520 Q 340 470 330 400 Z" class="outline"/>
+
+    <!-- Face Details (Big cute toddler eyes) -->
+    <circle cx="235" cy="415" r="10" class="outline"/>
+    <circle cx="285" cy="415" r="10" class="outline"/>
+    <circle cx="238" cy="412" r="4" fill="black"/>
+    <circle cx="288" cy="412" r="4" fill="black"/>
+    <!-- Eyelashes -->
+    <path d="M 220 405 Q 225 398 232 403 M 300 405 Q 295 398 288 403" class="no-fill"/>
+    <!-- Cute Smile -->
+    <path d="M 250 440 Q 260 452 270 440" class="no-fill"/>
+    <!-- Rosy Cheeks -->
+    <ellipse cx="220" cy="435" rx="10" ry="6" class="no-fill"/>
+    <ellipse cx="300" cy="435" rx="10" ry="6" class="no-fill"/>
+
+    <!-- Princess Body / Dress -->
+    <!-- Puffed Sleeves -->
+    <circle cx="210" cy="530" r="25" class="outline"/>
+    <circle cx="310" cy="530" r="25" class="outline"/>
+    
+    <!-- Dress Torso and Skirt -->
+    <path d="M 230 520 L 290 520 L 320 630 L 200 630 Z" class="outline"/>
+    <!-- Big puffy skirt -->
+    <path d="M 200 630 Q 260 610 320 630 Q 370 720 390 755 L 130 755 Q 150 720 200 630 Z" class="outline"/>
+
+    <!-- Arms -->
+    <path d="M 190 535 Q 165 560 185 580" class="outline"/>
+    <path d="M 330 535 Q 355 550 335 585" class="outline"/> <!-- Hand reaching for cup -->
+    
+    <!-- Cute little hands/feet -->
+    <circle cx="180" cy="585" r="10" class="outline"/>
+    <circle cx="340" cy="590" r="10" class="outline"/>
+  </g>
+
+  <!-- FLUFFY TEDDY BEAR -->
+  <g id="teddy-bear">
+    <!-- Teddy Head -->
+    <circle cx="530" cy="430" r="55" class="outline"/>
+
+    <!-- Bear Ears -->
+    <circle cx="485" cy="385" r="20" class="outline"/>
+    <circle cx="575" cy="385" r="20" class="outline"/>
+    <circle cx="485" cy="385" r="10" class="outline"/>
+    <circle cx="575" cy="385" r="10" class="outline"/>
+
+    <!-- Bear Face Details -->
+    <circle cx="510" cy="425" r="7" class="outline"/>
+    <circle cx="550" cy="425" r="7" class="outline"/>
+    <circle cx="510" cy="423" r="3" fill="black"/>
+    <circle cx="550" cy="423" r="3" fill="black"/>
+    
+    <!-- Snout -->
+    <ellipse cx="530" cy="445" rx="22" ry="15" class="outline"/>
+    <!-- Nose -->
+    <path d="M 520 438 L 540 438 Q 535 450 530 452 Q 525 450 520 438 Z" fill="black"/>
+    <!-- Smile -->
+    <path d="M 530 452 L 530 460 M 530 460 Q 515 465 510 455 M 530 460 Q 545 465 550 455" class="no-fill"/>
+
+    <!-- Teddy Body -->
+    <circle cx="530" cy="560" r="65" class="outline"/>
+
+    <!-- Teddy Arms -->
+    <circle cx="465" cy="530" r="20" class="outline"/> <!-- Left arm touching teacup -->
+    <circle cx="595" cy="530" r="20" class="outline"/> <!-- Right arm -->
+
+    <!-- Teddy Legs -->
+    <ellipse cx="480" cy="625" rx="22" ry="15" class="outline"/>
+    <ellipse cx="580" cy="625" rx="22" ry="15" class="outline"/>
+
+    <!-- Bowtie on Teddy -->
+    <path d="M 530 495 L 505 480 L 505 510 Z" class="outline"/>
+    <path d="M 530 495 L 555 480 L 555 510 Z" class="outline"/>
+    <circle cx="530" cy="495" r="8" class="outline"/>
+  </g>
+
+  <!-- BUTTERFLY (Extra cute detail for toddlers) -->
+  <g id="butterfly">
+    <path d="M 640 310 Q 610 290 615 320 Q 610 350 640 340 Z" class="outline"/>
+    <path d="M 650 310 Q 680 290 675 320 Q 680 350 650 340 Z" class="outline"/>
+    <path d="M 640 340 Q 615 350 625 365 Q 640 360 645 340 Z" class="outline"/>
+    <path d="M 650 340 Q 675 350 665 365 Q 650 360 645 340 Z" class="outline"/>
+    <ellipse cx="645" cy="325" rx="3" ry="18" class="outline"/>
+    <path d="M 643 307 Q 635 295 630 300 M 647 307 Q 655 295 660 300" class="no-fill"/>
+  </g>
+
+</svg>
