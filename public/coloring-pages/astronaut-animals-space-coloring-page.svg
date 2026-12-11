@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <style>
+      .outline {
+        stroke: black;
+        stroke-width: 6;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: white;
+      }
+      .outline-none {
+        stroke: black;
+        stroke-width: 6;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+      .feature {
+        stroke: black;
+        stroke-width: 4;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+    </style>
+  </defs>
+
+  <!-- BACKGROUND / PURE WHITE -->
+  <rect width="800" height="1000" fill="white" />
+
+  <!-- STARS -->
+  <g class="outline">
+    <!-- Star 1 Top Left -->
+    <path d="M 120 120 Q 120 150 90 150 Q 120 150 120 180 Q 120 150 150 150 Q 120 150 120 120 Z" />
+    <!-- Star 2 Top Right -->
+    <path d="M 680 180 Q 680 205 655 205 Q 680 205 680 230 Q 680 205 705 205 Q 680 205 680 180 Z" />
+    <!-- Star 3 Mid Left -->
+    <path d="M 80 500 Q 80 520 60 520 Q 80 520 80 540 Q 80 520 100 520 Q 80 520 80 500 Z" />
+    <!-- Star 4 Bottom Right -->
+    <path d="M 700 850 Q 700 875 675 875 Q 700 875 700 900 Q 700 875 725 875 Q 700 875 700 850 Z" />
+    <!-- Star 5 Mid Right -->
+    <path d="M 720 400 Q 720 420 700 420 Q 720 420 720 440 Q 720 420 740 420 Q 720 420 720 400 Z" />
+    <!-- Star 6 Bottom Left -->
+    <path d="M 150 820 Q 150 840 130 840 Q 150 840 150 860 Q 150 840 170 840 Q 150 840 150 820 Z" />
+  </g>
+
+  <!-- MOON -->
+  <g class="outline">
+    <path d="M 600 80 C 500 80 430 150 430 250 C 430 350 500 420 600 420 C 550 350 550 150 600 80 Z" />
+    <!-- Moon craters -->
+    <circle cx="530" cy="180" r="18" class="feature" />
+    <circle cx="570" cy="280" r="12" class="feature" />
+    <circle cx="500" cy="330" r="15" class="feature" />
+  </g>
+
+  <!-- PLANET -->
+  <g>
+    <!-- Planet Body -->
+    <circle cx="150" cy="320" r="70" class="outline" />
+    <!-- Planet Ring -->
+    <path d="M 50 300 Q 150 250 250 300 Q 150 350 50 300 Z" class="outline" />
+    <!-- Ring overlay to make it behind/through -->
+    <path d="M 65 308 Q 150 270 235 308" class="feature" />
+    <path d="M 80 315 Q 150 325 220 315" class="feature" />
+  </g>
+
+  <!-- ANIMAL 1: CUTE BUNNY ASTRONAUT (TOP CENTER-LEFT) -->
+  <g id="bunny-astronaut">
+    <!-- Backpack -->
+    <rect x="270" y="220" width="40" height="60" rx="15" class="outline" />
+    
+    <!-- Helmet Outer -->
+    <circle cx="340" cy="250" r="75" class="outline" />
+    <!-- Helmet Inner Collar -->
+    <path d="M 290 300 Q 340 320 390 300" class="outline-none" />
+
+    <!-- Bunny Head inside helmet -->
+    <g>
+      <!-- Ears -->
+      <ellipse cx="310" cy="140" rx="12" ry="35" class="outline" />
+      <ellipse cx="310" cy="140" rx="6" ry="25" class="feature" />
+      <ellipse cx="370" cy="140" rx="12" ry="35" class="outline" />
+      <ellipse cx="370" cy="140" rx="6" ry="25" class="feature" />
+      
+      <!-- Head Shape -->
+      <circle cx="340" cy="235" r="50" class="outline" />
+      
+      <!-- Face Details -->
+      <!-- Eyes -->
+      <circle cx="320" cy="230" r="6" fill="black" />
+      <circle cx="360" cy="230" r="6" fill="black" />
+      <!-- Nose & Mouth -->
+      <polygon points="335,245 345,245 340,252" fill="black" />
+      <path d="M 340 252 Q 335 262 330 258" class="feature" />
+      <path d="M 340 252 Q 345 262 350 258" class="feature" />
+      <!-- Cheeks -->
+      <circle cx="308" cy="242" r="8" class="feature" />
+      <circle cx="372" cy="242" r="8" class="feature" />
+    </g>
+
+    <!-- Spacesuit Body -->
+    <g>
+      <!-- Torso -->
+      <rect x="300" y="300" width="80" height="90" rx="30" class="outline" />
+      <!-- Suit details / buttons -->
+      <circle cx="340" cy="330" r="8" class="outline" />
+      <circle cx="340" cy="360" r="8" class="outline" />
+      <rect x="325" y="310" width="30" height="8" rx="4" class="outline" />
+
+      <!-- Arms -->
+      <path d="M 300 320 Q 250 330 260 360" class="outline" />
+      <circle cx="260" cy="365" r="15" class="outline" />
+      
+      <path d="M 380 320 Q 430 330 420 360" class="outline" />
+      <circle cx="420" cy="365" r="15" class="outline" />
+
+      <!-- Legs -->
+      <ellipse cx="320" cy="415" rx="15" ry="20" class="outline" />
+      <ellipse cx="360" cy="415" rx="15" ry="20" class="outline" />
+    </g>
+  </g>
+
+  <!-- ANIMAL 2: CUTE BEAR ASTRONAUT (BOTTOM RIGHT) -->
+  <g id="bear-astronaut" transform="translate(100, 380)">
+    <!-- Backpack -->
+    <rect x="370" y="240" width="50" height="70" rx="15" class="outline" />
+
+    <!-- Helmet Outer -->
+    <circle cx="330" cy="270" r="85" class="outline" />
+    <!-- Helmet Collar -->
+    <path d="M 270 330 Q 330 350 390 330" class="outline-none" />
+
+    <!-- Bear Head inside helmet -->
+    <g>
+      <!-- Ears -->
+      <circle cx="280" cy="200" r="18" class="outline" />
+      <circle cx="280" cy="200" r="10" class="feature" />
+      <circle cx="380" cy="200" r="18" class="outline" />
+      <circle cx="380" cy="200" r="10" class="feature" />
+
+      <!-- Head -->
+      <circle cx="330" cy="260" r="60" class="outline" />
+
+      <!-- Face Details -->
+      <!-- Eyes -->
+      <circle cx="305" cy="250" r="7" fill="black" />
+      <circle cx="355" cy="250" r="7" fill="black" />
+      <!-- Snout -->
+      <ellipse cx="330" cy="275" rx="20" ry="15" class="outline" />
+      <polygon points="322,268 338,268 330,278" fill="black" />
+      <path d="M 330 278 Q 330 292 320 292" class="feature" />
+      <path d="M 330 278 Q 330 292 340 292" class="feature" />
+    </g>
+
+    <!-- Spacesuit Body -->
+    <g>
+      <!-- Torso -->
+      <rect x="285" y="330" width="90" height="100" rx="35" class="outline" />
+      <!-- Belt/Panel -->
+      <rect x="305" y="340" width="50" height="12" rx="6" class="outline" />
+      <circle cx="330" cy="380" rx="10" ry="10" class="outline" />
+      <circle cx="330" cy="380" r="4" fill="black" />
+
+      <!-- Arms -->
+      <path d="M 285 350 Q 230 370 250 410" class="outline" />
+      <circle cx="250" cy="415" r="18" class="outline" />
+
+      <path d="M 375 350 Q 430 370 410 410" class="outline" />
+      <circle cx="410" cy="415" r="18" class="outline" />
+
+      <!-- Legs -->
+      <ellipse cx="310" cy="450" rx="18" ry="25" class="outline" />
+      <ellipse cx="350" cy="450" rx="18" ry="25" class="outline" />
+    </g>
+  </g>
+
+  <!-- EXTRA FLOATING ELEMENTS -->
+  <!-- Small floating space bubbles/circles -->
+  <circle cx="200" cy="200" r="15" class="outline" />
+  <circle cx="180" cy="180" r="8" class="outline" />
+  
+  <circle cx="630" cy="650" r="20" class="outline" />
+  <circle cx="655" cy="635" r="10" class="outline" />
+
+  <circle cx="250" cy="750" r="25" class="outline" />
+  <circle cx="285" cy="735" r="12" class="outline" />
+</svg>
