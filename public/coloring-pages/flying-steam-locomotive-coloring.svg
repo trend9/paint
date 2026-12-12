@@ -1,100 +1,126 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
-  <defs>
-    <style type="text/css"><![CDATA[
-      .outline-thick {
-        stroke: black;
-        stroke-width: 5;
-        fill: white;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-      }
-      .outline {
-        stroke: black;
-        stroke-width: 4;
-        fill: white;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-      }
-      .outline-thin {
-        stroke: black;
-        stroke-width: 3;
-        fill: white;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-      }
-      .outline-nofill {
-        stroke: black;
-        stroke-width: 4;
-        fill: none;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-      }
-    ]]></style>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <!-- Background Layer -->
+  <rect width="800" height="1000" fill="white" />
 
-  <!-- Friendly Sun peeking from behind a cloud (top right) -->
-  <g class="sun-group">
-    <circle cx="700" cy="150" r="80" class="outline-thick"/>
-    <!-- Sun rays (rounded rectangles) -->
-    <rect x="680" y="50" width="40" height="20" rx="10" ry="10" class="outline-thick" transform="rotate(-30 700 150)"/>
-    <rect x="730" y="70" width="40" height="20" rx="10" ry="10" class="outline-thick" transform="rotate(10 700 150)"/>
-    <rect x="750" y="130" width="40" height="20" rx="10" ry="10" class="outline-thick" transform="rotate(50 700 150)"/>
-    <rect x="730" y="200" width="40" height="20" rx="10" ry="10" class="outline-thick" transform="rotate(90 700 150)"/>
+  <!-- Outer Border Frame -->
+  <rect x="40" y="40" width="720" height="920" rx="40" ry="40" fill="none" stroke="black" stroke-width="6" />
+
+  <!-- Decorative Border Layer -->
+  <g id="clouds-and-sky">
+    <!-- Top Left Cloud -->
+    <path d="M 80 180 C 80 140, 120 120, 160 140 C 180 110, 230 110, 260 140 C 300 130, 340 160, 330 200 C 360 220, 360 270, 330 290 L 90 290 C 70 260, 70 210, 80 180 Z" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+
+    <!-- Top Right Cloud -->
+    <path d="M 520 130 C 520 100, 560 80, 600 100 C 620 70, 670 70, 700 100 C 740 90, 780 120, 770 160 C 800 180, 800 230, 770 250 L 510 250 C 490 220, 490 160, 520 130 Z" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+
+    <!-- Bottom Left Small Cloud -->
+    <path d="M 70 820 C 70 790, 100 770, 130 790 C 150 760, 190 760, 210 790 C 240 780, 270 800, 260 830 C 285 850, 285 890, 260 900 L 70 900 C 50 880, 50 840, 70 820 Z" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+
+    <!-- Bottom Right Cloud -->
+    <path d="M 580 840 C 580 810, 610 790, 640 810 C 660 780, 700 780, 720 810 C 750 800, 780 820, 770 850 C 795 870, 795 910, 770 920 L 570 920 C 550 900, 550 860, 580 840 Z" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
   </g>
 
-  <!-- Fluffy Clouds -->
-  <g class="cloud-group">
-    <!-- Cloud hiding part of the sun -->
-    <path d="M600,100 Q630,50 670,70 Q710,50 750,100 Q780,120 760,160 Q730,190 690,170 Q650,190 620,160 Q590,140 600,100 Z" class="outline-thick"/>
-    <!-- Main cloud -->
-    <path d="M100,200 Q150,120 250,130 Q350,120 400,200 Q430,250 400,300 Q350,350 250,340 Q150,350 100,300 Q70,250 100,200 Z" class="outline-thick"/>
-    <!-- Smaller cloud -->
-    <path d="M480,300 Q510,270 550,280 Q590,270 620,300 Q640,330 620,360 Q590,390 550,380 Q510,390 480,360 Q460,330 480,300 Z" class="outline-thick"/>
-  </g>
+  <!-- Steam Locomotive Group -->
+  <g id="steam-train" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
 
-  <!-- Cute and Happy Steam Locomotive -->
-  <g class="locomotive-group">
-    <!-- Main body -->
-    <rect x="150" y="450" width="400" height="150" rx="40" ry="40" class="outline-thick"/>
-    <!-- Cab -->
-    <rect x="450" y="380" width="100" height="100" rx="20" ry="20" class="outline-thick"/>
-    <!-- Boiler front (where face is) -->
-    <circle cx="150" cy="525" r="70" class="outline-thick"/>
-    <!-- Chimney base -->
-    <rect x="190" y="380" width="60" height="50" rx="15" ry="15" class="outline-thick"/>
-    <!-- Chimney top -->
-    <path d="M180,380 Q190,350 215,340 Q240,350 250,380 H180 Z" class="outline-thick"/>
-
-    <!-- Wheels (simplified, large circles on the side) -->
-    <circle cx="280" cy="600" r="60" class="outline-thick"/>
-    <circle cx="450" cy="600" r="60" class="outline-thick"/>
-
-    <!-- Headlight -->
-    <circle cx="150" cy="470" r="25" class="outline-thin"/>
-
-    <!-- Face details -->
-    <g class="face-details">
-      <!-- Eyes -->
-      <circle cx="120" cy="510" r="15" class="outline-thin"/>
-      <circle cx="180" cy="510" r="15" class="outline-thin"/>
-      <!-- Mouth (smile) -->
-      <path d="M125,545 Q150,565 175,545" class="outline-nofill"/>
+    <!-- Puffing Steam from Smokestack -->
+    <g id="steam-puffs">
+      <circle cx="210" cy="270" r="25" />
+      <circle cx="195" cy="210" r="35" />
+      <circle cx="170" cy="140" r="45" />
     </g>
+
+    <!-- Train Body & Cab -->
+    <!-- Main Boiler (Horizontal Cylinder) -->
+    <path d="M 230 400 L 520 400 C 550 400, 570 420, 570 450 L 570 570 C 570 600, 550 620, 520 620 L 230 620 C 200 620, 180 600, 180 570 L 180 450 C 180 420, 200 400, 230 400 Z" />
+
+    <!-- Boiler Front Door detail -->
+    <path d="M 230 420 C 215 420, 205 440, 205 510 C 205 580, 215 600, 230 600" fill="none" stroke="black" stroke-width="4" />
+    <circle cx="215" cy="510" r="10" fill="white" />
+    
+    <!-- Boiler Metal Rings -->
+    <path d="M 300 405 L 300 615" />
+    <path d="M 380 405 L 380 615" />
+    <path d="M 460 405 L 460 615" />
+
+    <!-- Cute Train Face on the Front Boiler -->
+    <g id="train-face">
+      <!-- Eyes -->
+      <circle cx="255" cy="470" r="15" fill="white" />
+      <circle cx="258" cy="470" r="6" fill="black" />
+      <circle cx="315" cy="470" r="15" fill="white" />
+      <circle cx="318" cy="470" r="6" fill="black" />
+      <!-- Happy Smile -->
+      <path d="M 270 515 Q 285 535 300 515" fill="none" stroke="black" stroke-width="4" stroke-linecap="round" />
+      <!-- Cheeks -->
+      <circle cx="240" cy="505" r="8" fill="white" />
+      <circle cx="330" cy="505" r="8" fill="white" />
+    </g>
+
+    <!-- Smokestack (Top Left) -->
+    <path d="M 195 400 L 225 400 L 235 320 L 185 320 Z" />
+    <!-- Smokestack Rim -->
+    <ellipse cx="210" cy="320" rx="30" ry="10" />
+
+    <!-- Steam Dome (Middle Top) -->
+    <path d="M 390 400 C 390 350, 430 350, 430 400 Z" />
+
+    <!-- Driver's Cab (Back/Right of the train) -->
+    <path d="M 540 330 L 670 330 C 690 330, 700 345, 700 365 L 700 620 L 540 620 Z" />
+
+    <!-- Cab Window (Large rounded opening for toddler friendliness) -->
+    <rect x="570" y="375" width="90" height="130" rx="30" ry="30" fill="white" />
+
+    <!-- Cute Little Wing / Fantasy Fin (Side of the train) -->
+    <path d="M 350 500 C 320 440, 260 420, 240 430 C 270 470, 290 510, 310 540 Z" />
+    <path d="M 450 500 C 420 440, 360 420, 340 430 C 370 470, 390 510, 410 540 Z" />
+
+    <!-- Wheels (Big, friendly, circular shapes) -->
+    <!-- Front Small Wheel -->
+    <g id="wheel-small">
+      <circle cx="270" cy="670" r="50" />
+      <circle cx="270" cy="670" r="20" />
+      <line x1="270" y1="620" x2="270" y2="720" />
+      <line x1="220" y1="670" x2="320" y2="670" />
+    </g>
+
+    <!-- Middle Big Wheel -->
+    <g id="wheel-medium">
+      <circle cx="410" cy="670" r="65" />
+      <circle cx="410" cy="670" r="25" />
+      <line x1="410" y1="605" x2="410" y2="735" />
+      <line x1="345" y1="670" x2="475" y2="670" />
+      <line x1="364" y1="624" x2="456" y2="716" />
+      <line x1="364" y1="716" x2="456" y2="624" />
+    </g>
+
+    <!-- Back Big Wheel -->
+    <g id="wheel-large">
+      <circle cx="590" cy="670" r="65" />
+      <circle cx="590" cy="670" r="25" />
+      <line x1="590" y1="605" x2="590" y2="735" />
+      <line x1="525" y1="670" x2="655" y2="670" />
+      <line x1="544" y1="624" x2="636" y2="716" />
+      <line x1="544" y1="716" x2="636" y2="624" />
+    </g>
+
+    <!-- Train Bumper / Cowcatcher (Front) -->
+    <path d="M 180 570 L 130 590 L 130 630 L 180 620 Z" />
+    <line x1="150" y1="585" x2="150" y2="623" />
+    <line x1="165" y1="580" x2="165" y2="623" />
+
   </g>
 
-  <!-- Playful Smoke Trail -->
-  <g class="smoke-trail-group">
-    <!-- Cloud puff 1 (coming from chimney) -->
-    <path d="M220,320 Q240,280 280,290 Q320,280 340,320 Q360,350 340,380 Q320,410 280,400 Q240,410 220,380 Q200,350 220,320 Z" class="outline-thick"/>
+  <!-- Extra Decorative Stars / Magic Sparkles around the Flying Train -->
+  <g id="magic-sparkles" fill="white" stroke="black" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Star Top Right -->
+    <path d="M 680 180 Q 695 195, 710 180 Q 695 165, 680 150 Q 665 165, 650 180 Q 665 195, 680 180 Z" />
     
-    <!-- Heart shape 1 -->
-    <path d="M360,280 C330,250 310,210 330,190 C350,170 370,170 390,190 C410,210 390,250 360,280 Z" class="outline-thick"/>
+    <!-- Star Bottom Left -->
+    <path d="M 150 720 Q 165 735, 180 720 Q 165 705, 150 690 Q 135 705, 120 720 Q 135 735, 150 720 Z" />
 
-    <!-- Star shape 1 (simplified) -->
-    <path d="M480,200 L495,240 L540,250 L500,280 L510,320 L480,290 L450,320 L460,280 L420,250 L465,240 Z" class="outline-thick"/>
-    
-    <!-- Cloud puff 2 (smaller, further back) -->
-    <path d="M550,220 Q570,190 600,200 Q630,190 650,220 Q670,250 650,280 Q630,310 600,300 Q570,310 550,280 Q530,250 550,220 Z" class="outline-thick"/>
-    
+    <!-- Star Middle Right -->
+    <path d="M 700 500 Q 712 512, 725 500 Q 712 487, 700 475 Q 687 487, 675 500 Q 687 512, 700 500 Z" />
   </g>
+
 </svg>

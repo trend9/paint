@@ -1,5 +1,34 @@
 [
   {
+    "slug": "flying-steam-locomotive-coloring",
+    "title": "【無料】お空を飛ぶかっこいいSL・きかんしゃのぬりえ",
+    "description": "もくもくと白い煙をあげて、フワフワの雲の上を走るかっこいいきかんしゃ（SL）の無料ぬりえです。子供たちの空想の世界を広げ、楽しく色を塗ることで色彩感覚や指先の知育を育みます。ご自宅で簡単に印刷して使えます。",
+    "category": "乗り物",
+    "tags": [
+      "ぬりえ",
+      "乗り物",
+      "SL",
+      "きかんしゃ",
+      "知育"
+    ],
+    "prompt": "children coloring book sketch, clean thick outlines, bold black line-art, a cool fantasy steam locomotive train flying through the sky with fluffy clouds, pure white background, no shading, no gray fills, zero gradients, thick borders, highly simplified for toddlers, SVG vector look, beautiful ink lines --ar 3:4",
+    "article": "<h3>大空を駆け抜ける夢のきかんしゃ</h3><p>子どもたちに大人気の「きかんしゃ（SL）」が、なんと青空の雲の上を走っているよ！もくもくの煙の代わりに、ふわふわの雲をプシューと出しながら、どこへ向かっているのかな？お子さまの豊かな想像力を育む、ワクワクする楽しいシーンのぬりえです。</p><h4>ぬり方のコツとおすすめの色えんぴつ</h4><p>車体はまっくろだけでなく、かっこいい赤や青、きみどりなど、好きな色で自由に塗ってみましょう！煙や雲は、あえて真っ白に残したり、うすい水色でまわりを飾ったりすると、空を飛んでいる雰囲気がぐっと引き立ちます。太めの色えんぴつやクレヨンを使うと、小さなお子さまでもはみ出さずに楽しく塗ることができます。</p><h4>お父様・お母様へ（知育的アプローチ）</h4><p>乗り物のぬりえは、形を認識する力や、空間を捉える力を養うのにとても効果的です。「きかんしゃは何色にしようか？」「雲はどんな形をしているかな？」などと親子で会話を楽しみながら進めることで、お子さまの言語能力や表現力の向上につながります。できた作品はぜひお部屋に飾って、達成感を味わわせてあげてください。</p>",
+    "seo": {
+      "h1": "【無料ダウンロード】お空を飛ぶかっこいいSL・きかんしゃの簡単ぬりえ（子供・幼児向け）",
+      "metaDescription": "空を飛ぶかっこいいSL（きかんしゃ）の無料ぬりえプリント。子どもたちの想像力を育む乗り物イラストです。ご家庭のプリンターですぐに印刷可能。幼児の知育や色彩感覚アップにおすすめです。",
+      "keywords": [
+        "ぬりえ 無料",
+        "子供 ぬりえ",
+        "かんたん ぬりえ",
+        "きかんしゃ ぬりえ"
+      ]
+    },
+    "image": "/coloring-pages/flying-steam-locomotive-coloring.svg",
+    "imageType": "svg",
+    "createdAt": "2026-12-12T04:41:15.796Z",
+    "id": "364"
+  },
+  {
     "slug": "astronaut-animals-space-coloring-page",
     "title": "【無料ダウンロード】宇宙飛行士になった動物さんたちのワクワク楽しいぬりえ",
     "description": "宇宙服を着たかわいい動物たちが大集合！ウサギさんやクマさんと一緒に、星空の冒険へ出発しよう。幼児から小学生まで楽しめる、太い線で描きやすい無料ぬりえプリントです。",
