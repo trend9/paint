@@ -2,143 +2,163 @@
   <!-- Background -->
   <rect width="800" height="1000" fill="white" />
 
-  <!-- Outer Border Frame -->
-  <rect x="30" y="30" width="740" height="940" rx="40" fill="none" stroke="black" stroke-width="5" />
+  <!-- Ground / Grass -->
+  <g id="ground" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Rolling hills -->
+    <path d="M 50 900 Q 200 850 400 900 T 750 880 L 780 970 L 20 970 Z" />
+    <!-- Grass tufts -->
+    <path d="M 100 885 L 90 850 L 110 870 L 120 840 L 135 880" />
+    <path d="M 650 880 L 640 845 L 660 865 L 675 835 L 690 875" />
+    <path d="M 350 900 L 340 870 L 355 890 L 370 860 L 385 895" />
+  </g>
 
-  <!-- SCENE GROUP -->
-  <g id="magical-forest-scene" fill="white" stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Magical Forest Background Elements -->
+  <g id="background-elements" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Simple Tree Left -->
+    <path d="M 50 850 L 50 600 Q 50 500 120 500 Q 50 500 50 450 Q 50 400 100 400 Q 150 400 150 450 Q 150 500 120 500 Q 190 500 190 600 L 190 850" />
+    
+    <!-- Simple Tree Right -->
+    <path d="M 700 870 L 700 650 Q 700 570 750 570 Q 700 570 700 520 Q 700 470 740 470 Q 780 470 780 520 Q 780 570 750 570 Q 800 570 800 650 L 800 870" />
 
-    <!-- Ground and Hills -->
-    <path d="M 30 850 C 150 820, 250 880, 400 850 C 550 820, 680 870, 770 840 L 770 970 L 30 970 Z" />
-    <path d="M 100 900 C 200 870, 300 920, 450 890 C 600 860, 700 910, 750 890" fill="none" stroke="black" stroke-width="4" />
+    <!-- Big Simple Clouds -->
+    <path d="M 150 150 Q 150 100 220 100 Q 270 60 330 110 Q 400 90 420 150 Q 480 160 460 220 Q 450 260 400 260 L 180 260 Q 130 260 130 210 Q 130 170 150 150 Z" />
+    <path d="M 580 200 Q 580 170 620 170 Q 650 140 690 170 Q 730 160 740 200 Q 780 210 760 250 Q 750 280 710 280 L 610 280 Q 570 280 570 240 Q 570 210 580 200 Z" />
 
-    <!-- Background Forest Elements (Simple Trees & Bushes) -->
-    <g id="background-trees">
-      <!-- Tree 1 -->
-      <path d="M 80 860 L 80 650 C 60 650, 50 600, 80 570 C 110 540, 130 570, 120 600 C 150 620, 140 650, 120 650 L 120 845" />
-      <!-- Tree 2 -->
-      <path d="M 720 850 L 720 630 C 750 610, 740 560, 700 550 C 660 540, 660 580, 680 600 C 650 620, 670 650, 700 650 L 700 835" />
-    <!-- Bush Left -->
-    <path d="M 50 860 C 40 830, 70 810, 90 830 C 110 800, 140 830, 130 860 Z" />
-    </g>
+    <!-- Cute Sun / Star in Sky -->
+    <circle cx="680" cy="90" r="35" />
+    <path d="M 680 35 L 680 20" />
+    <path d="M 680 145 L 680 160" />
+    <path d="M 625 90 L 610 90" />
+    <path d="M 735 90 L 750 90" />
+    <path d="M 640 50 L 630 40" />
+    <path d="M 720 130 L 730 140" />
+    <path d="M 640 130 L 630 140" />
+    <path d="M 720 50 L 730 40" />
+  </g>
 
-    <!-- MUSHROOM HOUSE -->
-    <g id="mushroom-house">
-      <!-- Stem/Base -->
-      <path d="M 450 870 C 440 700, 470 620, 540 620 C 610 620, 640 700, 630 870 Z" />
-      
-      <!-- Wooden Door -->
-      <path d="M 515 870 L 515 780 C 515 765, 565 765, 565 780 L 565 870 Z" />
-      <circle cx="550" cy="830" r="5" fill="black" />
+  <!-- Cozy Mushroom House -->
+  <g id="mushroom-house" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- House Stem / Base -->
+    <path d="M 380 900 L 360 620 Q 360 580 430 580 Q 500 580 500 620 L 480 900 Z" />
 
-      <!-- Round Window on Stem -->
-      <circle cx="585" cy="710" r="22" />
-      <path d="M 585 688 L 585 732" />
-      <path d="M 563 710 L 607 710" />
+    <!-- Mushroom Cap -->
+    <path d="M 280 600 Q 430 400 580 600 Q 620 630 550 650 Q 430 570 310 650 Q 240 630 280 600 Z" />
 
-      <!-- Mushroom Cap -->
-      <path d="M 390 640 C 380 480, 480 430, 540 430 C 600 430, 700 480, 690 640 C 620 650, 460 650, 390 640 Z" />
+    <!-- Cap Spots (Circles & Ovals) -->
+    <circle cx="430" cy="490" r="30" />
+    <ellipse cx="340" cy="540" rx="25" ry="20" transform="rotate(-15 340 540)" />
+    <ellipse cx="520" cy="530" rx="20" ry="25" transform="rotate(20 520 530)" />
+    <circle cx="490" cy="450" r="18" />
+    <circle cx="360" cy="460" r="15" />
 
-      <!-- Spots on Cap -->
-      <circle cx="450" cy="540" r="30" />
-      <circle cx="540" cy="480" r="25" />
-      <circle cx="620" cy="550" r="35" />
-      <circle cx="560" cy="580" r="18" />
-      <circle cx="470" cy="610" r="15" />
+    <!-- Door -->
+    <path d="M 390 900 L 390 730 Q 390 690 430 690 Q 470 690 470 730 L 470 900 Z" />
+    <!-- Door Knob -->
+    <circle cx="450" cy="800" r="6" fill="black" />
 
-      <!-- Little Chimney -->
-      <path d="M 440 450 L 440 390 L 470 390 L 470 470" />
-      <!-- Smoke puffs -->
-      <circle cx="455" cy="360" r="15" />
-      <circle cx="470" cy="330" r="20" />
-      <circle cx="495" cy="295" r="25" />
-    </g>
+    <!-- Round Window -->
+    <circle cx="430" cy="635" r="25" />
+    <path d="M 430 610 L 430 660" />
+    <path d="M 405 635 L 455 635" />
 
-    <!-- CUTE TINY FAIRY -->
-    <g id="fairy">
-      <!-- Fairy Wings -->
-      <path d="M 230 680 C 170 650, 150 710, 210 740 C 150 750, 160 800, 220 780 Z" />
-      <path d="M 250 690 C 310 660, 330 720, 270 750 C 330 760, 320 810, 260 790 Z" />
+    <!-- Stone chimney -->
+    <path d="M 520 490 L 520 440 L 550 430 L 550 500 Z" />
+    <path d="M 515 490 L 555 490" />
+    <!-- Smoke puffs -->
+    <circle cx="565" cy="400" r="12" />
+    <circle cx="580" cy="370" r="16" />
+    <circle cx="600" cy="335" r="20" />
+  </g>
 
-      <!-- Fairy Body/Dress -->
-      <path d="M 210 730 C 200 700, 260 700, 250 730 C 280 800, 180 800, 210 730 Z" />
+  <!-- Flowers Foreground and Midground -->
+  <g id="flowers" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Big Flower Left -->
+    <path d="M 220 900 L 220 800" />
+    <circle cx="220" cy="775" r="25" />
+    <circle cx="220" cy="725" r="20" />
+    <circle cx="170" cy="775" r="20" />
+    <circle cx="270" cy="775" r="20" />
+    <circle cx="185" cy="740" r="20" />
+    <circle cx="255" cy="740" r="20" />
+    <circle cx="185" cy="810" r="20" />
+    <circle cx="255" cy="810" r="20" />
+    <circle cx="220" cy="775" r="12" fill="black" /> <!-- Flower center -->
 
-      <!-- Fairy Head -->
-      <circle cx="230" cy="650" r="35" />
+    <!-- Flower Right -->
+    <path d="M 600 920 L 600 840" />
+    <circle cx="600" cy="820" r="18" />
+    <circle cx="600" cy="780" r="15" />
+    <circle cx="565" cy="820" r="15" />
+    <circle cx="635" cy="820" r="15" />
+    <circle cx="575" cy="795" r="15" />
+    <circle cx="625" cy="795" r="15" />
+    <circle cx="575" cy="845" r="15" />
+    <circle cx="625" cy="845" r="15" />
+    <circle cx="600" cy="820" r="10" fill="black" />
 
-      <!-- Cute Hair -->
-      <path d="M 195 650 C 190 610, 220 605, 240 610 C 265 605, 275 635, 265 660 C 270 670, 260 685, 250 670 C 240 680, 210 680, 205 660 Z" />
-      
-      <!-- Face Details -->
-      <circle cx="218" cy="645" r="5" fill="black" />
-      <circle cx="242" cy="645" r="5" fill="black" />
-      <!-- Happy Smile -->
-      <path d="M 225 660 C 230 668, 235 668, 240 660" fill="none" stroke="black" stroke-width="3" />
-      <!-- Rosy Cheeks -->
-      <ellipse cx="212" cy="655" rx="5" ry="3" fill="none" />
-      <ellipse cx="248" cy="655" rx="5" ry="3" fill="none" />
+    <!-- Small Tulip near House -->
+    <path d="M 310 910 L 310 850" />
+    <path d="M 290 835 Q 310 810 330 835 Q 330 860 310 860 Q 290 860 290 835 Z" />
+  </g>
 
-      <!-- Arms & Magic Wand -->
-      <!-- Left arm waving -->
-      <path d="M 205 720 C 180 710, 170 680, 180 670" />
-      <!-- Right arm holding wand -->
-      <path d="M 255 720 C 280 720, 290 700, 300 680" />
-      <!-- Magic Wand Stick -->
-      <path d="M 300 680 L 315 650" />
-      <!-- Wand Star -->
-      <path d="M 315 625 L 322 642 L 340 645 L 327 658 L 330 675 L 315 665 L 300 675 L 303 658 L 290 645 L 308 642 Z" />
+  <!-- Cute Tiny Fairy -->
+  <g id="fairy" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Sitting pose on a small rock/stool near the door -->
+    <!-- Rock/Stool -->
+    <path d="M 270 910 Q 270 870 310 870 Q 350 870 350 910 Z" />
 
-      <!-- Fairy Legs & Shoes -->
-      <path d="M 220 800 L 215 830 C 215 835, 225 835, 225 830 L 225 800" />
-      <path d="M 240 800 L 245 830 C 245 835, 235 835, 235 830 L 235 800" />
-    </g>
+    <!-- Fairy Body / Dress -->
+    <path d="M 300 830 Q 280 880 320 880 Q 360 880 340 830 Z" />
+    <!-- Collar/Belt line -->
+    <path d="M 295 830 Q 320 840 345 830" />
 
-    <!-- FOREGROUND & NATURE DETAILS -->
-    <g id="foreground-details">
-      <!-- Little Flowers on Ground -->
-      <!-- Flower 1 (Left) -->
-      <path d="M 120 860 L 120 810" />
-      <circle cx="120" cy="800" r="10" />
-      <circle cx="105" cy="800" r="8" />
-      <circle cx="135" cy="800" r="8" />
-      <circle cx="120" cy="785" r="8" />
-      <circle cx="120" cy="815" r="8" />
-      <circle cx="120" cy="800" r="4" fill="black" />
+    <!-- Fairy Head -->
+    <circle cx="320" cy="770" r="30" />
 
-      <!-- Flower 2 (Bottom Middle) -->
-      <path d="M 380 910 L 380 860" />
-      <circle cx="380" cy="850" r="10" />
-      <circle cx="365" cy="850" r="8" />
-      <circle cx="395" cy="850" r="8" />
-      <circle cx="380" cy="835" r="8" />
-      <circle cx="380" cy="865" r="8" />
-      <circle cx="380" cy="850" r="4" fill="black" />
+    <!-- Cute Face (Simple dot eyes, happy smile, rosy cheeks) -->
+    <circle cx="310" cy="765" r="4" fill="black" />
+    <circle cx="330" cy="765" r="4" fill="black" />
+    <!-- Smile -->
+    <path d="M 313 780 Q 320 790 327 780" stroke-width="3" />
+    <!-- Rosy Cheeks -->
+    <ellipse cx="303" cy="775" rx="5" ry="3" />
+    <ellipse cx="337" cy="775" rx="5" ry="3" />
 
-      <!-- Small Grass Tufts -->
-      <path d="M 280 870 L 290 840 L 300 875" />
-      <path d="M 660 880 L 675 845 L 685 885" />
-      <path d="M 180 890 L 190 860 L 200 895" />
+    <!-- Hair (Bobs and cute bangs) -->
+    <path d="M 290 760 Q 320 720 350 760 Q 360 790 345 800 Q 335 770 320 765 Q 305 770 295 800 Q 280 790 290 760 Z" />
 
-      <!-- Little Stepping Stones -->
-      <ellipse cx="440" cy="900" rx="25" ry="12" />
-      <ellipse cx="490" cy="930" rx="30" ry="14" />
+    <!-- Tiny Wings (Left & Right) -->
+    <path d="M 295 820 Q 240 790 260 740 Q 290 750 300 800 Z" />
+    <path d="M 345 820 Q 400 790 380 740 Q 350 750 340 800 Z" />
 
-      <!-- Tiny Butterfly in the air -->
-      <g id="butterfly" transform="translate(130, 500)">
-        <path d="M 20 20 C 0 0, 0 40, 20 20 C 40 0, 40 40, 20 20 Z" />
-        <path d="M 20 20 C 5 25, 5 35, 20 20 C 35 25, 35 35, 20 20 Z" />
-        <path d="M 18 10 L 15 2" />
-        <path d="M 22 10 L 25 2" />
-      </g>
+    <!-- Legs & Tiny Shoes -->
+    <path d="M 310 880 L 305 925 L 320 925" />
+    <path d="M 330 880 L 335 925 L 350 925" />
+    <ellipse cx="325" cy="925" rx="7" ry="5" />
+    <ellipse cx="355" cy="925" rx="7" ry="5" />
 
-      <!-- Magical Sparkles / Stars -->
-      <!-- Star 1 -->
-      <path d="M 360 740 L 365 755 L 380 760 L 365 765 L 360 780 L 355 765 L 340 760 L 355 755 Z" />
-      <!-- Star 2 -->
-      <path d="M 680 400 L 683 408 L 690 410 L 683 412 L 680 420 L 677 412 L 670 410 L 677 408 Z" />
-      <!-- Star 3 -->
-      <path d="M 330 450 L 333 458 L 340 460 L 333 462 L 330 470 L 327 462 L 320 460 L 327 458 Z" />
-    </g>
+    <!-- Arms -->
+    <!-- Left arm waving -->
+    <path d="M 290 825 Q 260 810 270 785" />
+    <!-- Right arm resting -->
+    <path d="M 350 825 Q 370 850 355 860" />
 
+    <!-- Magic Wand in right hand -->
+    <path d="M 355 860 L 365 890" />
+    <!-- Star on wand -->
+    <path d="M 367 865 L 372 878 L 385 880 L 375 890 L 378 903 L 367 895 L 356 903 L 359 890 L 349 880 L 362 878 Z" transform="translate(0, -20) scale(0.6)" />
+  </g>
+
+  <!-- Little details like scattered small flowers and butterflies for coloring -->
+  <g id="extra-details" fill="white" stroke="black" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Butterfly flying -->
+    <path d="M 520 740 Q 490 710 480 730 Q 470 750 510 760 Z" />
+    <path d="M 520 740 Q 550 710 560 730 Q 570 750 530 760 Z" />
+    <line x1="520" y1="735" x2="520" y2="765" stroke-width="3" />
+    <circle cx="518" cy="733" r="2" fill="black" />
+
+    <!-- Small star sparkles in air -->
+    <path d="M 200 450 L 205 465 L 220 470 L 205 475 L 200 490 L 195 475 L 180 470 L 195 465 Z" transform="scale(0.7) translate(100, 100)" />
+    <path d="M 600 550 L 604 560 L 615 563 L 604 566 L 600 576 L 596 566 L 585 563 L 596 560 Z" transform="scale(0.8) translate(150, 100)" />
   </g>
 </svg>
