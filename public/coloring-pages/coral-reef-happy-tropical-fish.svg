@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <rect width="800" height="1000" fill="white"/>
+
+  <!-- Outer Coloring Frame -->
+  <rect x="25" y="25" width="750" height="950" rx="30" ry="30" fill="none" stroke="black" stroke-width="6"/>
+
+  <!-- Bubbles Floating in Water -->
+  <g stroke="black" stroke-width="4" fill="white">
+    <!-- Near turtle and top -->
+    <circle cx="580" cy="110" r="22"/>
+    <path d="M 572 100 A 12 12 0 0 1 592 104" fill="none" stroke-linecap="round"/>
+
+    <circle cx="640" cy="160" r="14"/>
+    <circle cx="530" cy="170" r="18"/>
+    <path d="M 524 163 A 9 9 0 0 1 540 166" fill="none" stroke-linecap="round"/>
+
+    <!-- Center water bubbles -->
+    <circle cx="390" cy="260" r="28"/>
+    <path d="M 380 248 A 16 16 0 0 1 405 252" fill="none" stroke-linecap="round"/>
+
+    <circle cx="430" cy="200" r="16"/>
+    <circle cx="360" cy="330" r="12"/>
+
+    <!-- Near clownfish -->
+    <circle cx="160" cy="380" r="20"/>
+    <path d="M 152 372 A 11 11 0 0 1 170 374" fill="none" stroke-linecap="round"/>
+
+    <circle cx="210" cy="320" r="14"/>
+    <circle cx="130" cy="430" r="25"/>
+    <path d="M 120 420 A 14 14 0 0 1 143 423" fill="none" stroke-linecap="round"/>
+
+    <!-- Bottom water bubbles -->
+    <circle cx="310" cy="540" r="16"/>
+    <circle cx="490" cy="530" r="22"/>
+    <circle cx="460" cy="600" r="14"/>
+    <circle cx="680" cy="460" r="26"/>
+    <path d="M 670 448 A 15 15 0 0 1 694 452" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Background Seaweed / Plants -->
+  <g stroke="black" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="white">
+    <!-- Far Right Tall Kelp -->
+    <path d="M 710 820 C 730 730, 680 640, 715 540 C 735 480, 720 420, 700 370 C 690 425, 680 475, 695 545 C 710 615, 680 720, 690 820 Z"/>
+    <path d="M 645 830 C 625 760, 645 680, 630 610 C 615 550, 630 490, 645 440 C 635 490, 610 550, 615 620 C 620 690, 605 765, 625 830 Z"/>
+
+    <!-- Left Kelp -->
+    <path d="M 80 750 C 60 670, 95 590, 80 500 C 70 440, 90 380, 110 330 C 95 385, 75 445, 70 510 C 60 595, 80 670, 70 750 Z"/>
+  </g>
+
+  <!-- Cute Sea Turtle -->
+  <g stroke="black" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="white">
+    <!-- Back Flippers -->
+    <path d="M 600 330 C 650 335, 690 375, 685 410 C 680 435, 655 435, 625 415 C 605 400, 595 370, 600 330 Z"/>
+    <path d="M 430 230 C 445 170, 485 140, 520 150 C 540 155, 545 175, 530 200 C 515 220, 485 235, 430 230 Z"/>
+
+    <!-- Little Tail -->
+    <path d="M 640 330 C 670 340, 680 350, 675 360 C 660 365, 645 355, 635 345 Z"/>
+
+    <!-- Front Big Flipper -->
+    <path d="M 370 335 C 340 365, 305 430, 315 485 C 320 515, 345 520, 375 490 C 415 450, 435 390, 420 340 Z"/>
+
+    <!-- Turtle Head and Neck -->
+    <path d="M 380 250 C 350 240, 310 230, 275 255 C 240 285, 245 330, 280 355 C 315 375, 355 360, 385 330" fill="white"/>
+
+    <!-- Head details: Happy Eye -->
+    <circle cx="285" cy="285" r="16" fill="white"/>
+    <circle cx="282" cy="285" r="10" fill="black"/>
+    <circle cx="279" cy="280" r="3.5" fill="white"/>
+
+    <!-- Cute Smiling Mouth & Cheek -->
+    <path d="M 260 325 C 280 345, 305 335, 315 320" fill="none" stroke-width="4"/>
+    <!-- Cheek Dimple -->
+    <path d="M 308 305 C 318 310, 318 320, 312 325" fill="none" stroke-width="3"/>
+
+    <!-- Main Turtle Shell / Carapace -->
+    <path d="M 375 275 C 390 200, 500 180, 590 215 C 665 245, 670 330, 635 375 C 595 425, 475 420, 405 380 C 375 360, 365 315, 375 275 Z" fill="white" stroke-width="6"/>
+
+    <!-- Shell Rim / Edge Band -->
+    <path d="M 390 365 C 455 405, 575 410, 630 360" fill="none" stroke-width="5"/>
+
+    <!-- Large Rounded Shell Patterns for Toddler Coloring -->
+    <path d="M 435 265 C 475 240, 530 240, 560 265 C 575 285, 560 320, 530 335 C 490 350, 445 340, 425 315 C 415 295, 420 275, 435 265 Z"/>
+    <path d="M 455 245 C 470 215, 520 215, 545 240" fill="none"/>
+    <path d="M 570 270 C 605 265, 635 285, 630 315 C 625 330, 600 340, 565 330" fill="none"/>
+    <path d="M 425 315 C 400 325, 395 350, 415 370" fill="none"/>
+    <path d="M 470 345 C 475 375, 495 395, 525 395 C 545 395, 555 385, 555 340" fill="none"/>
+    <path d="M 565 335 C 585 355, 605 365, 625 355" fill="none"/>
+  </g>
+
+  <!-- Cute Baby Clownfish -->
+  <g stroke="black" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="white">
+    <!-- Tail Fin (Caudal) -->
+    <path d="M 90 535 C 50 495, 45 460, 55 450 C 70 440, 95 480, 120 505 C 95 530, 70 570, 55 560 C 45 550, 50 515, 90 535 Z"/>
+    <path d="M 65 485 C 80 500, 95 510, 110 515" fill="none" stroke-width="4"/>
+    <path d="M 65 525 C 80 518, 95 515, 110 515" fill="none" stroke-width="4"/>
+
+    <!-- Dorsal Fin (Top) -->
+    <path d="M 160 470 C 170 415, 215 410, 245 440 C 255 450, 240 475, 220 480 Z"/>
+    <path d="M 185 435 C 195 450, 205 465, 210 475" fill="none" stroke-width="4"/>
+
+    <!-- Ventral / Bottom Fin -->
+    <path d="M 175 565 C 185 605, 215 605, 225 580 C 230 570, 220 555, 205 555 Z"/>
+
+    <!-- Pectoral Fin (Front) -->
+    <g>
+      <path d="M 205 525 C 225 520, 250 535, 245 555 C 240 570, 215 570, 195 550 Z" fill="white" stroke-width="5"/>
+      <path d="M 215 533 C 225 543, 235 550, 240 553" fill="none" stroke-width="3"/>
+    </g>
+
+    <!-- Main Fish Body -->
+    <path d="M 105 515 C 115 465, 175 445, 240 465 C 295 485, 305 535, 275 565 C 225 605, 135 585, 105 515 Z" fill="white" stroke-width="6"/>
+
+    <!-- Clownfish Big Bold Stripes (Distinct colored areas for toddlers) -->
+    <!-- Head/Face Stripe -->
+    <path d="M 225 460 C 240 480, 245 530, 220 565 C 205 560, 200 550, 205 535 C 215 500, 210 475, 195 465 C 205 460, 215 458, 225 460 Z" fill="white"/>
+
+    <!-- Middle Stripe -->
+    <path d="M 160 460 C 175 480, 175 540, 155 570 C 145 565, 140 560, 145 540 C 150 510, 145 485, 135 475 C 142 468, 150 463, 160 460 Z" fill="white"/>
+
+    <!-- Big Cheerful Eye -->
+    <circle cx="265" cy="495" r="16" fill="white"/>
+    <circle cx="268" cy="495" r="10" fill="black"/>
+    <circle cx="265" cy="491" r="3.5" fill="white"/>
+
+    <!-- Happy Smile -->
+    <path d="M 285 528 C 275 545, 255 545, 250 538" fill="none" stroke-width="4"/>
+  </g>
+
+  <!-- Big Rounded Coral Reef & Sea Floor Elements -->
+  <!-- Back Coral Rocks -->
+  <g stroke="black" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="white">
+    <!-- Bulbous Brain / Mound Coral (Right) -->
+    <path d="M 480 830 C 470 740, 550 670, 630 680 C 710 690, 750 760, 740 840 Z"/>
+    <!-- Big simple contour ridges inside coral -->
+    <path d="M 530 735 C 560 710, 620 710, 650 735" fill="none"/>
+    <path d="M 505 780 C 545 750, 635 750, 680 780" fill="none"/>
+    <path d="M 550 820 C 585 795, 625 795, 660 820" fill="none"/>
+
+    <!-- Mushroom / Tube Coral (Middle-Right) -->
+    <path d="M 410 850 C 400 780, 430 730, 465 730 C 500 730, 515 780, 500 850 Z"/>
+    <ellipse cx="460" cy="735" rx="30" ry="14"/>
+
+    <path d="M 360 860 C 350 805, 375 765, 400 765 C 425 765, 435 805, 425 860 Z"/>
+    <ellipse cx="395" cy="770" rx="22" ry="10"/>
+  </g>
+
+  <!-- Large Sea Anemone (Center-Left) with Fat Friendly Tentacles -->
+  <g stroke="black" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="white">
+    <!-- Base -->
+    <path d="M 140 890 C 130 830, 290 830, 310 890 Z"/>
+
+    <!-- Chubby Rounded Tentacles -->
+    <!-- Tentacle 1 (Far Left) -->
+    <path d="M 145 845 C 110 830, 95 780, 115 745 C 135 715, 165 745, 155 785 C 150 805, 155 825, 160 840 Z"/>
+    <circle cx="118" cy="740" r="7" fill="none" stroke-width="3"/>
+
+    <!-- Tentacle 2 -->
+    <path d="M 165 835 C 145 785, 140 720, 170 680 C 195 650, 225 680, 205 730 C 195 760, 190 800, 190 835 Z"/>
+    <circle cx="178" cy="675" r="7" fill="none" stroke-width="3"/>
+
+    <!-- Tentacle 3 (Tall Middle) -->
+    <path d="M 200 830 C 190 770, 205 700, 235 655 C 265 620, 295 655, 275 710 C 255 750, 240 790, 235 830 Z"/>
+    <circle cx="246" cy="650" r="7" fill="none" stroke-width="3"/>
+
+    <!-- Tentacle 4 (Reaching Right toward fish) -->
+    <path d="M 235 835 C 245 785, 275 735, 315 710 C 350 690, 370 725, 335 760 C 305 790, 275 810, 265 840 Z"/>
+    <circle cx="330" cy="715" r="7" fill="none" stroke-width="3"/>
+
+    <!-- Tentacle 5 (Far Right Low) -->
+    <path d="M 265 845 C 290 820, 330 800, 360 815 C 385 830, 375 865, 340 870 C 310 875, 290 860, 275 855 Z"/>
+    <circle cx="360" cy="828" r="6" fill="none" stroke-width="3"/>
+
+    <!-- Front overlapping tentacles for depth and toddler interest -->
+    <path d="M 175 850 C 160 815, 180 770, 210 765 C 235 760, 240 795, 225 825 C 215 845, 200 855, 185 855 Z"/>
+    <path d="M 225 855 C 230 825, 260 800, 285 815 C 305 830, 295 860, 265 865 Z"/>
+  </g>
+
+  <!-- Rolling Sandy Ocean Bottom -->
+  <g stroke="black" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="white">
+    <!-- Back Sand Ridge -->
+    <path d="M 25 890 C 150 860, 320 880, 440 860 C 580 840, 680 880, 775 850 L 775 975 L 25 975 Z"/>
+    <!-- Front Sand Hill -->
+    <path d="M 25 925 C 180 890, 310 930, 480 895 C 620 865, 710 915, 775 895 L 775 975 L 25 975 Z"/>
+  </g>
+
+  <!-- Big Cute Starfish on the Seabed -->
+  <g stroke="black" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="white">
+    <!-- Starfish Body: rounded plump arms -->
+    <path d="M 590 890 
+             C 600 855, 620 855, 625 890 
+             C 645 890, 675 895, 665 920 
+             C 650 940, 630 945, 635 970 
+             C 620 985, 600 975, 595 955 
+             C 575 965, 555 950, 560 930 
+             C 565 910, 575 895, 590 890 Z" stroke-width="5"/>
+
+    <!-- Happy Face on Starfish -->
+    <!-- Eyes -->
+    <circle cx="600" cy="918" r="4" fill="black"/>
+    <circle cx="618" cy="918" r="4" fill="black"/>
+    <!-- Smile -->
+    <path d="M 604 928 C 609 934, 615 934, 619 928" fill="none" stroke-width="3"/>
+
+    <!-- Suction cups / decorative dots on arms -->
+    <circle cx="610" cy="872" r="3.5" fill="none" stroke-width="2.5"/>
+    <circle cx="650" cy="912" r="3.5" fill="none" stroke-width="2.5"/>
+    <circle cx="628" cy="955" r="3.5" fill="none" stroke-width="2.5"/>
+    <circle cx="585" cy="948" r="3.5" fill="none" stroke-width="2.5"/>
+    <circle cx="575" cy="915" r="3.5" fill="none" stroke-width="2.5"/>
+  </g>
+
+  <!-- Little Sea Shells and Pebbles on Sand for Extra Fun -->
+  <g stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="white">
+    <!-- Round Shell Left -->
+    <path d="M 90 945 C 90 920, 130 920, 130 945 C 130 955, 90 955, 90 945 Z"/>
+    <path d="M 110 922 L 110 952" stroke-width="3"/>
+    <path d="M 100 928 L 105 952" stroke-width="3"/>
+    <path d="M 120 928 L 115 952" stroke-width="3"/>
+
+    <!-- Smooth Pebbles -->
+    <ellipse cx="155" cy="955" rx="14" ry="9"/>
+    <ellipse cx="180" cy="960" rx="9" ry="6"/>
+
+    <ellipse cx="490" cy="940" rx="18" ry="11"/>
+    <ellipse cx="520" cy="950" rx="10" ry="7"/>
+
+    <ellipse cx="705" cy="945" rx="16" ry="10"/>
+    <ellipse cx="730" cy="952" rx="9" ry="6"/>
+  </g>
+</svg>
