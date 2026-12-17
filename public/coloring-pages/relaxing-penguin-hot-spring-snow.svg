@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <rect width="800" height="1000" fill="white"/>
+
+  <!-- SKY & BACKGROUND -->
+  <!-- Falling Snowflakes -->
+  <g stroke="black" stroke-width="4" stroke-linecap="round" fill="white">
+    <!-- Large Simple Snowflakes -->
+    <circle cx="120" cy="100" r="10"/>
+    <circle cx="280" cy="70" r="8"/>
+    <circle cx="450" cy="80" r="12"/>
+    <circle cx="680" cy="90" r="9"/>
+    <circle cx="730" cy="220" r="11"/>
+    <circle cx="90" cy="250" r="9"/>
+    <circle cx="200" cy="220" r="7"/>
+    <circle cx="630" cy="260" r="8"/>
+    
+    <!-- Star-style Snowflakes -->
+    <path d="M 380 140 L 380 170 M 365 155 L 395 155"/>
+    <path d="M 560 130 L 560 160 M 545 145 L 575 145"/>
+    <path d="M 150 180 L 150 204 M 138 192 L 162 192"/>
+    <path d="M 700 340 L 700 364 M 688 352 L 712 352"/>
+  </g>
+
+  <!-- Distant Mountains with Snow Caps -->
+  <g stroke="black" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="white">
+    <!-- Mountain Left -->
+    <path d="M -30 380 L 180 160 L 390 380 Z"/>
+    <path d="M 180 160 L 120 220 Q 150 240 180 220 Q 210 240 240 220 Z"/>
+    
+    <!-- Mountain Right -->
+    <path d="M 320 380 L 560 130 L 830 380 Z"/>
+    <path d="M 560 130 L 490 205 Q 525 230 560 210 Q 595 230 630 205 Z"/>
+
+    <!-- Gentle Rolling Snow Hills -->
+    <path d="M -20 440 Q 180 340 400 390 T 820 370 L 820 520 L -20 520 Z"/>
+  </g>
+
+  <!-- Pine Trees on Hills -->
+  <g stroke="black" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="white">
+    <!-- Left Tree -->
+    <path d="M 60 410 L 60 440 L 80 440 L 80 410 Z"/>
+    <path d="M 70 300 L 35 345 Q 70 355 105 345 Z"/>
+    <path d="M 70 335 L 25 380 Q 70 395 115 380 Z"/>
+    <path d="M 70 370 L 15 415 Q 70 430 125 415 Z"/>
+
+    <!-- Right Tree -->
+    <path d="M 720 390 L 720 420 L 740 420 L 740 390 Z"/>
+    <path d="M 730 290 L 695 335 Q 730 345 765 335 Z"/>
+    <path d="M 730 325 L 685 370 Q 730 385 775 370 Z"/>
+    <path d="M 730 360 L 675 405 Q 730 420 785 405 Z"/>
+  </g>
+
+  <!-- STEAM CURLS (Rising from spring) -->
+  <g stroke="black" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M 220 420 C 190 360 240 320 210 260 C 190 220 230 180 205 140"/>
+    <path d="M 380 390 C 410 330 360 280 390 220 C 410 180 380 140 400 100"/>
+    <path d="M 540 410 C 510 350 560 300 530 240 C 510 200 550 160 525 120"/>
+    <path d="M 640 440 C 670 390 630 340 660 290"/>
+    <!-- Small steam puffs -->
+    <path d="M 290 340 C 275 315 295 295 285 270"/>
+    <path d="M 460 330 C 445 305 465 285 455 260"/>
+  </g>
+
+  <!-- NATURAL HOT SPRING POOL (Background Rim & Water) -->
+  <!-- Back Snow Bank -->
+  <path d="M 80 500 C 150 450 650 450 720 500 C 760 530 780 570 780 620 C 780 750 750 880 720 920 C 600 970 200 970 80 920 C 50 880 20 750 20 620 C 20 570 40 530 80 500 Z" fill="white" stroke="black" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Back Rocks of the Pool -->
+  <g stroke="black" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="white">
+    <ellipse cx="140" cy="520" rx="45" ry="30"/>
+    <ellipse cx="220" cy="495" rx="50" ry="32"/>
+    <ellipse cx="310" cy="485" rx="55" ry="30"/>
+    <ellipse cx="410" cy="480" rx="60" ry="32"/>
+    <ellipse cx="510" cy="485" rx="55" ry="30"/>
+    <ellipse cx="600" cy="495" rx="50" ry="32"/>
+    <ellipse cx="670" cy="525" rx="45" ry="30"/>
+  </g>
+
+  <!-- Water Surface -->
+  <path d="M 110 540 C 200 500 600 500 690 540 C 740 620 730 760 670 820 C 580 870 220 870 130 820 C 70 760 60 620 110 540 Z" fill="white" stroke="black" stroke-width="4"/>
+
+  <!-- Bamboo Water Spout (Left side) -->
+  <g stroke="black" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="white">
+    <!-- Vertical Support Posts -->
+    <path d="M 65 470 L 65 570 L 85 570 L 85 470 Z"/>
+    <line x1="65" y1="500" x2="85" y2="500"/>
+    <line x1="65" y1="540" x2="85" y2="540"/>
+    <!-- Angled Spout Pipe -->
+    <path d="M 60 495 L 140 525 L 135 550 L 55 520 Z"/>
+    <ellipse cx="137" cy="537" rx="6" ry="12"/>
+    <!-- Flowing Water Stream -->
+    <path d="M 137 545 C 135 590 148 620 152 660" fill="none" stroke-width="4"/>
+    <path d="M 143 547 C 141 590 156 620 160 660" fill="none" stroke-width="4"/>
+    <!-- Water Splashes -->
+    <path d="M 135 655 C 130 645 125 650 130 660" fill="none" stroke-width="3"/>
+    <path d="M 170 655 C 175 645 180 650 172 660" fill="none" stroke-width="3"/>
+    <circle cx="132" cy="642" r="4"/>
+    <circle cx="172" cy="645" r="3"/>
+  </g>
+
+  <!-- PENGUIN 1 (Left - Relaxing Big Penguin) -->
+  <g stroke="black" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Body in Water -->
+    <path d="M 205 660 C 195 590 220 520 285 510 C 350 520 375 590 365 660 C 350 710 220 710 205 660 Z" fill="white"/>
+
+    <!-- White Tummy / Face Mask -->
+    <path d="M 225 650 C 220 590 240 540 285 540 C 330 540 350 590 345 650 C 335 685 235 685 225 650 Z" fill="white"/>
+
+    <!-- Left Arm / Flipper resting on rock -->
+    <path d="M 210 590 C 175 595 155 625 175 645 C 195 655 215 635 220 615 Z" fill="white"/>
+
+    <!-- Right Arm / Flipper resting on water -->
+    <path d="M 360 600 C 390 610 405 635 390 650 C 370 660 355 640 350 620 Z" fill="white"/>
+
+    <!-- Cheeks (Blushing) -->
+    <circle cx="245" cy="585" r="9" fill="white" stroke-width="3"/>
+    <circle cx="325" cy="585" r="9" fill="white" stroke-width="3"/>
+
+    <!-- Happy Sleeping/Relaxing Eyes (^ ^) -->
+    <path d="M 238 565 Q 253 550 268 565" fill="none" stroke-width="5"/>
+    <path d="M 302 565 Q 317 550 332 565" fill="none" stroke-width="5"/>
+
+    <!-- Cute Penguin Beak -->
+    <path d="M 273 570 Q 285 563 297 570 Q 285 590 273 570 Z" fill="white"/>
+    <line x1="275" y1="572" x2="295" y2="572" stroke-width="3"/>
+
+    <!-- Folded Towel on Head -->
+    <g fill="white">
+      <rect x="245" y="480" width="80" height="28" rx="10"/>
+      <rect x="255" y="462" width="60" height="22" rx="8"/>
+      <!-- Towel Fold Lines -->
+      <line x1="265" y1="480" x2="265" y2="508" stroke-width="4"/>
+      <line x1="305" y1="480" x2="305" y2="508" stroke-width="4"/>
+    </g>
+  </g>
+
+  <!-- FLOATING WOODEN TUB WITH RUBBER DUCKY (Center) -->
+  <g stroke="black" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Tub Base & Rim -->
+    <path d="M 370 705 L 377 745 Q 415 760 453 745 L 460 705 Z" fill="white"/>
+    <ellipse cx="415" cy="705" rx="45" ry="16" fill="white"/>
+    <!-- Wood Bucket Details -->
+    <line x1="395" y1="718" x2="398" y2="752" stroke-width="3"/>
+    <line x1="435" y1="718" x2="432" y2="752" stroke-width="3"/>
+    <path d="M 374 730 Q 415 745 456 730" fill="none" stroke-width="3"/>
+
+    <!-- Mini Rubber Ducky in Tub -->
+    <!-- Tail & Body -->
+    <path d="M 400 695 C 400 680 435 680 432 698 C 420 705 405 705 400 695 Z" fill="white" stroke-width="4"/>
+    <!-- Ducky Head -->
+    <circle cx="412" cy="678" r="12" fill="white" stroke-width="4"/>
+    <!-- Ducky Beak -->
+    <path d="M 404 679 Q 394 682 404 686 Z" fill="white" stroke-width="3"/>
+    <!-- Ducky Eye -->
+    <circle cx="412" cy="675" r="2.5" fill="white" stroke-width="3"/>
+  </g>
+
+  <!-- PENGUIN 2 (Right - Happy Bathing Penguin) -->
+  <g stroke="black" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Body in Water -->
+    <path d="M 475 660 C 465 595 495 530 550 525 C 610 530 635 595 625 660 C 610 710 490 710 475 660 Z" fill="white"/>
+
+    <!-- White Face Mask / Belly -->
+    <path d="M 490 650 C 485 595 505 550 550 550 C 595 550 615 595 610 650 C 600 685 500 685 490 650 Z" fill="white"/>
+
+    <!-- Left Flipper (Resting on tub/water) -->
+    <path d="M 480 610 C 455 625 455 645 475 650 C 490 650 495 635 495 620 Z" fill="white"/>
+
+    <!-- Right Flipper (Waving Happily) -->
+    <path d="M 615 590 C 650 565 670 585 650 615 C 635 630 615 620 610 605 Z" fill="white"/>
+
+    <!-- Blushing Cheeks -->
+    <circle cx="515" cy="600" r="8" fill="white" stroke-width="3"/>
+    <circle cx="585" cy="600" r="8" fill="white" stroke-width="3"/>
+
+    <!-- Big Happy Eyes (Coloring Book Friendly Outlines) -->
+    <!-- Left Eye (Open & Cheerful) -->
+    <ellipse cx="525" cy="580" rx="10" ry="12" fill="white" stroke-width="4"/>
+    <circle cx="525" cy="580" r="5" fill="white" stroke-width="3"/>
+    <!-- Right Eye (Winking Happy Arc) -->
+    <path d="M 570 582 Q 582 570 595 582" fill="none" stroke-width="5"/>
+    <path d="M 590 573 L 596 567" stroke-width="3"/>
+
+    <!-- Cute Smiling Beak -->
+    <path d="M 542 585 Q 552 578 562 585 Q 552 605 542 585 Z" fill="white"/>
+    <line x1="544" y1="587" x2="560" y2="587" stroke-width="3"/>
+
+    <!-- Folded Towel on Head -->
+    <g fill="white">
+      <rect x="515" y="495" width="70" height="25" rx="9"/>
+      <rect x="525" y="478" width="50" height="20" rx="7"/>
+      <!-- Towel Fold Lines -->
+      <line x1="535" y1="495" x2="535" y2="520" stroke-width="4"/>
+      <line x1="565" y1="495" x2="565" y2="520" stroke-width="4"/>
+    </g>
+  </g>
+
+  <!-- WATER RIPPLE LINES -->
+  <g stroke="black" stroke-width="4" stroke-linecap="round" fill="none">
+    <!-- Ripples around Penguin 1 -->
+    <path d="M 185 665 C 220 680 270 680 300 665"/>
+    <path d="M 170 685 C 210 705 280 705 310 685"/>
+    <!-- Ripples around Penguin 2 -->
+    <path d="M 480 675 C 520 690 580 690 620 675"/>
+    <path d="M 500 695 C 530 710 580 710 610 695"/>
+    <!-- Ripples around Tub -->
+    <path d="M 360 740 C 380 755 440 755 465 740"/>
+    <path d="M 345 760 C 380 780 450 780 485 760"/>
+    <!-- Ambient ripples -->
+    <path d="M 230 600 C 260 608 280 608 300 600"/>
+    <path d="M 570 615 C 590 622 610 622 630 615"/>
+    <path d="M 210 735 C 240 745 280 745 300 735"/>
+  </g>
+
+  <!-- FOREGROUND ROCKS ENCLOSING THE HOT SPRING -->
+  <!-- Rocks form the front edge and overlap water for depth -->
+  <g stroke="black" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="white">
+    <!-- Rock Left 1 -->
+    <path d="M 40 680 C 40 620 110 610 130 660 C 145 700 120 740 70 740 C 45 740 40 710 40 680 Z"/>
+    <!-- Rock Left 2 -->
+    <path d="M 65 740 C 75 680 160 670 180 720 C 195 760 170 810 110 810 C 75 810 60 775 65 740 Z"/>
+    <!-- Rock Bottom-Left 3 -->
+    <path d="M 130 800 C 150 740 240 730 270 780 C 290 820 260 880 180 870 C 140 865 125 835 130 800 Z"/>
+    <!-- Rock Bottom-Center 4 -->
+    <path d="M 245 840 C 265 780 375 770 410 820 C 430 860 395 915 310 910 C 260 905 240 875 245 840 Z"/>
+    <!-- Rock Bottom-Right 5 -->
+    <path d="M 385 830 C 410 775 520 770 550 820 C 570 860 545 915 460 915 C 405 915 380 875 385 830 Z"/>
+    <!-- Rock Bottom-Right 6 -->
+    <path d="M 525 800 C 545 740 640 735 670 780 C 695 820 670 880 590 875 C 545 870 520 835 525 800 Z"/>
+    <!-- Rock Right 7 -->
+    <path d="M 640 720 C 655 660 740 660 755 710 C 770 750 750 800 690 800 C 650 800 635 760 640 720 Z"/>
+    <!-- Rock Far Right 8 -->
+    <path d="M 680 620 C 680 570 760 570 770 620 C 780 660 760 700 710 700 C 685 700 680 660 680 620 Z"/>
+  </g>
+
+  <!-- PILLOWY SNOW CAPS ON FOREGROUND ROCKS -->
+  <g stroke="black" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="white">
+    <!-- Snow on Rock Left 2 -->
+    <path d="M 85 725 Q 120 705 155 720 Q 165 735 150 745 Q 120 735 90 745 Z"/>
+    <!-- Snow on Rock 3 -->
+    <path d="M 155 780 Q 200 760 245 775 Q 255 795 235 805 Q 195 795 160 805 Z"/>
+    <!-- Snow on Rock 4 -->
+    <path d="M 280 815 Q 330 795 380 810 Q 390 830 370 840 Q 330 830 285 840 Z"/>
+    <!-- Snow on Rock 5 -->
+    <path d="M 425 805 Q 470 790 515 805 Q 525 825 505 835 Q 465 825 430 835 Z"/>
+    <!-- Snow on Rock 6 -->
+    <path d="M 560 775 Q 600 760 640 775 Q 650 795 630 805 Q 595 795 565 805 Z"/>
+  </g>
+
+  <!-- PUFFY SNOW DRIFTS AT BOTTOM CORNERS -->
+  <g stroke="black" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="white">
+    <!-- Bottom Left Drift -->
+    <path d="M -20 890 Q 60 870 120 910 Q 160 935 150 1020 L -20 1020 Z"/>
+    <!-- Bottom Right Drift -->
+    <path d="M 820 890 Q 740 870 680 910 Q 640 935 650 1020 L 820 1020 Z"/>
+    <!-- Bottom Center Mound -->
+    <path d="M 130 1010 Q 250 940 400 950 Q 550 940 670 1010 Z"/>
+  </g>
+</svg>
