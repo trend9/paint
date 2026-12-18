@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <rect width="800" height="1000" fill="white"/>
+
+  <!-- Page Border -->
+  <rect x="25" y="25" width="750" height="950" rx="30" ry="30" fill="none" stroke="black" stroke-width="5"/>
+
+  <!-- Sky Elements -->
+  <g id="sun" stroke="black" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Sun rays -->
+    <line x1="120" y1="55" x2="120" y2="35"/>
+    <line x1="165" y1="75" x2="182" y2="62"/>
+    <line x1="185" y1="120" x2="205" y2="120"/>
+    <line x1="165" y1="165" x2="182" y2="178"/>
+    <line x1="120" y1="185" x2="120" y2="205"/>
+    <line x1="75" y1="165" x2="58" y2="178"/>
+    <line x1="55" y1="120" x2="35" y2="120"/>
+    <line x1="75" y1="75" x2="58" y2="62"/>
+    <!-- Sun center -->
+    <circle cx="120" cy="120" r="45" fill="white"/>
+    <!-- Sun smile face -->
+    <circle cx="105" cy="112" r="5" fill="white"/>
+    <circle cx="135" cy="112" r="5" fill="white"/>
+    <path d="M 107 130 Q 120 144 133 130" fill="none"/>
+  </g>
+
+  <!-- Clouds -->
+  <g id="clouds" stroke="black" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="white">
+    <!-- Right cloud -->
+    <path d="M 590 140 
+             A 30 30 0 0 1 640 115 
+             A 40 40 0 0 1 705 130 
+             A 30 30 0 0 1 735 170 
+             A 25 25 0 0 1 710 205 
+             L 580 205 
+             A 25 25 0 0 1 565 175 
+             A 25 25 0 0 1 590 140 Z"/>
+    <!-- Left small cloud -->
+    <path d="M 270 200 
+             A 25 25 0 0 1 310 180 
+             A 30 30 0 0 1 360 195 
+             A 20 20 0 0 1 375 225 
+             L 260 225 
+             A 20 20 0 0 1 270 200 Z"/>
+  </g>
+
+  <!-- Flight trail of the ladybug -->
+  <g id="flight-trail" stroke="black" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 14" fill="none">
+    <path d="M 210 490 C 230 430, 290 410, 310 470 C 330 530, 270 560, 260 500 C 250 430, 310 380, 370 410"/>
+  </g>
+
+  <!-- Rolling Ground & Hills -->
+  <g id="ground" stroke="black" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="white">
+    <path d="M 25 910 Q 200 870 420 905 Q 610 935 775 885 L 775 975 L 25 975 Z"/>
+    <path d="M 25 940 Q 220 910 450 945 Q 620 970 775 930 L 775 975 L 25 975 Z"/>
+    <!-- Grass clumps -->
+    <path d="M 90 890 C 85 865, 75 850, 65 845 C 80 855, 95 860, 100 885 C 105 860, 120 850, 130 845 C 120 860, 115 875, 115 890"/>
+    <path d="M 700 870 C 695 845, 685 830, 675 825 C 690 835, 705 840, 710 865 C 715 840, 730 830, 740 825 C 730 840, 725 855, 725 870"/>
+  </g>
+
+  <!-- Daisy 1 (Left Flower) -->
+  <g id="daisy-left" stroke="black" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="white">
+    <!-- Leaves -->
+    <path d="M 180 770 C 120 760, 90 710, 105 670 C 130 690, 160 720, 175 745 Z"/>
+    <path d="M 105 670 Q 145 715 175 745" fill="none"/>
+    <path d="M 195 820 C 240 820, 270 780, 260 740 C 235 760, 210 785, 195 805 Z"/>
+    <path d="M 260 740 Q 225 775 195 805" fill="none"/>
+    <!-- Stem -->
+    <path d="M 190 650 Q 170 760 190 920" fill="none"/>
+    <!-- Petals -->
+    <path d="M 185 585 C 170 540, 140 545, 140 565 C 140 585, 165 605, 175 615 Z"/>
+    <path d="M 160 615 C 125 585, 105 605, 115 625 C 125 645, 150 645, 170 640 Z"/>
+    <path d="M 160 655 C 115 660, 110 685, 125 700 C 140 715, 165 695, 175 675 Z"/>
+    <path d="M 185 680 C 160 715, 175 735, 195 735 C 215 735, 215 705, 205 685 Z"/>
+    <path d="M 215 675 C 230 710, 255 715, 270 700 C 285 685, 265 660, 235 650 Z"/>
+    <path d="M 235 635 C 270 635, 285 615, 275 595 C 265 575, 240 585, 220 610 Z"/>
+    <path d="M 215 600 C 235 565, 220 540, 200 545 C 180 550, 185 580, 195 605 Z"/>
+    <!-- Flower Center -->
+    <circle cx="200" cy="640" r="35" fill="white"/>
+  </g>
+
+  <!-- Daisy 2 (Right Flower) -->
+  <g id="daisy-right" stroke="black" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="white">
+    <!-- Leaves -->
+    <path d="M 590 780 C 530 780, 500 740, 515 700 C 540 720, 570 745, 585 765 Z"/>
+    <path d="M 515 700 Q 555 740 585 765" fill="none"/>
+    <path d="M 610 820 C 665 810, 695 765, 685 725 C 660 750, 630 780, 610 800 Z"/>
+    <path d="M 685 725 Q 645 770 610 800" fill="none"/>
+    <!-- Stem -->
+    <path d="M 600 640 Q 615 760 595 915" fill="none"/>
+    <!-- Petals -->
+    <path d="M 595 575 C 585 530, 555 530, 550 555 C 545 580, 570 600, 580 610 Z"/>
+    <path d="M 565 605 C 530 580, 510 595, 515 620 C 520 645, 550 645, 570 635 Z"/>
+    <path d="M 565 650 C 525 660, 520 685, 535 705 C 550 725, 575 700, 585 675 Z"/>
+    <path d="M 595 675 C 575 715, 595 735, 615 735 C 635 735, 635 700, 620 675 Z"/>
+    <path d="M 625 665 C 655 695, 680 690, 690 675 C 700 660, 680 635, 645 635 Z"/>
+    <path d="M 635 625 C 675 620, 685 595, 675 575 C 665 555, 635 570, 620 600 Z"/>
+    <path d="M 615 590 C 630 555, 610 535, 590 540 C 570 545, 580 575, 595 595 Z"/>
+    <!-- Flower Center -->
+    <circle cx="605" cy="635" r="34" fill="white"/>
+  </g>
+
+  <!-- Daisy 3 (Center Large Flower) -->
+  <g id="daisy-center" stroke="black" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="white">
+    <!-- Leaves -->
+    <path d="M 380 810 C 300 810, 260 740, 280 690 C 315 720, 350 760, 375 785 Z"/>
+    <path d="M 280 690 Q 330 750 375 785" fill="none"/>
+    <path d="M 420 840 C 490 840, 540 780, 520 730 C 490 760, 450 800, 420 820 Z"/>
+    <path d="M 520 730 Q 470 785 420 820" fill="none"/>
+    <!-- Stem -->
+    <path d="M 400 660 L 400 930" fill="none"/>
+    <!-- 10 Large Petals -->
+    <!-- Top -->
+    <path d="M 382 585 C 370 510, 430 510, 418 585 Z"/>
+    <!-- Top-Right -->
+    <path d="M 416 595 C 470 540, 515 580, 442 623 Z"/>
+    <!-- Right-Top -->
+    <path d="M 436 617 C 510 595, 530 655, 447 651 Z"/>
+    <!-- Right-Bottom -->
+    <path d="M 438 649 C 520 680, 485 735, 430 677 Z"/>
+    <!-- Bottom-Right -->
+    <path d="M 417 675 C 455 745, 400 775, 388 689 Z"/>
+    <!-- Bottom-Left -->
+    <path d="M 383 689 C 370 775, 315 745, 353 675 Z"/>
+    <!-- Left-Bottom -->
+    <path d="M 340 677 C 285 735, 250 680, 332 649 Z"/>
+    <!-- Left-Top -->
+    <path d="M 323 651 C 240 655, 260 595, 334 617 Z"/>
+    <!-- Top-Left -->
+    <path d="M 328 623 C 255 580, 300 540, 354 595 Z"/>
+    <!-- Flower Center -->
+    <circle cx="385" cy="637" r="50" fill="white"/>
+    <!-- Daisy Center Smiling Face -->
+    <circle cx="370" cy="627" r="6" fill="white"/>
+    <circle cx="400" cy="627" r="6" fill="white"/>
+    <path d="M 372 647 Q 385 660 398 647" fill="none"/>
+  </g>
+
+  <!-- Happy Ladybug -->
+  <g id="ladybug">
+    <!-- Flutter Wings (Translucent underlying wings) -->
+    <g id="inner-wings" stroke="black" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="white">
+      <!-- Left Under-Wing -->
+      <path d="M 380 340 C 300 280, 210 330, 230 400 C 245 445, 320 420, 375 375 Z"/>
+      <path d="M 260 365 C 295 365, 335 370, 365 375" fill="none" stroke-width="4"/>
+      <!-- Right Under-Wing -->
+      <path d="M 440 340 C 520 280, 610 330, 590 400 C 575 445, 500 420, 445 375 Z"/>
+      <path d="M 560 365 C 525 365, 485 370, 455 375" fill="none" stroke-width="4"/>
+    </g>
+
+    <!-- Ladybug Legs -->
+    <g id="legs" stroke="black" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <!-- Left Legs -->
+      <path d="M 350 380 Q 305 385, 295 410"/>
+      <path d="M 355 410 Q 315 430, 310 460"/>
+      <path d="M 370 440 Q 345 475, 340 505"/>
+      <!-- Right Legs -->
+      <path d="M 470 380 Q 515 385, 525 410"/>
+      <path d="M 465 410 Q 505 430, 510 460"/>
+      <path d="M 450 440 Q 475 475, 480 505"/>
+    </g>
+
+    <!-- Main Body Back -->
+    <ellipse cx="410" cy="410" rx="80" ry="90" fill="white" stroke="black" stroke-width="5"/>
+
+    <!-- Left Wing Shell (Elytron) -->
+    <path d="M 405 340 C 340 330, 270 390, 290 470 C 305 525, 385 520, 405 500 C 405 440, 405 370, 405 340 Z" 
+          fill="white" stroke="black" stroke-width="5" stroke-linejoin="round"/>
+    
+    <!-- Right Wing Shell (Elytron) -->
+    <path d="M 415 340 C 480 330, 550 390, 530 470 C 515 525, 435 520, 415 500 C 415 440, 415 370, 415 340 Z" 
+          fill="white" stroke="black" stroke-width="5" stroke-linejoin="round"/>
+
+    <!-- Wing Spots (Circles to color) -->
+    <g id="spots" stroke="black" stroke-width="5" fill="white">
+      <!-- Left Wing Spots -->
+      <circle cx="340" cy="385" r="16"/>
+      <circle cx="335" cy="450" r="18"/>
+      <circle cx="380" cy="475" r="13"/>
+      <circle cx="380" cy="415" r="14"/>
+      <!-- Right Wing Spots -->
+      <circle cx="480" cy="385" r="16"/>
+      <circle cx="485" cy="450" r="18"/>
+      <circle cx="440" cy="475" r="13"/>
+      <circle cx="440" cy="415" r="14"/>
+    </g>
+
+    <!-- Antennae -->
+    <g id="antennae" stroke="black" stroke-width="5" stroke-linecap="round" fill="white">
+      <path d="M 385 270 C 360 230, 315 220, 295 240" fill="none"/>
+      <circle cx="290" cy="245" r="12"/>
+      <path d="M 435 270 C 460 230, 505 220, 525 240" fill="none"/>
+      <circle cx="530" cy="245" r="12"/>
+    </g>
+
+    <!-- Ladybug Head -->
+    <ellipse cx="410" cy="300" rx="60" ry="50" fill="white" stroke="black" stroke-width="5"/>
+
+    <!-- Big Cute Eyes -->
+    <g id="eyes" stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Left Eye -->
+      <ellipse cx="385" cy="290" rx="20" ry="24" fill="white"/>
+      <circle cx="385" cy="290" r="12" fill="white"/>
+      <circle cx="380" cy="284" r="5" fill="white"/>
+      <!-- Right Eye -->
+      <ellipse cx="435" cy="290" rx="20" ry="24" fill="white"/>
+      <circle cx="435" cy="290" r="12" fill="white"/>
+      <circle cx="430" cy="284" r="5" fill="white"/>
+    </g>
+
+    <!-- Cheeks and Big Smile -->
+    <g id="face-details" stroke="black" stroke-width="4" stroke-linecap="round">
+      <!-- Rosy Cheeks -->
+      <ellipse cx="360" cy="318" rx="8" ry="5" fill="white"/>
+      <ellipse cx="460" cy="318" rx="8" ry="5" fill="white"/>
+      <!-- Cute Smile with Tongue outline -->
+      <path d="M 385 315 Q 410 350, 435 315" fill="white" stroke-width="5"/>
+      <path d="M 395 328 Q 410 342, 425 328" fill="white"/>
+    </g>
+  </g>
+
+  <!-- Little Flutter Sparkles/Hearts -->
+  <g id="decorations" stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="white">
+    <!-- Mini floating heart -->
+    <path d="M 230 310 C 230 295, 210 295, 210 310 C 210 325, 230 338, 230 345 C 230 338, 250 325, 250 310 C 250 295, 230 295, 230 310 Z"/>
+    <!-- Small star / sparkle near daisy -->
+    <path d="M 680 470 L 680 490 M 670 480 L 690 480"/>
+    <path d="M 140 450 L 140 466 M 132 458 L 148 458"/>
+  </g>
+</svg>
