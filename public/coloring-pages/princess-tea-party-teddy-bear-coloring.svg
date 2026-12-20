@@ -1,0 +1,288 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <!-- Background / Base Setup -->
+  <rect width="800" height="1000" fill="white" />
+
+  <!-- Global Styles for Coloring Book Lines -->
+  <style>
+    .outline {
+      stroke: black;
+      stroke-width: 4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: white;
+    }
+    .open-outline {
+      stroke: black;
+      stroke-width: 4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+  </style>
+
+  <!-- BACKGROUND: Magical Castle Garden Elements -->
+  <g id="background-garden">
+    <!-- Rolling Hills / Ground -->
+    <path class="outline" d="M 0 850 Q 200 800 400 850 Q 600 900 800 830 L 800 1000 L 0 1000 Z" />
+    <path class="open-outline" d="M 150 875 Q 250 850 350 890" />
+    <path class="open-outline" d="M 550 880 Q 650 850 720 895" />
+
+    <!-- Distant Castle Towers & Walls -->
+    <path class="outline" d="M 120 750 L 120 550 Q 120 520 150 520 L 190 520 Q 220 520 220 550 L 220 720" />
+    <!-- Castle Turret Roof Left -->
+    <path class="outline" d="M 100 520 L 155 430 L 210 520 Z" />
+    <!-- Castle Flag Left -->
+    <path class="outline" d="M 155 430 L 155 390 L 200 410 L 155 425" />
+
+    <!-- Castle Center & Arch -->
+    <path class="outline" d="M 220 730 L 220 480 Q 220 450 250 450 L 290 450 Q 320 450 320 480 L 320 740" />
+    <path class="outline" d="M 200 450 L 270 350 L 340 450 Z" />
+    <path class="open-outline" d="M 270 350 L 270 320" />
+    <circle class="outline" cx="270" cy="310" r="10" />
+
+    <!-- Castle Right Tower -->
+    <path class="outline" d="M 320 740 L 320 550 Q 320 520 350 520 L 390 520 Q 420 520 420 550 L 420 750" />
+    <path class="outline" d="M 300 520 L 370 430 L 440 520 Z" />
+
+    <!-- Castle Windows -->
+    <path class="outline" d="M 150 580 Q 170 560 190 580 L 190 620 L 150 620 Z" />
+    <path class="outline" d="M 250 530 Q 270 510 290 530 L 290 570 L 250 570 Z" />
+    <circle class="outline" cx="370" cy="580" r="20" />
+
+    <!-- Cute Big Sun -->
+    <circle class="outline" cx="680" cy="180" r="70" />
+    <!-- Sun Rays -->
+    <path class="open-outline" d="M 680 80 L 680 50" />
+    <path class="open-outline" d="M 680 280 L 680 310" />
+    <path class="open-outline" d="M 580 180 L 550 180" />
+    <path class="open-outline" d="M 780 180 L 810 180" />
+    <path class="open-outline" d="M 610 110 L 590 90" />
+    <path class="open-outline" d="M 750 250 L 770 270" />
+    <path class="open-outline" d="M 610 250 L 590 270" />
+    <path class="open-outline" d="M 750 110 L 770 90" />
+    <!-- Sun Face -->
+    <circle class="outline" cx="655" cy="165" r="8" fill="black" />
+    <circle class="outline" cx="705" cy="165" r="8" fill="black" />
+    <path class="open-outline" d="M 670 190 Q 680 205 690 190" />
+
+    <!-- Fluffy Clouds -->
+    <path class="outline" d="M 80 220 Q 60 190 90 170 Q 110 140 150 160 Q 190 140 210 170 Q 240 190 220 220 Z" />
+    <path class="outline" d="M 450 150 Q 430 120 460 100 Q 480 70 520 90 Q 560 70 580 100 Q 610 120 590 150 Z" />
+
+    <!-- Flowers in Garden -->
+    <!-- Flower 1 -->
+    <circle class="outline" cx="80" cy="900" r="25" />
+    <circle class="outline" cx="80" cy="900" r="10" />
+    <path class="open-outline" d="M 80 925 L 80 960" />
+    <path class="outline" d="M 80 940 Q 60 930 65 950 Z" />
+    <!-- Flower 2 -->
+    <circle class="outline" cx="720" cy="870" r="25" />
+    <circle class="outline" cx="720" cy="870" r="10" />
+    <path class="open-outline" d="M 720 895 L 720 940" />
+    <path class="outline" d="M 720 910 Q 740 900 735 930 Z" />
+    <!-- Flower 3 -->
+    <circle class="outline" cx="180" cy="920" r="20" />
+    <circle class="outline" cx="180" cy="920" r="8" />
+    <path class="open-outline" d="M 180 940 L 180 980" />
+  </g>
+
+  <!-- TEA PARTY SETUP: Table, Teapot, Cups, Cupcakes -->
+  <g id="tea-party-table">
+    <!-- Picnic Blanket under table -->
+    <path class="outline" d="M 230 750 Q 420 700 610 750 Q 650 850 580 900 Q 420 930 260 900 Q 190 830 230 750 Z" />
+    <!-- Blanket pattern (simple grid lines) -->
+    <path class="open-outline" d="M 280 780 Q 420 750 560 790" />
+    <path class="open-outline" d="M 250 830 Q 420 810 590 840" />
+    <path class="open-outline" d="M 330 760 Q 320 840 310 915" />
+    <path class="open-outline" d="M 480 755 Q 490 835 500 905" />
+
+    <!-- Table Top (Oval) -->
+    <ellipse cx="420" cy="740" rx="130" ry="45" class="outline" />
+    <!-- Table Cloth Skirt -->
+    <path class="outline" d="M 290 740 Q 420 770 550 740 Q 560 820 540 825 Q 420 850 300 825 Q 280 820 290 740 Z" />
+    <!-- Table Legs -->
+    <path class="open-outline" d="M 340 810 L 320 880" stroke-width="8" />
+    <path class="open-outline" d="M 500 810 L 520 880" stroke-width="8" />
+
+    <!-- Teapot -->
+    <g id="teapot">
+      <!-- Body -->
+      <ellipse cx="420" cy="710" rx="35" ry="30" class="outline" />
+      <!-- Lid -->
+      <path class="outline" d="M 395 685 Q 420 670 445 685 Z" />
+      <circle class="outline" cx="420" cy="665" r="6" />
+      <!-- Spout -->
+      <path class="outline" d="M 455 700 Q 485 690 495 670 Q 500 660 490 665 Q 470 685 450 695 Z" />
+      <!-- Handle -->
+      <path class="outline" d="M 385 695 Q 355 700 365 725 Q 375 735 385 725" />
+      <!-- Cute Smiley Face on Teapot -->
+      <circle cx="410" cy="705" r="3" fill="black" />
+      <circle cx="430" cy="705" r="3" fill="black" />
+      <path class="open-outline" d="M 416 715 Q 420 720 424 715" stroke-width="2" />
+    </g>
+
+    <!-- Tea Cup Left -->
+    <g id="cup-left">
+      <path class="outline" d="M 330 715 L 340 745 Q 355 750 370 745 L 380 715 Z" />
+      <path class="outline" d="M 325 720 Q 310 720 315 735 Q 320 745 332 735" />
+      <ellipse cx="355" cy="715" rx="25" ry="7" class="outline" />
+      <!-- Saucer -->
+      <ellipse cx="355" cy="748" rx="35" ry="6" class="outline" />
+    </g>
+
+    <!-- Cupcake Right -->
+    <g id="cupcake">
+      <!-- Wrapper -->
+      <path class="outline" d="M 470 730 L 480 755 Q 495 760 510 755 L 520 730 Z" />
+      <!-- Wrapper lines -->
+      <path class="open-outline" d="M 483 730 L 488 753" stroke-width="2" />
+      <path class="open-outline" d="M 495 730 L 497 755" stroke-width="2" />
+      <path class="open-outline" d="M 507 730 L 504 753" stroke-width="2" />
+      <!-- Frosting -->
+      <path class="outline" d="M 465 730 Q 460 715 480 710 Q 490 695 510 705 Q 530 695 530 715 Q 540 730 525 730 Z" />
+      <!-- Cherry on top -->
+      <circle class="outline" cx="495" cy="690" r="7" />
+      <path class="open-outline" d="M 495 683 Q 497 675 505 672" />
+    </g>
+  </g>
+
+  <!-- PRINCESS & TEDDY BEAR CHARACTERS -->
+  <g id="characters">
+    
+    <!-- FLUFFY TEDDY BEAR (Sitting on the right side of table/blanket) -->
+    <g id="teddy-bear">
+      <!-- Ears -->
+      <circle class="outline" cx="545" cy="625" r="18" />
+      <circle class="outline" cx="615" cy="625" r="18" />
+      <circle cx="545" cy="625" r="8" fill="white" stroke="black" stroke-width="3" />
+      <circle cx="615" cy="625" r="8" fill="white" stroke="black" stroke-width="3" />
+      
+      <!-- Head -->
+      <circle class="outline" cx="580" cy="660" r="38" />
+      
+      <!-- Eyes & Nose -->
+      <circle cx="565" cy="650" r="5" fill="black" />
+      <circle cx="595" cy="650" r="5" fill="black" />
+      <ellipse cx="580" cy="662" rx="8" ry="6" class="outline" fill="white" />
+      <path class="open-outline" d="M 580 668 L 580 675" />
+      <path class="open-outline" d="M 570 678 Q 580 686 590 678" />
+
+      <!-- Bow Tie -->
+      <path class="outline" d="M 580 695 L 560 680 L 560 710 Z" />
+      <path class="outline" d="M 580 695 L 600 680 L 600 710 Z" />
+      <circle class="outline" cx="580" cy="695" r="6" />
+
+      <!-- Body -->
+      <ellipse cx="580" cy="745" rx="35" ry="42" class="outline" />
+
+      <!-- Arms -->
+      <path class="outline" d="M 545 720 Q 520 735 535 755" />
+      <path class="outline" d="M 615 720 Q 640 735 625 755" />
+
+      <!-- Legs -->
+      <ellipse cx="550" cy="785" rx="14" ry="18" class="outline" />
+      <ellipse cx="610" cy="785" rx="14" ry="18" class="outline" />
+      
+      <!-- Little party hat on Bear -->
+      <path class="outline" d="M 565 623 L 580 585 L 595 623 Z" />
+      <circle class="outline" cx="580" cy="580" r="6" />
+    </g>
+
+
+    <!-- CUTE PRINCESS (Sitting on the left side) -->
+    <g id="princess">
+      <!-- PRINCESS HAIR (Back / Pigtails) -->
+      <circle class="outline" cx="200" cy="590" r="30" />
+      <circle class="outline" cx="290" cy="590" r="30" />
+
+      <!-- PRINCESS HEAD & FACE -->
+      <circle class="outline" cx="245" cy="570" r="45" />
+
+      <!-- Tiara / Crown -->
+      <path class="outline" d="M 220 530 L 230 500 L 245 520 L 260 500 L 270 530 Z" />
+      <circle class="outline" cx="245" cy="495" r="5" />
+
+      <!-- Face Features -->
+      <!-- Eyes (Big cute anime/toddler style with lashes) -->
+      <ellipse cx="225" cy="565" rx="7" ry="10" fill="black" />
+      <ellipse cx="265" cy="565" rx="7" ry="10" fill="black" />
+      <!-- Sparkles in eyes -->
+      <circle cx="223" cy="561" r="2.5" fill="white" />
+      <circle cx="263" cy="561" r="2.5" fill="white" />
+      <!-- Eyelashes -->
+      <path class="open-outline" d="M 216 558 Q 212 552 210 555" />
+      <path class="open-outline" d="M 274 558 Q 278 552 280 555" />
+      <!-- Cute Rosy Cheeks -->
+      <ellipse cx="215" cy="580" rx="8" ry="5" class="open-outline" />
+      <ellipse cx="275" cy="580" rx="8" ry="5" class="open-outline" />
+      <!-- Smile -->
+      <path class="open-outline" d="M 235 585 Q 245 595 255 585" />
+
+      <!-- PRINCESS BODY / DRESS -->
+      <!-- Neck -->
+      <path class="outline" d="M 235 615 L 235 630 L 255 630 L 255 615 Z" />
+      
+      <!-- Puffy Dress Top & Skirt -->
+      <path class="outline" d="M 215 630 Q 245 620 275 630 L 295 730 Q 245 760 195 730 Z" />
+
+      <!-- Dress Details (Collar & Ruffles/Hearts) -->
+      <path class="open-outline" d="M 225 635 Q 245 650 265 635" />
+      <path class="open-outline" d="M 215 680 Q 245 695 275 680" />
+      <circle class="outline" cx="245" cy="700" r="10" />
+      <path class="open-outline" d="M 245 693 Q 248 690 252 694 Q 252 700 245 707 Q 238 700 238 694 Q 242 690 245 693" /> <!-- Heart shape approximation inside circle -->
+
+      <!-- Arms (Holding a teacup) -->
+      <!-- Left arm waving / resting -->
+      <path class="outline" d="M 215 640 Q 185 645 195 670 Q 200 680 215 670" />
+      
+      <!-- Right arm reaching toward table with tiny teacup -->
+      <path class="outline" d="M 275 640 Q 305 650 315 680" />
+      <!-- Tiny Teacup in Hand -->
+      <ellipse cx="318" cy="682" rx="8" ry="4" class="outline" />
+      <path class="outline" d="M 310 682 L 314 695 L 322 695 L 326 682 Z" />
+
+      <!-- PRINCESS LEGS & SHOES (Seated posture) -->
+      <path class="outline" d="M 220 730 L 210 785 Q 210 795 225 795 L 235 730" />
+      <path class="outline" d="M 270 730 L 280 785 Q 280 795 265 795 L 255 730" />
+      <!-- Cute Shoes -->
+      <ellipse cx="218" cy="792" rx="12" ry="6" class="outline" />
+      <ellipse cx="272" cy="792" rx="12" ry="6" class="outline" />
+    </g>
+
+  </g>
+
+  <!-- FOREGROUND: Extra large cute garden elements for toddler appeal -->
+  <g id="foreground-details">
+    <!-- Ladybug on grass -->
+    <g transform="translate(130, 830)">
+      <ellipse cx="0" cy="0" rx="15" ry="12" class="outline" />
+      <circle cx="-5" cy="-3" r="3" fill="black" />
+      <circle cx="5" cy="4" r="2.5" fill="black" />
+      <circle cx="-4" cy="6" r="2" fill="black" />
+      <path class="open-outline" d="M -15 0 L 15 0" />
+      <circle cx="-15" cy="-5" r="5" class="outline" />
+      <path class="open-outline" d="M -18 -10 L -22 -15" />
+      <path class="open-outline" d="M -18 0 L -23 2" />
+    </g>
+
+    <!-- Butterfly flying -->
+    <g transform="translate(620, 480)">
+      <!-- Wings -->
+      <path class="outline" d="M 0 0 Q -30 -30 -40 -10 Q -40 20 0 20 Z" />
+      <path class="outline" d="M 0 0 Q 30 -30 40 -10 Q 40 20 0 20 Z" />
+      <path class="outline" d="M 0 10 Q -30 20 -25 40 Q -10 45 0 20 Z" />
+      <path class="outline" d="M 0 10 Q 30 20 25 40 Q 10 45 0 20 Z" />
+      <!-- Body & Antennas -->
+      <ellipse cx="0" cy="10" rx="4" ry="18" class="outline" />
+      <circle cx="0" cy="-10" r="4" class="outline" />
+      <path class="open-outline" d="M -2 -13 L -8 -22" />
+      <path class="open-outline" d="M 2 -13 L 8 -22" />
+    </g>
+  </g>
+
+  <!-- BORDER FRAME -->
+  <!-- Thick outer coloring book border with rounded corners -->
+  <rect x="25" y="25" width="750" height="950" rx="30" ry="30" fill="none" stroke="black" stroke-width="8" />
+  <rect x="35" y="35" width="730" height="930" rx="20" ry="20" fill="none" stroke="black" stroke-width="2" />
+
+</svg>
