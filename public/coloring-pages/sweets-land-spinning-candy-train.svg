@@ -1,0 +1,353 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1333" width="1000" height="1333">
+  <defs>
+    <style>
+      .outline {
+        stroke: #000000;
+        stroke-width: 5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: white;
+      }
+      .detail {
+        stroke: #000000;
+        stroke-width: 4;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+      .thin-detail {
+        stroke: #000000;
+        stroke-width: 3;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: none;
+      }
+      .dot {
+        fill: white;
+        stroke: #000000;
+        stroke-width: 3;
+      }
+    </style>
+  </defs>
+
+  <!-- Background / Page border -->
+  <rect x="25" y="25" width="950" height="1283" rx="30" class="detail" stroke-width="4" fill="white" />
+
+  <!-- BACKGROUND: Sweets Land & Lollipop Trees -->
+  <g id="background">
+    <!-- Ground / Chocolate Track Base -->
+    <path d="M 50 1100 Q 300 1050 500 1100 T 950 1050 L 950 1250 L 50 1250 Z" class="outline" fill="white"/>
+    
+    <!-- Rolling hills of candy/frosting -->
+    <path d="M 50 900 Q 200 830 350 900 T 700 880 T 950 920" class="detail" />
+    <path d="M 100 950 Q 250 880 400 950 T 800 930" class="thin-detail" />
+
+    <!-- Lollipop Tree Left 1 -->
+    <g id="lollipop-tree-1">
+      <path d="M 150 920 L 150 720" class="outline" />
+      <path d="M 130 750 Q 150 730 170 750" class="thin-detail" />
+      <path d="M 130 800 Q 150 780 170 800" class="thin-detail" />
+      <path d="M 130 850 Q 150 830 170 850" class="thin-detail" />
+      <circle cx="150" cy="650" r="70" class="outline" />
+      <path d="M 95 625 A 60 60 0 0 1 205 625" class="thin-detail" />
+      <path d="M 90 660 A 60 60 0 0 1 210 660" class="thin-detail" />
+      <path d="M 105 690 A 50 50 0 0 1 195 690" class="thin-detail" />
+    </g>
+
+    <!-- Lollipop Tree Left 2 (Small) -->
+    <g id="lollipop-tree-2">
+      <path d="M 270 890 L 270 780" class="outline" />
+      <circle cx="270" cy="730" r="45" class="outline" />
+      <circle cx="270" cy="730" r="30" class="thin-detail" />
+      <circle cx="270" cy="730" r="15" class="thin-detail" />
+    </g>
+
+    <!-- Lollipop Tree Right 1 -->
+    <g id="lollipop-tree-3">
+      <path d="M 850 930 L 850 680" class="outline" />
+      <path d="M 835 710 Q 850 690 865 710" class="thin-detail" />
+      <path d="M 835 770 Q 850 750 865 770" class="thin-detail" />
+      <path d="M 835 830 Q 850 810 865 830" class="thin-detail" />
+      <circle cx="850" cy="600" r="85" class="outline" />
+      <circle cx="850" cy="600" r="60" class="thin-detail" />
+      <circle cx="850" cy="600" r="35" class="thin-detail" />
+    </g>
+
+    <!-- Candy Cane in background -->
+    <g id="bg-candy-cane">
+      <path d="M 700 900 L 700 780 Q 700 750 725 750 Q 750 750 750 780 L 750 820" class="outline" stroke-width="4" />
+      <path d="M 685 790 L 715 795" class="thin-detail" />
+      <path d="M 688 830 L 715 835" class="thin-detail" />
+      <path d="M 688 870 L 715 875" class="thin-detail" />
+    </g>
+
+    <!-- Cute smiling cloud 1 -->
+    <g id="cloud-1" transform="translate(100, 150)">
+      <path d="M 50 80 Q 30 80 30 60 Q 30 40 50 40 Q 60 20 85 25 Q 110 10 130 35 Q 150 30 160 50 Q 170 70 150 80 Z" class="outline" />
+      <circle cx="85" cy="55" r="4" fill="black" />
+      <circle cx="125" cy="55" r="4" fill="black" />
+      <path d="M 100 65 Q 105 72 110 65" class="detail" />
+    </g>
+
+    <!-- Cute smiling cloud 2 -->
+    <g id="cloud-2" transform="translate(700, 100)">
+      <path d="M 50 80 Q 30 80 30 60 Q 30 40 50 40 Q 60 20 85 25 Q 110 10 130 35 Q 150 30 160 50 Q 170 70 150 80 Z" class="outline" />
+      <circle cx="85" cy="55" r="4" fill="black" />
+      <circle cx="125" cy="55" r="4" fill="black" />
+      <path d="M 100 65 Q 105 72 110 65" class="detail" />
+    </g>
+
+    <!-- Sun / Candy Button -->
+    <g id="candy-sun" transform="translate(480, 80)">
+      <circle cx="50" cy="50" r="45" class="outline" />
+      <path d="M 50 5 L 50 95" class="thin-detail" />
+      <path d="M 5 50 L 95 50" class="thin-detail" />
+      <path d="M 18 18 L 82 82" class="thin-detail" />
+      <path d="M 18 82 L 82 18" class="thin-detail" />
+      <circle cx="50" cy="50" r="25" class="outline" />
+      <circle cx="40" cy="40" r="5" fill="black" />
+      <circle cx="60" cy="40" r="5" fill="black" />
+      <path d="M 45 55 Q 50 62 55 55" class="detail" />
+    </g>
+  </g>
+
+  <!-- FOREGROUND: Chocolate Track & Train -->
+  <g id="train-and-track">
+    <!-- Chocolate Track -->
+    <g id="track">
+      <path d="M 50 1060 L 950 1060" class="outline" stroke-width="6" />
+      <path d="M 50 1120 L 950 1120" class="outline" stroke-width="6" />
+      <!-- Track ties / wafers -->
+      <path d="M 100 1060 L 100 1120" class="outline" />
+      <path d="M 200 1060 L 200 1120" class="outline" />
+      <path d="M 300 1060 L 300 1120" class="outline" />
+      <path d="M 400 1060 L 400 1120" class="outline" />
+      <path d="M 500 1060 L 500 1120" class="outline" />
+      <path d="M 600 1060 L 600 1120" class="outline" />
+      <path d="M 700 1060 L 700 1120" class="outline" />
+      <path d="M 800 1060 L 800 1120" class="outline" />
+      <path d="M 900 1060 L 900 1120" class="outline" />
+      
+      <!-- Extra candy details on track -->
+      <circle cx="150" cy="1090" r="10" class="dot" />
+      <circle cx="350" cy="1090" r="10" class="dot" />
+      <circle cx="550" cy="1090" r="10" class="dot" />
+      <circle cx="750" cy="1090" r="10" class="dot" />
+    </g>
+
+    <!-- ENGINE: Cupcake/Cake Train Engine -->
+    <g id="engine" transform="translate(70, 780)">
+      <!-- Base Cupcake Wrapper / Chassis -->
+      <path d="M 60 170 L 80 260 Q 150 270 220 260 L 240 170 Z" class="outline" />
+      <!-- Wrapper ridges -->
+      <path d="M 95 170 L 105 257" class="thin-detail" />
+      <path d="M 130 170 L 140 260" class="thin-detail" />
+      <path d="M 165 170 L 175 260" class="thin-detail" />
+      <path d="M 200 170 L 205 257" class="thin-detail" />
+
+      <!-- Cake Body (Frosting Swirl) -->
+      <path d="M 50 170 Q 30 130 70 100 Q 40 70 90 50 Q 110 20 150 40 Q 190 10 220 50 Q 270 70 230 100 Q 270 130 250 170 Z" class="outline" />
+      
+      <!-- Frosting Swirl lines -->
+      <path d="M 90 90 Q 150 60 210 90" class="thin-detail" />
+      <path d="M 110 120 Q 150 90 190 120" class="thin-detail" />
+      <path d="M 70 150 Q 150 120 230 150" class="thin-detail" />
+
+      <!-- Happy Face on Engine Frosting -->
+      <g id="engine-face" transform="translate(110, 80)">
+        <!-- Eyes -->
+        <circle cx="20" cy="20" r="8" fill="black" />
+        <circle cx="60" cy="20" r="8" fill="black" />
+        <circle cx="18" cy="18" r="3" fill="white" />
+        <circle cx="58" cy="18" r="3" fill="white" />
+        <!-- Cheeks -->
+        <circle cx="8" cy="35" r="8" class="detail" />
+        <circle cx="72" cy="35" r="8" class="detail" />
+        <!-- Smile -->
+        <path d="M 30 35 Q 40 48 50 35" class="detail" />
+      </g>
+
+      <!-- Conductor Hat (Cookie on top) -->
+      <g id="conductor-hat" transform="translate(125, -5)">
+        <ellipse cx="25" cy="20" rx="35" ry="10" class="outline" />
+        <path d="M 5 20 L 10 -5 Q 25 -10 40 -5 L 45 20 Z" class="outline" />
+        <ellipse cx="25" cy="-5" rx="15" ry="5" class="outline" />
+      </g>
+
+      <!-- Cookie Chimney -->
+      <g id="chimney" transform="translate(200, 10)">
+        <rect x="0" y="0" width="35" height="50" rx="5" class="outline" />
+        <ellipse cx="17.5" cy="0" rx="17.5" ry="6" class="outline" />
+        <!-- Sprinkles on chimney -->
+        <rect x="8" y="15" width="4" height="8" rx="2" class="detail" />
+        <rect x="20" y="30" width="4" height="8" rx="2" class="detail" />
+        <rect x="12" y="35" width="8" height="4" rx="2" class="detail" />
+        <!-- Steam Clouds coming out -->
+        <path d="M 17 -5 Q 5 -20 15 -35 Q 0 -50 20 -65 Q 40 -50 30 -35 Q 40 -20 17 -5 Z" class="outline" />
+      </g>
+
+      <!-- Wheels (Spinning Peppermints) -->
+      <!-- Wheel Front -->
+      <g id="wheel-1" transform="translate(70, 260)">
+        <circle cx="0" cy="0" r="35" class="outline" />
+        <circle cx="0" cy="0" r="28" class="thin-detail" />
+        <!-- Peppermint stripes -->
+        <path d="M 0 -28 L 0 28" class="thin-detail" />
+        <path d="M -28 0 L 28 0" class="thin-detail" />
+        <path d="M -20 -20 L 20 20" class="thin-detail" />
+        <path d="M -20 20 L 20 -20" class="thin-detail" />
+        <circle cx="0" cy="0" r="10" class="outline" />
+      </g>
+
+      <!-- Wheel Back -->
+      <g id="wheel-2" transform="translate(210, 260)">
+        <circle cx="0" cy="0" r="35" class="outline" />
+        <circle cx="0" cy="0" r="28" class="thin-detail" />
+        <path d="M 0 -28 L 0 28" class="thin-detail" />
+        <path d="M -28 0 L 28 0" class="thin-detail" />
+        <path d="M -20 -20 L 20 20" class="thin-detail" />
+        <path d="M -20 20 L 20 -20" class="thin-detail" />
+        <circle cx="0" cy="0" r="10" class="outline" />
+      </g>
+      
+      <!-- Connector bar -->
+      <path d="M 105 260 L 175 260" class="outline" stroke-width="6" />
+      <circle cx="140" cy="260" r="5" fill="black" />
+    </g>
+
+    <!-- COUPLER 1 -->
+    <path d="M 370 1000 L 400 1000" class="outline" stroke-width="8" />
+
+    <!-- CARRIAGE 1: Biscuit & Jelly Car -->
+    <g id="carriage-1" transform="translate(410, 810)">
+      <!-- Biscuit Body (Rectangle with rounded corners / wavy edge) -->
+      <rect x="20" y="80" width="220" height="150" rx="20" class="outline" />
+      <!-- Biscuit holes & details -->
+      <circle cx="70" cy="130" r="8" class="outline" />
+      <circle cx="70" cy="170" r="8" class="outline" />
+      <circle cx="190" cy="130" r="8" class="outline" />
+      <circle cx="190" cy="170" r="8" class="outline" />
+      <path d="M 100 95 L 160 95" class="thin-detail" />
+      <path d="M 100 215 L 160 215" class="thin-detail" />
+
+      <!-- Giant Jelly / Gummy Bear inside the carriage -->
+      <g id="gummy-bear" transform="translate(90, 10)">
+        <path d="M 30 50 Q 10 40 20 20 Q 30 5 45 20 Q 60 5 70 20 Q 80 40 60 50 Q 75 70 70 95 Q 60 110 45 95 Q 30 110 20 95 Q 15 70 30 50 Z" class="outline" />
+        <!-- Face on Gummy -->
+        <circle cx="35" cy="30" r="4" fill="black" />
+        <circle cx="55" cy="30" r="4" fill="black" />
+        <path d="M 42 38 Q 45 43 48 38" class="detail" />
+        <!-- Belly button / detail -->
+        <circle cx="45" cy="65" r="8" class="thin-detail" />
+      </g>
+
+      <!-- Wheels (Hard Candy Wheels) -->
+      <!-- Wheel Left -->
+      <g id="wheel-3" transform="translate(60, 230)">
+        <circle cx="0" cy="0" r="30" class="outline" />
+        <circle cx="0" cy="0" r="20" class="thin-detail" />
+        <!-- Star pattern in wheel -->
+        <path d="M 0 -20 L 5 -5 L 20 0 L 5 5 L 0 20 L -5 5 L -20 0 L -5 -5 Z" class="thin-detail" />
+      </g>
+
+      <!-- Wheel Right -->
+      <g id="wheel-4" transform="translate(200, 230)">
+        <circle cx="0" cy="0" r="30" class="outline" />
+        <circle cx="0" cy="0" r="20" class="thin-detail" />
+        <path d="M 0 -20 L 5 -5 L 20 0 L 5 5 L 0 20 L -5 5 L -20 0 L -5 -5 Z" class="thin-detail" />
+      </g>
+
+      <!-- Connector bar -->
+      <path d="M 90 230 L 170 230" class="outline" stroke-width="6" />
+      <circle cx="130" cy="230" r="5" fill="black" />
+    </g>
+
+    <!-- COUPLER 2 -->
+    <path d="M 680 1000 L 710 1000" class="outline" stroke-width="8" />
+
+    <!-- CARRIAGE 2: Swiss Roll / Cake Roll Car -->
+    <g id="carriage-2" transform="translate(720, 810)">
+      <!-- Swiss Roll Body (Cylinder viewed from end) -->
+      <ellipse cx="120" cy="150" rx="45" ry="70" class="outline" />
+      <rect x="40" y="80" width="80" height="140" class="outline" />
+      <ellipse cx="40" cy="150" rx="15" ry="70" class="outline" />
+
+      <!-- Swirl pattern on the end of the roll -->
+      <path d="M 120 150 Q 100 130 120 110 Q 140 120 130 140 Q 120 150 115 165" class="thin-detail" />
+
+      <!-- Happy Face on Swiss Roll side -->
+      <g id="roll-face" transform="translate(60, 110)">
+        <circle cx="15" cy="20" r="6" fill="black" />
+        <circle cx="35" cy="20" r="6" fill="black" />
+        <path d="M 20 32 Q 25 38 30 32" class="detail" />
+      </g>
+
+      <!-- Little Candies stacked on top -->
+      <g id="stacked-candy" transform="translate(70, 35)">
+        <circle cx="20" cy="25" r="18" class="outline" />
+        <circle cx="50" cy="25" r="15" class="outline" />
+        <circle cx="35" cy="0" r="15" class="outline" />
+      </g>
+
+      <!-- Wheels (Donut Wheels with sprinkles) -->
+      <!-- Wheel Left -->
+      <g id="wheel-5" transform="translate(60, 230)">
+        <circle cx="0" cy="0" r="30" class="outline" />
+        <circle cx="0" cy="0" r="12" class="outline" />
+        <!-- Sprinkles -->
+        <rect x="-22" y="-5" width="6" height="3" rx="1" class="detail" transform="rotate(30)" />
+        <rect x="15" y="10" width="6" height="3" rx="1" class="detail" transform="rotate(70)" />
+        <rect x="-5" y="-22" width="6" height="3" rx="1" class="detail" transform="rotate(10)" />
+      </g>
+
+      <!-- Wheel Right -->
+      <g id="wheel-6" transform="translate(180, 230)">
+        <circle cx="0" cy="0" r="30" class="outline" />
+        <circle cx="0" cy="0" r="12" class="outline" />
+        <!-- Sprinkles -->
+        <rect x="-22" y="-5" width="6" height="3" rx="1" class="detail" transform="rotate(50)" />
+        <rect x="15" y="10" width="6" height="3" rx="1" class="detail" transform="rotate(20)" />
+        <rect x="-5" y="-22" width="6" height="3" rx="1" class="detail" transform="rotate(80)" />
+      </g>
+
+      <!-- Connector bar -->
+      <path d="M 90 230 L 150 230" class="outline" stroke-width="6" />
+      <circle cx="120" cy="230" r="5" fill="black" />
+    </g>
+  </g>
+
+  <!-- FOREGROUND DETAILS (Extra sweets near track for toddler coloring) -->
+  <g id="foreground-sweets" transform="translate(0, 1150)">
+    <!-- Small Candies on ground -->
+    <g transform="translate(100, 20)">
+      <circle cx="0" cy="0" r="15" class="outline" />
+      <path d="M -15 0 L 15 0" class="thin-detail" />
+      <path d="M 0 -15 L 0 15" class="thin-detail" />
+    </g>
+
+    <!-- Wrapped hard candy -->
+    <g transform="translate(300, 15)">
+      <rect x="-15" y="-10" width="30" height="20" rx="5" class="outline" />
+      <path d="M -15 -10 L -25 -20 L -25 20 L -15 10 Z" class="outline" />
+      <path d="M 15 -10 L 25 -20 L 25 20 L 15 10 Z" class="outline" />
+    </g>
+
+    <!-- Star cookie -->
+    <g transform="translate(650, 10)">
+      <path d="M 0 -20 L 6 -5 L 20 -3 L 10 8 L 13 22 L 0 15 L -13 22 L -10 8 L -20 -3 L -6 -5 Z" class="outline" />
+      <circle cx="0" cy="3" r="3" fill="black" />
+      <circle cx="-4" cy="-2" r="2" fill="black" />
+      <circle cx="4" cy="-2" r="2" fill="black" />
+      <path d="M -4 8 Q 0 12 4 8" class="detail" />
+    </g>
+
+    <!-- Mushroom candy -->
+    <g transform="translate(850, 10)">
+      <path d="M -8 15 L 8 15 L 6 -5 L -6 -5 Z" class="outline" />
+      <path d="M -25 -5 Q 0 -35 25 -5 Q 10 -15 -25 -5 Z" class="outline" />
+      <circle cx="-8" cy="-18" r="4" class="dot" />
+      <circle cx="10" cy="-15" r="3" class="dot" />
+      <circle cx="2" cy="-25" r="3.5" class="dot" />
+    </g>
+  </g>
+</svg>
