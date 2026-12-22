@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <!-- Background -->
+  <rect width="800" height="1000" fill="white" />
+
+  <!-- Thick outer border -->
+  <rect x="25" y="25" width="750" height="950" rx="30" fill="none" stroke="black" stroke-width="5" />
+
+  <!-- Clouds Group -->
+  <g id="clouds" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Top Left Cloud -->
+    <path d="M 80 180 C 60 180 50 150 70 135 C 50 110 80 80 110 100 C 130 75 170 80 175 110 C 200 115 205 150 185 170 C 190 190 160 205 140 190 C 120 205 90 200 80 180 Z" />
+    
+    <!-- Top Right Cloud -->
+    <path d="M 620 120 C 600 120 590 95 610 80 C 595 60 620 35 645 50 C 660 30 695 35 700 60 C 720 65 725 95 710 110 C 715 125 690 140 675 125 C 655 140 630 135 620 120 Z" />
+
+    <!-- Mid Right Cloud -->
+    <path d="M 670 450 C 650 450 640 425 660 410 C 645 390 670 365 695 380 C 710 360 745 365 750 390 C 770 395 775 425 760 440 C 765 455 740 470 725 455 C 705 470 680 465 670 450 Z" />
+
+    <!-- Bottom Left Cloud -->
+    <path d="M 120 850 C 100 850 90 825 110 810 C 95 790 120 765 145 780 C 160 760 195 765 200 790 C 220 795 225 825 210 840 C 215 855 190 870 175 855 C 155 870 130 865 120 850 Z" />
+  </g>
+
+  <!-- Balloons Group -->
+  <g id="balloons" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round">
+    <!-- Balloon 1 (Top Left) -->
+    <ellipse cx="250" cy="180" rx="35" ry="45" />
+    <path d="M 250 225 L 250 235 L 247 235 L 253 235 Z" fill="black" />
+
+    <!-- Balloon 2 (Top Center-Left) -->
+    <ellipse cx="340" cy="120" rx="40" ry="50" />
+    <path d="M 340 170 L 340 180 L 337 180 L 343 180 Z" fill="black" />
+
+    <!-- Balloon 3 (Top Center-Right) -->
+    <ellipse cx="450" cy="110" rx="38" ry="48" />
+    <path d="M 450 158 L 450 168 L 447 168 L 453 168 Z" fill="black" />
+
+    <!-- Balloon 4 (Top Right) -->
+    <ellipse cx="550" cy="170" rx="35" ry="45" />
+    <path d="M 550 215 L 550 225 L 547 225 L 553 225 Z" fill="black" />
+
+    <!-- Balloon 5 (Far Right) -->
+    <ellipse cx="630" cy="250" rx="32" ry="42" />
+    <path d="M 630 292 L 630 302 L 627 302 L 633 302 Z" fill="black" />
+
+    <!-- Balloon 6 (Far Left) -->
+    <ellipse cx="160" cy="250" rx="32" ry="42" />
+    <path d="M 160 292 L 160 302 L 157 302 L 163 302 Z" fill="black" />
+  </g>
+
+  <!-- Balloon Strings Group -->
+  <g id="strings" fill="none" stroke="black" stroke-width="3">
+    <!-- Strings converging to whale's fin/mouth area -->
+    <path d="M 250 235 Q 280 320 380 430" />
+    <path d="M 340 180 Q 360 300 385 430" />
+    <path d="M 450 168 Q 420 300 390 430" />
+    <path d="M 550 225 Q 480 330 395 430" />
+    <path d="M 630 302 Q 520 360 400 430" />
+    <path d="M 160 302 Q 260 360 375 430" />
+  </g>
+
+  <!-- Friendly Giant Whale Group -->
+  <g id="whale" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    
+    <!-- Whale Body -->
+    <path d="M 220 520 
+             C 180 520 130 550 130 600 
+             C 130 660 190 700 270 710 
+             C 450 730 580 700 660 620 
+             C 720 560 740 480 700 440 
+             C 660 400 580 430 520 450 
+             C 450 430 350 430 280 470 
+             C 240 490 230 520 220 520 Z" />
+
+    <!-- Whale Belly Stripes (Cute curved lines on the underside) -->
+    <path d="M 260 670 Q 320 700 400 705" />
+    <path d="M 300 683 Q 360 712 440 712" />
+    <path d="M 350 692 Q 410 718 490 710" />
+    <path d="M 420 695 Q 470 710 540 690" />
+
+    <!-- Cute Smiling Face -->
+    <!-- Eye (Large toddler-friendly friendly eye with big eyelashes/highlight) -->
+    <g id="eye">
+      <circle cx="590" cy="500" r="18" fill="black" />
+      <circle cx="584" cy="494" r="6" fill="white" />
+      <circle cx="598" cy="506" r="3" fill="white" />
+      <!-- Cheerful eyebrow -->
+      <path d="M 570 472 Q 590 464 610 472" fill="none" stroke="black" stroke-width="3" />
+      <!-- Cute blushed cheek underneath -->
+      <ellipse cx="615" cy="530" rx="12" ry="8" fill="none" stroke="black" stroke-width="2" />
+    </g>
+
+    <!-- Big Happy Smile -->
+    <path d="M 605 545 Q 635 565 650 540" fill="none" stroke="black" stroke-width="3.5" stroke-linecap="round" />
+
+    <!-- Adorable Flapping Pectoral Fin -->
+    <path d="M 360 620 
+             C 330 680 290 730 260 770 
+             C 300 780 350 740 380 680 
+             C 390 660 380 635 360 620 Z" />
+
+    <!-- Giant Tail Flukes -->
+    <path d="M 675 455 
+             C 740 410 770 350 785 320 
+             C 740 330 690 370 665 400 
+             C 650 370 610 320 570 300 
+             C 585 350 625 410 655 435 
+             C 660 445 670 450 675 455 Z" />
+
+    <!-- Cute Water Spout / Blowhole -->
+    <path d="M 480 435 C 480 410 470 390 450 380" fill="none" stroke="black" stroke-width="3" />
+    <path d="M 485 435 C 495 410 515 390 535 380" fill="none" stroke="black" stroke-width="3" />
+    <path d="M 482 435 C 482 400 490 380 495 375" fill="none" stroke="black" stroke-width="3" />
+    
+    <!-- Little splash drops -->
+    <circle cx="440" cy="370" r="5" fill="white" stroke="black" stroke-width="3" />
+    <circle cx="545" cy="370" r="5" fill="white" stroke="black" stroke-width="3" />
+    <circle cx="495" cy="365" r="4" fill="white" stroke="black" stroke-width="3" />
+
+  </g>
+
+  <!-- Extra small decorative stars/hearts for toddler appeal -->
+  <g id="decorations" fill="white" stroke="black" stroke-width="3">
+    <!-- Star 1 -->
+    <path d="M 270 370 L 277 385 L 295 388 L 281 400 L 285 418 L 270 408 L 255 418 L 259 400 L 245 388 L 263 385 Z" transform="scale(0.6) translate(150, 150)" />
+    
+    <!-- Star 2 -->
+    <path d="M 270 370 L 277 385 L 295 388 L 281 400 L 285 418 L 270 408 L 255 418 L 259 400 L 245 388 L 263 385 Z" transform="scale(0.5) translate(800, 450)" />
+
+    <!-- Little Heart -->
+    <path d="M 520 250 C 520 240 505 230 495 240 C 485 230 470 240 470 250 C 470 265 495 285 495 285 C 495 285 520 265 520 250 Z" transform="scale(0.8) translate(100, 80)" />
+  </g>
+
+</svg>
