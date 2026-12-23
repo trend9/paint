@@ -1,175 +1,150 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
-  <!-- Background -->
+  <!-- Background: Pure white -->
   <rect width="800" height="1000" fill="white" />
 
-  <!-- Main Scene Group -->
-  <g id="coloring-page" fill="white" stroke="black" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Main Group with Thick Black Outlines and White Fills -->
+  <g stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="white">
 
-    <!-- Sun in top left -->
-    <g id="sun">
-      <circle cx="120" cy="120" r="50" fill="white" />
-      <path d="M 120 40 L 120 20" stroke-width="5" />
-      <path d="M 120 200 L 120 220" stroke-width="5" />
-      <path d="M 40 120 L 20 120" stroke-width="5" />
-      <path d="M 200 120 L 220 120" stroke-width="5" />
-      <path d="M 65 65 L 50 50" stroke-width="5" />
-      <path d="M 175 175 L 190 190" stroke-width="5" />
-      <path d="M 65 175 L 50 190" stroke-width="5" />
-      <path d="M 175 65 L 190 50" stroke-width="5" />
-      <!-- Cute Face for Sun -->
-      <circle cx="105" cy="110" r="6" fill="black" />
-      <circle cx="135" cy="110" r="6" fill="black" />
-      <path d="M 112 130 Q 120 140 128 130" fill="none" stroke="black" stroke-width="4" />
-    </g>
+    <!-- Ground / Grass at the bottom -->
+    <path d="M 0 900 Q 150 870 300 900 T 600 890 T 800 910 L 800 1000 L 0 1000 Z" />
+    <path d="M 100 900 Q 130 840 160 900" />
+    <path d="M 350 895 Q 380 830 410 900" />
+    <path d="M 650 900 Q 690 835 710 900" />
+    <path d="M 220 903 Q 235 865 250 905" />
+    <path d="M 500 897 Q 520 855 540 901" />
 
-    <!-- Fluffy Clouds -->
-    <g id="cloud-1">
-      <path d="M 580 100 C 580 80 610 60 635 80 C 655 60 695 60 710 85 C 740 90 740 130 710 140 L 590 140 C 565 130 565 110 580 100 Z" fill="white" />
-    </g>
-    <g id="cloud-2">
-      <path d="M 180 280 C 180 265 200 250 220 265 C 235 250 265 250 275 270 C 300 275 300 305 275 312 L 190 312 C 170 305 170 290 180 280 Z" fill="white" />
-    </g>
-
-    <!-- Ground / Hills -->
-    <g id="ground">
-      <path d="M 0 850 Q 250 780 500 830 T 800 840 L 800 1000 L 0 1000 Z" fill="white" />
-      <path d="M 0 900 Q 400 860 800 910 L 800 1000 L 0 1000 Z" fill="white" />
-      <!-- Grass tufts -->
-      <path d="M 100 845 L 105 820 L 115 842" fill="none" />
-      <path d="M 350 822 L 355 795 L 365 820" fill="none" />
-      <path d="M 620 835 L 630 810 L 640 837" fill="none" />
-    </g>
-
-    <!-- Big Flower Left -->
-    <g id="flower-left" transform="translate(180, 680)">
-      <!-- Stem and Leaves -->
-      <path d="M 0 0 Q -20 60 -10 170" fill="none" />
-      <path d="M -8 80 Q -50 70 -40 90 Q -30 110 -10 100" fill="white" />
-      <path d="M -4 130 Q 30 120 40 140 Q 50 160 10 150" fill="white" />
+    <!-- Flower 1 (Left Background) -->
+    <g id="flower-left">
+      <path d="M 150 900 Q 160 750 130 650" />
+      <path d="M 120 750 Q 80 730 100 770 Q 140 780 120 750" />
+      <path d="M 140 790 Q 180 810 160 830 Q 130 810 140 790" />
       <!-- Petals -->
-      <circle cx="0" cy="-90" r="50" fill="white" />
-      <circle cx="85" cy="-30" r="50" fill="white" />
-      <circle cx="60" cy="65" r="50" fill="white" />
-      <circle cx="-60" cy="65" r="50" fill="white" />
-      <circle cx="-85" cy="-30" r="50" fill="white" />
+      <circle cx="130" cy="590" r="45" />
+      <circle cx="70" cy="650" r="45" />
+      <circle cx="190" cy="650" r="45" />
+      <circle cx="90" cy="720" r="45" />
+      <circle cx="170" cy="720" r="45" />
+      <circle cx="130" cy="650" r="45" />
       <!-- Center -->
-      <circle cx="0" cy="0" r="55" fill="white" />
-      <!-- Cute Face -->
-      <circle cx="-18" cy="-8" r="8" fill="black" />
-      <circle cx="18" cy="-8" r="8" fill="black" />
-      <circle cx="-21" cy="-11" r="3" fill="white" stroke="none" />
-      <circle cx="15" cy="-11" r="3" fill="white" stroke="none" />
-      <path d="M -15 15 Q 0 30 15 15" fill="none" stroke-width="4" />
-      <!-- Cheeks -->
-      <circle cx="-25" cy="8" r="7" fill="white" />
-      <circle cx="25" cy="8" r="7" fill="white" />
+      <circle cx="130" cy="655" r="35" />
+      <!-- Smiley Face in Center -->
+      <circle cx="118" cy="648" r="5" fill="black" />
+      <circle cx="142" cy="648" r="5" fill="black" />
+      <path d="M 120 665 Q 130 675 140 665" fill="none" />
     </g>
 
-    <!-- Big Flower Right -->
-    <g id="flower-right" transform="translate(620, 620)">
-      <!-- Stem and Leaves -->
-      <path d="M 0 0 Q 30 80 20 230" fill="none" />
-      <path d="M 12 100 Q 60 90 50 115 Q 40 140 15 130" fill="white" />
-      <path d="M 17 180 Q -40 170 -50 195 Q -60 220 -5 210" fill="white" />
+    <!-- Flower 2 (Right Background) -->
+    <g id="flower-right">
+      <path d="M 680 900 Q 670 730 700 620" />
+      <path d="M 690 730 Q 730 710 715 750 Q 675 760 690 730" />
+      <path d="M 670 810 Q 620 810 635 840 Q 665 845 670 810" />
       <!-- Petals -->
-      <circle cx="0" cy="-90" r="50" fill="white" />
-      <circle cx="85" cy="-30" r="50" fill="white" />
-      <circle cx="60" cy="65" r="50" fill="white" />
-      <circle cx="-60" cy="65" r="50" fill="white" />
-      <circle cx="-85" cy="-30" r="50" fill="white" />
+      <circle cx="700" cy="560" r="50" />
+      <circle cx="630" cy="620" r="50" />
+      <circle cx="770" cy="620" r="50" />
+      <circle cx="660" cy="690" r="50" />
+      <circle cx="740" cy="690" r="50" />
       <!-- Center -->
-      <circle cx="0" cy="0" r="55" fill="white" />
-      <!-- Cute Face -->
-      <circle cx="-18" cy="-8" r="8" fill="black" />
-      <circle cx="18" cy="-8" r="8" fill="black" />
-      <circle cx="-21" cy="-11" r="3" fill="white" stroke="none" />
-      <circle cx="15" cy="-11" r="3" fill="white" stroke="none" />
-      <path d="M -12 12 Q 0 25 12 12" fill="none" stroke-width="4" />
+      <circle cx="700" cy="625" r="40" />
+      <!-- Smiley Face in Center -->
+      <circle cx="688" cy="615" r="6" fill="black" />
+      <circle cx="712" cy="615" r="6" fill="black" />
+      <path d="M 690 635 Q 700 645 710 635" fill="none" />
     </g>
 
-    <!-- Small Middle Flower -->
-    <g id="flower-middle" transform="translate(400, 780)">
-      <path d="M 0 0 Q 0 50 0 90" fill="none" />
-      <circle cx="0" cy="-45" r="25" fill="white" />
-      <circle cx="38" cy="-15" r="25" fill="white" />
-      <circle cx="25" cy="30" r="25" fill="white" />
-      <circle cx="-25" cy="30" r="25" fill="white" />
-      <circle cx="-38" cy="-15" r="25" fill="white" />
-      <circle cx="0" cy="0" r="30" fill="white" />
-      <circle cx="-10" cy="-4" r="5" fill="black" />
-      <circle cx="10" cy="-4" r="5" fill="black" />
-      <path d="M -8 8 Q 0 15 8 8" fill="none" stroke-width="3" />
+    <!-- Flower 3 (Foreground Right) -->
+    <g id="flower-bottom-right">
+      <path d="M 550 910 Q 580 810 520 750" />
+      <path d="M 545 830 Q 500 820 510 850 Q 545 860 545 830" />
+      <!-- Petals -->
+      <circle cx="520" cy="680" r="40" />
+      <circle cx="460" cy="730" r="40" />
+      <circle cx="580" cy="730" r="40" />
+      <circle cx="480" cy="800" r="40" />
+      <circle cx="560" cy="800" r="40" />
+      <!-- Center -->
+      <circle cx="520" cy="745" r="30" />
+      <!-- Smiley Face -->
+      <circle cx="510" cy="738" r="4" fill="black" />
+      <circle cx="530" cy="738" r="4" fill="black" />
+      <path d="M 512 753 Q 520 760 528 753" fill="none" />
     </g>
 
-    <!-- Fluttering Cute Ladybug -->
-    <g id="ladybug" transform="translate(400, 420) rotate(-15)">
-      
-      <!-- Motion / Flight Trails -->
-      <path d="M -180 50 Q -100 20 -40 40" fill="none" stroke-width="3" stroke-dasharray="8,8" />
-      <path d="M -160 80 Q -90 60 -30 70" fill="none" stroke-width="3" stroke-dasharray="8,8" />
+    <!-- Cute Fluttering Ladybug (Centerpiece) -->
+    <g id="ladybug">
+      <!-- Motion lines / flutter effect behind -->
+      <path d="M 310 380 Q 280 360 260 370" fill="none" stroke-dasharray="8 8" />
+      <path d="M 510 380 Q 540 360 560 370" fill="none" stroke-dasharray="8 8" />
+      <path d="M 300 430 Q 270 430 250 440" fill="none" stroke-dasharray="8 8" />
+      <path d="M 520 430 Q 550 430 570 440" fill="none" stroke-dasharray="8 8" />
 
-      <!-- Open Fluttering Wings -->
-      <!-- Left Wing -->
-      <g transform="translate(-30, -50) rotate(-25)">
-        <path d="M 0 0 C -80 -120 -150 -50 -100 30 C -70 80 -20 40 0 0 Z" fill="white" />
-        <!-- Wing Spots -->
-        <circle cx="-65" cy="-20" r="16" fill="white" />
-        <circle cx="-40" cy="15" r="12" fill="white" />
+      <!-- Left Wing (Fluttering up and out) -->
+      <g id="wing-left">
+        <path d="M 390 410 Q 290 320 280 430 Q 270 510 380 470 Z" />
+        <!-- Wing spots -->
+        <circle cx="330" cy="390" r="18" fill="black" />
+        <circle cx="310" cy="450" r="14" fill="black" />
+        <circle cx="360" cy="430" r="12" fill="black" />
       </g>
 
-      <!-- Right Wing -->
-      <g transform="translate(30, -50) rotate(25) scale(-1, 1)">
-        <path d="M 0 0 C -80 -120 -150 -50 -100 30 C -70 80 -20 40 0 0 Z" fill="white" />
-        <!-- Wing Spots -->
-        <circle cx="-65" cy="-20" r="16" fill="white" />
-        <circle cx="-40" cy="15" r="12" fill="white" />
+      <!-- Right Wing (Fluttering up and out) -->
+      <g id="wing-right">
+        <path d="M 430 410 Q 530 320 540 430 Q 550 510 440 470 Z" />
+        <!-- Wing spots -->
+        <circle cx="490" cy="390" r="18" fill="black" />
+        <circle cx="510" cy="450" r="14" fill="black" />
+        <circle cx="460" cy="430" r="12" fill="black" />
       </g>
 
-      <!-- Antennae -->
-      <path d="M -35 -110 Q -50 -140 -70 -130" fill="none" stroke-width="4" />
-      <circle cx="-74" cy="-127" r="10" fill="white" />
-      <path d="M 35 -110 Q 50 -140 70 -130" fill="none" stroke-width="4" />
-      <circle cx="74" cy="-127" r="10" fill="white" />
+      <!-- Ladybug Body / Shell (Oval beneath wings) -->
+      <ellipse cx="410" cy="490" rx="75" ry="90" />
+      <!-- Center line of shell -->
+      <path d="M 410 405 L 410 580" />
+      <!-- Shell spots -->
+      <circle cx="375" cy="460" r="14" fill="black" />
+      <circle cx="445" cy="460" r="14" fill="black" />
+      <circle cx="365" cy="530" r="16" fill="black" />
+      <circle cx="455" cy="530" r="16" fill="black" />
 
-      <!-- Body / Main Shell (Behind head) -->
-      <ellipse cx="0" cy="20" rx="90" ry="105" fill="white" />
+      <!-- Ladybug Head (Cute, rounded, overlapping body) -->
+      <circle cx="410" cy="380" r="45" />
 
-      <!-- Center Split Line of Shell -->
-      <path d="M 0 -75 L 0 115" fill="none" stroke-width="4" />
+      <!-- Cute Antennae -->
+      <path d="M 390 340 Q 360 300 340 310" fill="none" />
+      <circle cx="335" cy="312" r="8" fill="black" />
+      <path d="M 430 340 Q 460 300 480 310" fill="none" />
+      <circle cx="485" cy="312" r="8" fill="black" />
 
-      <!-- Body Shell Spots -->
-      <circle cx="-45" cy="-15" r="18" fill="white" />
-      <circle cx="45" cy="-15" r="18" fill="white" />
-      <circle cx="-50" cy="55" r="20" fill="white" />
-      <circle cx="50" cy="55" r="20" fill="white" />
-      <circle cx="0" cy="30" r="15" fill="white" />
+      <!-- Happy Face -->
+      <!-- Big Cute Eyes -->
+      <circle cx="390" cy="375" r="12" fill="white" />
+      <circle cx="392" cy="373" r="5" fill="black" />
+      <circle cx="430" cy="375" r="12" fill="white" />
+      <circle cx="428" cy="373" r="5" fill="black" />
 
-      <!-- Cute Head -->
-      <circle cx="0" cy="-80" r="45" fill="white" />
-
-      <!-- Head Cute Face -->
-      <!-- Big Happy Eyes -->
-      <circle cx="-16" cy="-88" r="12" fill="black" />
-      <circle cx="16" cy="-88" r="12" fill="black" />
-      <circle cx="-20" cy="-93" r="4" fill="white" stroke="none" />
-      <circle cx="12" cy="-93" r="4" fill="white" stroke="none" />
-      
       <!-- Cheeks -->
-      <circle cx="-28" cy="-68" r="9" fill="white" />
-      <circle cx="28" cy="-68" r="9" fill="white" />
+      <ellipse cx="380" cy="395" rx="8" ry="5" fill="white" stroke="black" stroke-width="2" />
+      <ellipse cx="440" cy="395" rx="8" ry="5" fill="white" stroke="black" stroke-width="2" />
 
       <!-- Big Happy Smile -->
-      <path d="M -18 -68 Q 0 -50 18 -68" fill="none" stroke-width="4" />
+      <path d="M 395 390 Q 410 410 425 390" fill="none" />
 
+      <!-- Little Ladybug Legs -->
+      <path d="M 335 460 Q 295 450 280 470" fill="none" />
+      <path d="M 335 510 Q 290 520 275 500" fill="none" />
+      <path d="M 345 560 Q 305 580 295 600" fill="none" />
+
+      <path d="M 485 460 Q 525 450 540 470" fill="none" />
+      <path d="M 485 510 Q 530 520 545 500" fill="none" />
+      <path d="M 475 560 Q 515 580 525 600" fill="none" />
     </g>
 
-    <!-- Extra little floating hearts or sparkles for toddler appeal -->
-    <g id="sparkles">
-      <!-- Sparkle 1 -->
-      <path d="M 680 320 Q 680 300 700 300 Q 680 300 680 280 Q 680 300 660 300 Q 680 300 680 320 Z" fill="white" />
-      <!-- Sparkle 2 -->
-      <path d="M 140 450 Q 140 435 155 435 Q 140 435 140 420 Q 140 435 125 435 Q 140 435 140 450 Z" fill="white" />
-    </g>
+    <!-- Floating bubbles / simple decorative circles in the background for toddlers -->
+    <circle cx="230" cy="250" r="20" />
+    <circle cx="600" cy="200" r="30" />
+    <circle cx="150" cy="400" r="15" />
+    <circle cx="680" cy="450" r="18" />
+    <circle cx="320" cy="180" r="25" />
 
   </g>
 </svg>
