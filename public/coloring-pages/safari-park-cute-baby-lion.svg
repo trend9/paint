@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <!-- Background -->
+  <rect width="800" height="1000" fill="white" />
+
+  <!-- Safari Elements: Ground and Bush/Sun -->
+  <g id="safari-background" stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Ground line -->
+    <path d="M 50 850 Q 400 800 750 850 L 750 950 L 50 950 Z" fill="white" />
+    <path d="M 50 850 Q 400 800 750 850" />
+    <path d="M 80 900 Q 120 870 160 900" />
+    <path d="M 620 880 Q 670 850 720 880" />
+    <path d="M 320 910 Q 360 880 400 910" />
+
+    <!-- Cute Sun in background -->
+    <circle cx="680" cy="180" r="70" fill="white" />
+    <path d="M 680 80 L 680 50" />
+    <path d="M 680 280 L 680 310" />
+    <path d="M 580 180 L 550 180" />
+    <path d="M 780 180 L 810 180" />
+    <path d="M 610 110 L 590 90" />
+    <path d="M 750 250 L 770 270" />
+    <path d="M 610 250 L 590 270" />
+    <path d="M 750 110 L 770 90" />
+
+    <!-- Simple cloud 1 -->
+    <path d="M 120 150 Q 120 120 150 120 Q 170 100 200 120 Q 230 110 250 140 Q 270 160 250 190 L 120 190 Q 100 170 120 150 Z" fill="white" />
+
+    <!-- Simple cloud 2 -->
+    <path d="M 400 100 Q 400 80 420 80 Q 440 60 470 80 Q 500 70 510 100 Q 530 120 510 140 L 400 140 Q 380 120 400 100 Z" fill="white" />
+
+    <!-- Small Tuft of Grass -->
+    <path d="M 180 845 Q 170 800 160 840" />
+    <path d="M 190 842 Q 195 805 200 840" />
+    <path d="M 580 835 Q 590 800 600 838" />
+
+    <!-- Butterfly playing with the lion -->
+    <g id="butterfly" fill="white">
+      <path d="M 220 320 Q 180 280 190 340 Q 180 380 220 360 Z" />
+      <path d="M 240 320 Q 280 280 270 340 Q 280 380 240 360 Z" />
+      <ellipse cx="230" cy="340" rx="5" ry="20" />
+      <path d="M 225 320 Q 215 300 210 295" />
+      <path d="M 235 320 Q 245 300 250 295" />
+    </g>
+  </g>
+
+  <!-- Baby Lion -->
+  <g id="baby-lion" stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="white">
+    
+    <!-- Lion Mane -->
+    <g id="mane">
+      <path d="M 330 380 
+               C 270 350, 250 420, 260 470 
+               C 230 500, 250 570, 290 600 
+               C 310 660, 380 670, 420 640
+               C 470 670, 530 650, 540 590
+               C 580 560, 580 490, 540 450
+               C 560 400, 520 340, 470 360
+               C 430 320, 360 330, 330 380 Z" fill="white" />
+    </g>
+
+    <!-- Lion Head (Base Circle behind features) -->
+    <circle cx="400" cy="470" r="110" fill="white" />
+
+    <!-- Lion Ears -->
+    <circle cx="310" cy="390" r="30" fill="white" />
+    <circle cx="310" cy="390" r="15" fill="white" />
+    
+    <circle cx="490" cy="390" r="30" fill="white" />
+    <circle cx="490" cy="390" r="15" fill="white" />
+
+    <!-- Lion Face Features -->
+    <!-- Eyes (Happy closed arcs or cute open eyes with lashes) -->
+    <g id="eyes">
+      <!-- Left Eye -->
+      <path d="M 350 450 Q 365 435 380 450" />
+      <circle cx="365" cy="440" r="3" fill="black" />
+      <path d="M 355 452 Q 365 460 375 452" fill="none" />
+      
+      <!-- Right Eye -->
+      <path d="M 420 450 Q 435 435 450 450" />
+      <circle cx="435" cy="440" r="3" fill="black" />
+      <path d="M 425 452 Q 435 460 445 452" fill="none" />
+    </g>
+
+    <!-- Cute Cheeks -->
+    <ellipse cx="345" cy="475" rx="15" ry="10" fill="white" />
+    <ellipse cx="455" cy="475" rx="15" ry="10" fill="white" />
+
+    <!-- Nose and Mouth -->
+    <g id="snout">
+      <!-- Triangle nose with rounded corners -->
+      <path d="M 385 465 L 415 465 Q 400 485 385 465 Z" fill="black" />
+      <!-- Mouth W-shape smiling -->
+      <path d="M 400 485 L 400 495" />
+      <path d="M 400 495 Q 380 515 365 495" />
+      <path d="M 400 495 Q 420 515 435 495" />
+      <!-- Tongue sticking out playfully -->
+      <path d="M 390 505 Q 400 525 410 505 Z" fill="white" />
+    </g>
+
+    <!-- Cute Whiskers (optional dots) -->
+    <circle cx="340" cy="490" r="3" fill="black" />
+    <circle cx="330" cy="500" r="3" fill="black" />
+    <circle cx="460" cy="490" r="3" fill="black" />
+    <circle cx="470" cy="500" r="3" fill="black" />
+
+    <!-- Lion Body, Arms and Legs (Sitting / Playing Pose) -->
+    <g id="body" fill="white">
+      <!-- Tummy Patch -->
+      <path d="M 330 630 C 330 580, 470 580, 470 630 C 470 700, 330 700, 330 630 Z" />
+      
+      <!-- Main body outline -->
+      <path d="M 340 600 C 300 600, 270 680, 300 750 C 320 790, 360 800, 400 800 C 440 800, 480 790, 500 750 C 530 680, 500 600, 460 600 Z" />
+      
+      <!-- Left Arm raised up playing -->
+      <path d="M 315 580 Q 260 550 280 490 Q 300 480 325 530 Z" />
+
+      <!-- Right Arm waving/reaching -->
+      <path d="M 485 580 Q 540 540 520 480 Q 500 475 475 520 Z" />
+
+      <!-- Left Foot (Sitting oval) -->
+      <ellipse cx="340" cy="790" rx="35" ry="20" />
+      <!-- Toe beans / lines -->
+      <path d="M 320 790 L 320 780" />
+      <path d="M 340 790 L 340 778" />
+      <path d="M 360 790 L 360 780" />
+
+      <!-- Right Foot (Sitting oval) -->
+      <ellipse cx="460" cy="790" rx="35" ry="20" />
+      <!-- Toe beans / lines -->
+      <path d="M 440 790 L 440 780" />
+      <path d="M 460 790 L 460 778" />
+      <path d="M 480 790 L 480 780" />
+    </g>
+
+    <!-- Playful Curly Tail -->
+    <path d="M 490 730 Q 560 730, 570 670 Q 580 620, 545 615" fill="none" />
+    <!-- Tail fluff -->
+    <path d="M 545 615 Q 565 605, 560 625 Q 575 635, 550 645 Z" fill="white" />
+
+  </g>
+
+  <!-- Additional Safari Details (Flowers and Grass) -->
+  <g id="foreground-flora" stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="white">
+    <!-- Flower Left -->
+    <path d="M 120 850 L 120 780" />
+    <circle cx="120" cy="765" r="20" />
+    <circle cx="120" cy="765" r="6" fill="white" />
+    <path d="M 100 765 L 80 765" />
+    <path d="M 140 765 L 160 765" />
+    <path d="M 120 745 L 120 725" />
+    <path d="M 120 785 L 120 805" />
+
+    <!-- Flower Right -->
+    <path d="M 680 850 Q 690 800, 670 760" />
+    <circle cx="670" cy="745" r="18" />
+    <circle cx="670" cy="745" r="5" fill="white" />
+    <path d="M 650 745 L 630 745" />
+    <path d="M 690 745 L 710 745" />
+    <path d="M 670 725 L 670 705" />
+
+    <!-- Little Rock -->
+    <path d="M 230 860 Q 250 830, 280 865 Z" />
+    <path d="M 600 865 Q 630 835, 655 868 Z" />
+  </g>
+
+</svg>
