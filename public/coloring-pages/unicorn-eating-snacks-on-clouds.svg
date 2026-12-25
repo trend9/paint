@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <!-- Definitions for clean white fills on coloring book elements -->
+  <defs>
+    <style>
+      .outline {
+        stroke: black;
+        stroke-width: 4;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        fill: white;
+      }
+      .no-fill {
+        fill: none;
+        stroke: black;
+        stroke-width: 4;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Thick Border Frame -->
+  <rect x="30" y="30" width="740" height="940" rx="35" class="no-fill" stroke-width="6" />
+
+  <!-- BACKGROUND: Stars and Rainbows -->
+  <g id="background-elements">
+    <!-- Rainbow 1 (Top Left) -->
+    <path d="M 120 220 A 100 100 0 0 1 320 220" class="no-fill" />
+    <path d="M 135 220 A 85 85 0 0 1 305 220" class="no-fill" />
+    <path d="M 150 220 A 70 70 0 0 1 290 220" class="no-fill" />
+    <path d="M 165 220 A 55 55 0 0 1 275 220" class="no-fill" />
+
+    <!-- Rainbow 2 (Top Right) -->
+    <path d="M 520 180 A 90 90 0 0 1 700 180" class="no-fill" />
+    <path d="M 535 180 A 75 75 0 0 1 685 180" class="no-fill" />
+    <path d="M 550 180 A 60 60 0 0 1 670 180" class="no-fill" />
+
+    <!-- Cute Simple Stars -->
+    <g id="stars" class="outline">
+      <!-- Star 1 -->
+      <path d="M 120 100 Q 135 100 135 85 Q 135 100 150 100 Q 135 100 135 115 Q 135 100 120 100 Z" />
+      <!-- Star 2 -->
+      <path d="M 670 110 Q 685 110 685 95 Q 685 110 700 110 Q 685 110 685 125 Q 685 110 670 110 Z" />
+      <!-- Star 3 -->
+      <path d="M 100 450 Q 112 450 112 438 Q 112 450 125 450 Q 112 450 112 462 Q 112 450 100 450 Z" />
+      <!-- Star 4 -->
+      <path d="M 680 430 Q 692 430 692 418 Q 692 430 705 430 Q 692 430 692 442 Q 692 430 680 430 Z" />
+      <!-- Star 5 -->
+      <path d="M 400 80 Q 410 80 410 70 Q 410 80 420 80 Q 410 80 410 90 Q 410 80 400 80 Z" />
+    </g>
+  </g>
+
+  <!-- CLOUD BASE FOR UNICORN -->
+  <g id="cloud-base" class="outline">
+    <path d="M 150 780 
+             C 120 780, 100 750, 110 720 
+             C 100 690, 120 660, 150 670 
+             C 170 630, 230 630, 260 670 
+             C 300 650, 360 680, 350 720 
+             C 380 740, 380 780, 340 790 
+             C 320 830, 260 840, 230 810 
+             C 190 840, 130 820, 150 780 Z" />
+    <!-- Extra fluffy cloud bubbles underneath for cute toddler look -->
+    <path d="M 340 760 C 370 760, 390 790, 370 810 C 350 830, 320 810, 320 790 Z" />
+    <path d="M 420 730 C 470 730, 480 780, 440 800 C 400 820, 380 780, 390 750 Z" />
+    <path d="M 440 780 C 490 780, 520 820, 480 850 C 440 880, 400 830, 420 800 Z" />
+    <path d="M 500 750 C 560 750, 590 800, 550 830 C 510 860, 470 810, 490 770 Z" />
+    <!-- Connecting the cloud base completely across the bottom area -->
+    <path d="M 120 800 C 80 800, 70 850, 110 870 C 180 900, 280 880, 350 870 C 450 860, 580 890, 680 840 C 720 820, 710 770, 670 770" class="no-fill" />
+  </g>
+
+  <!-- UNICORN CHARACTER -->
+  <g id="cute-unicorn">
+    <!-- Back Legs sitting -->
+    <path d="M 280 720 C 260 760, 290 800, 330 800 C 360 800, 370 760, 350 720" class="outline" />
+    <!-- Front Legs sitting -->
+    <path d="M 450 710 C 440 760, 470 800, 510 790 C 540 780, 550 740, 520 710" class="outline" />
+    <path d="M 320 790 C 330 805, 350 805, 360 790" class="no-fill" />
+    <path d="M 490 780 C 500 795, 520 795, 530 780" class="no-fill" />
+
+    <!-- Chubby Unicorn Body -->
+    <path d="M 330 680 C 280 680, 280 580, 330 540 C 360 520, 440 520, 470 550 C 510 590, 500 680, 440 690 Z" class="outline" />
+
+    <!-- Cute Round Tummy Patch (Dotted line style or simple oval) -->
+    <ellipse cx="390" cy="620" rx="55" ry="60" class="no-fill" stroke-dasharray="8,8" />
+
+    <!-- Chubby Head -->
+    <g id="head">
+      <path d="M 390 530 C 330 530, 310 440, 360 400 C 400 370, 460 410, 450 470 C 440 520, 420 530, 390 530 Z" class="outline" />
+      
+      <!-- Cute Snout/Muzzle -->
+      <ellipse cx="355" cy="465" rx="35" ry="25" class="outline" />
+      <!-- Nostrils -->
+      <circle cx="345" cy="465" r="4" fill="black" />
+      <circle cx="365" cy="465" r="4" fill="black" />
+      
+      <!-- Happy Smiling Eye (Winking/Happy closed curve) -->
+      <path d="M 390 430 C 400 415, 415 415, 425 430" class="no-fill" stroke-width="4" />
+      <!-- Eyelashes -->
+      <path d="M 395 423 L 390 415" class="no-fill" />
+      <path d="M 408 420 L 410 410" class="no-fill" />
+      <path d="M 420 425 L 425 417" class="no-fill" />
+      
+      <!-- Rosy Cheeks -->
+      <ellipse cx="390" cy="450" rx="12" ry="8" class="no-fill" />
+    </g>
+
+    <!-- Unicorn Ears -->
+    <!-- Back Ear -->
+    <path d="M 420 380 C 410 330, 440 310, 455 330 C 470 350, 460 390, 440 400 Z" class="outline" />
+    <!-- Front Ear -->
+    <path d="M 380 390 C 360 340, 390 310, 410 320 C 430 330, 430 380, 400 400 Z" class="outline" />
+    <path d="M 390 375 C 380 345, 400 330, 405 340 C 410 350, 405 380, 395 385 Z" class="no-fill" />
+
+    <!-- Magical Spiral Horn -->
+    <path d="M 410 320 C 400 240, 430 200, 450 180 C 460 210, 450 250, 425 310 Z" class="outline" />
+    <!-- Horn stripes -->
+    <path d="M 419 290 C 428 285, 438 290, 442 295" class="no-fill" />
+    <path d="M 423 260 C 432 255, 442 260, 446 265" class="no-fill" />
+    <path d="M 428 230 C 437 225, 447 230, 451 235" class="no-fill" />
+    <path d="M 435 200 C 442 197, 448 200, 452 205" class="no-fill" />
+
+    <!-- Flowing Mane (Toddler friendly large shapes) -->
+    <path d="M 450 380 C 490 380, 500 420, 470 440 C 510 450, 520 500, 470 520 C 510 540, 500 600, 450 590" class="outline" />
+
+    <!-- Fluffy Tail -->
+    <path d="M 280 620 C 230 600, 200 640, 240 670 C 190 670, 180 720, 230 730 C 190 760, 220 810, 270 780" class="outline" />
+  </g>
+
+  <!-- SWEET TREATS (Cupcakes and Donuts) -->
+  <g id="sweet-treats">
+    <!-- CUPCAKE 1 (Being held/eaten near the mouth) -->
+    <g id="cupcake-near-mouth" transform="translate(300, 470)">
+      <!-- Cupcake Wrapper -->
+      <path d="M 30 50 L 20 90 C 20 95, 25 100, 30 100 L 70 100 C 75 100, 80 95, 80 90 L 70 50 Z" class="outline" />
+      <!-- Wrapper Folds -->
+      <path d="M 40 50 L 35 100" class="no-fill" />
+      <path d="M 50 50 L 50 100" class="no-fill" />
+      <path d="M 60 50 L 65 100" class="no-fill" />
+      <!-- Frosting Swirl -->
+      <path d="M 20 50 C 10 30, 30 10, 50 20 C 70 10, 90 30, 80 50 C 95 60, 75 75, 50 50 C 35 60, 10 65, 20 50 Z" class="outline" />
+      <!-- Cherry on Top -->
+      <circle cx="50" cy="10" r="10" class="outline" />
+      <path d="M 50 0 C 55 -10, 60 -10, 65 -5" class="no-fill" />
+    </g>
+
+    <!-- DONUT 1 (Sitting on the cloud near front hoof) -->
+    <g id="donut-on-cloud" transform="translate(480, 730)">
+      <!-- Outer Ring -->
+      <circle cx="60" cy="60" r="45" class="outline" />
+      <!-- Inner Hole -->
+      <circle cx="60" cy="60" r="18" class="outline" />
+      <!-- Icing Drips -->
+      <path d="M 20 50 C 25 70, 45 75, 50 60 C 55 75, 85 70, 90 50 C 100 70, 90 90, 60 90 C 30 90, 15 70, 20 50 Z" class="outline" />
+      <!-- Sprinkles -->
+      <rect x="40" y="30" width="8" height="4" rx="2" class="outline" transform="rotate(25 44 32)" />
+      <rect x="75" y="45" width="8" height="4" rx="2" class="outline" transform="rotate(-40 79 47)" />
+      <rect x="55" y="75" width="8" height="4" rx="2" class="outline" transform="rotate(15 59 77)" />
+      <rect x="30" y="65" width="8" height="4" rx="2" class="outline" transform="rotate(80 34 67)" />
+    </g>
+
+    <!-- CUPCAKE 2 (Extra cupcake sitting on the cloud) -->
+    <g id="cupcake-on-cloud" transform="translate(180, 740)">
+      <!-- Cupcake Wrapper -->
+      <path d="M 20 40 L 12 75 C 12 80, 18 85, 24 85 L 56 85 C 62 85, 68 80, 60 75 L 52 40 Z" class="outline" />
+      <!-- Wrapper Folds -->
+      <path d="M 28 40 L 25 85" class="no-fill" />
+      <path d="M 36 40 L 36 85" class="no-fill" />
+      <path d="M 44 40 L 47 85" class="no-fill" />
+      <!-- Frosting Swirl -->
+      <path d="M 12 40 C 5 20, 25 5, 40 15 C 55 5, 75 20, 60 40 C 70 50, 55 60, 36 40 C 25 50, 5 50, 12 40 Z" class="outline" />
+      <!-- Sprinkles on Frosting -->
+      <circle cx="30" cy="25" r="3" class="outline" />
+      <circle cx="45" cy="30" r="3" class="outline" />
+      <circle cx="35" cy="40" r="3" class="outline" />
+    </g>
+  </g>
+
+  <!-- EXTRA TODDLER-FRIENDLY DETAILS (Hearts & Candy in background) -->
+  <g id="extra-fun-shapes" class="outline">
+    <!-- Heart 1 -->
+    <path d="M 200 330 C 180 300, 140 330, 140 360 C 140 390, 170 410, 200 440 C 230 410, 260 390, 260 360 C 260 330, 220 300, 200 330 Z" />
+    
+    <!-- Heart 2 -->
+    <path d="M 600 280 C 585 260, 555 280, 555 300 C 555 320, 575 335, 600 355 C 625 335, 645 320, 645 300 C 645 280, 615 260, 600 280 Z" />
+
+    <!-- Cute Loopy Candy (Right side) -->
+    <circle cx="620" cy="550" r="18" />
+    <path d="M 605 535 L 590 520" />
+    <path d="M 635 565 L 650 580" />
+  </g>
+</svg>
