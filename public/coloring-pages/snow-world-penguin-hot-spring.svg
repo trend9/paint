@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <!-- Background / Coloring page base -->
+  <rect width="800" height="1000" fill="white" />
+
+  <!-- Outer Thick Coloring Border -->
+  <rect x="30" y="30" width="740" height="940" rx="35" ry="35" fill="none" stroke="black" stroke-width="5" />
+
+  <!-- Steam Clouds Group -->
+  <g id="steam-clouds" fill="white" stroke="black" stroke-width="4">
+    <!-- Steam Cloud 1 (Left) -->
+    <path d="M 220 320 C 190 320 180 280 210 260 C 190 220 230 190 260 210 C 290 180 340 210 330 250 C 360 270 340 320 300 320 Z" />
+    
+    <!-- Steam Cloud 2 (Center) -->
+    <path d="M 430 280 C 400 280 395 245 420 230 C 405 195 440 170 465 190 C 490 165 530 190 520 225 C 545 245 530 280 495 280 Z" transform="translate(-20, -30) scale(1.2)" />
+
+    <!-- Steam Cloud 3 (Right) -->
+    <path d="M 580 340 C 555 340 550 310 570 295 C 555 265 585 245 610 260 C 635 240 670 260 660 290 C 685 310 670 340 635 340 Z" />
+  </g>
+
+  <!-- Hot Spring Pool Rim (Back and Front layers for depth) -->
+  <g id="hot-spring-pool" fill="white" stroke="black" stroke-width="4">
+    <!-- Outer Rim of the Hot Spring (Snowy/Rock Ground) -->
+    <path d="M 120 520 C 120 460 200 440 400 440 C 600 440 680 460 680 520 C 680 680 620 900 400 900 C 180 900 120 680 120 520 Z" />
+    
+    <!-- Inner Water Pool Line -->
+    <path d="M 160 540 C 160 490 230 480 400 480 C 570 480 640 490 640 540 C 640 650 590 850 400 850 C 210 850 160 650 160 540 Z" />
+    
+    <!-- Water Ripples / Details inside the pool -->
+    <path d="M 280 720 C 320 700 380 730 420 710" fill="none" stroke="black" stroke-width="3" stroke-linecap="round" />
+    <path d="M 480 780 C 510 765 550 780 580 770" fill="none" stroke="black" stroke-width="3" stroke-linecap="round" />
+    <path d="M 220 620 C 250 605 280 620 310 610" fill="none" stroke="black" stroke-width="3" stroke-linecap="round" />
+  </g>
+
+  <!-- Left Penguin (Happy Relaxing) -->
+  <g id="penguin-left" fill="white" stroke="black" stroke-width="4">
+    <!-- Penguin Body -->
+    <path d="M 230 520 C 190 520 170 580 180 640 C 190 700 240 760 300 750 C 350 740 370 680 360 620 C 350 550 310 520 230 520 Z" />
+    
+    <!-- Penguin Tummy (Inner White Patch outline) -->
+    <path d="M 220 560 C 195 560 190 610 200 660 C 210 710 260 730 290 710 C 325 690 320 600 290 570 C 270 555 240 560 220 560 Z" />
+
+    <!-- Penguin Head / Face (Round shape overlapping body) -->
+    <circle cx="270" cy="450" r="65" />
+    
+    <!-- Cute Happy Eyes (Closed, happy curves) -->
+    <path d="M 245 440 C 250 450 260 450 265 440" fill="none" stroke="black" stroke-width="3" stroke-linecap="round" />
+    <path d="M 275 440 C 280 450 290 450 295 440" fill="none" stroke="black" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Cute Beak -->
+    <path d="M 255 450 L 285 450 L 270 470 Z" fill="white" />
+
+    <!-- Cheeks (Blush circles for cuteness) -->
+    <circle cx="238" cy="455" r="10" />
+    <circle cx="302" cy="455" r="10" />
+
+    <!-- Flipper Relaxing (Left) -->
+    <path d="M 180 600 C 140 620 130 670 150 690 C 170 710 190 680 200 640 Z" />
+
+    <!-- Happy Towel / Head Band or Relaxing detail (Optional bubble on head) -->
+    <circle cx="270" cy="370" r="18" />
+  </g>
+
+  <!-- Right Penguin (Waving / Super Happy) -->
+  <g id="penguin-right" fill="white" stroke="black" stroke-width="4">
+    <!-- Penguin Body -->
+    <path d="M 570 500 C 610 500 630 560 620 620 C 610 680 560 740 500 730 C 450 720 430 660 440 600 C 450 530 490 500 570 500 Z" />
+    
+    <!-- Penguin Tummy -->
+    <path d="M 580 540 C 605 540 610 590 600 640 C 590 690 540 710 510 690 C 475 670 480 580 510 550 C 530 535 560 540 580 540 Z" />
+
+    <!-- Penguin Head -->
+    <circle cx="530" cy="430" r="65" />
+    
+    <!-- Happy Eyes (Open/Cute dots or happy curves. Let's make happy open eyes) -->
+    <circle cx="505" cy="420" r="8" fill="black" />
+    <circle cx="555" cy="420" r="8" fill="black" />
+    <!-- Eye shine -->
+    <circle cx="503" cy="418" r="3" fill="white" />
+    <circle cx="553" cy="418" r="3" fill="white" />
+
+    <!-- Beak -->
+    <path d="M 515 435 L 545 435 L 530 455 Z" fill="white" />
+
+    <!-- Cheeks -->
+    <circle cx="495" cy="435" r="10" />
+    <circle cx="565" cy="435" r="10" />
+
+    <!-- Waving Flipper (Right) -->
+    <path d="M 615 570 C 660 550 695 580 685 610 C 675 640 635 630 610 610 Z" />
+
+    <!-- Relaxing Leaf / Crown on head -->
+    <path d="M 530 365 C 510 340 550 330 530 365 Z" />
+    <path d="M 530 365 C 550 340 570 360 530 365 Z" />
+  </g>
+
+  <!-- Cute Snowflakes and Snow Mounds for toddler appeal -->
+  <g id="decorations" fill="white" stroke="black" stroke-width="3">
+    <!-- Snow Mound Bottom Left -->
+    <path d="M 60 920 C 60 880 120 880 160 920 Z" />
+    
+    <!-- Snow Mound Bottom Right -->
+    <path d="M 660 900 C 680 860 740 870 760 910 Z" />
+
+    <!-- Snowflake 1 (Top Left) -->
+    <g transform="translate(120, 150) scale(0.8)">
+      <circle cx="0" cy="0" r="8" fill="white" />
+      <path d="M -25 0 L 25 0 M 0 -25 L 0 25 M -18 -18 L 18 18 M -18 18 L 18 -18" />
+    </g>
+
+    <!-- Snowflake 2 (Top Right) -->
+    <g transform="translate(680, 180) scale(0.7)">
+      <circle cx="0" cy="0" r="8" fill="white" />
+      <path d="M -25 0 L 25 0 M 0 -25 L 0 25 M -18 -18 L 18 18 M -18 18 L 18 -18" />
+    </g>
+
+    <!-- Snowflake 3 (Mid Left) -->
+    <g transform="translate(80, 380) scale(0.6)">
+      <circle cx="0" cy="0" r="8" fill="white" />
+      <path d="M -25 0 L 25 0 M 0 -25 L 0 25 M -18 -18 L 18 18 M -18 18 L 18 -18" />
+    </g>
+
+    <!-- Small Floating Bath Toy (Little rubber duck in the spring) -->
+    <g id="toy-duck" transform="translate(370, 630) scale(0.7)" stroke="black" stroke-width="4">
+      <path d="M 30 40 C 10 40 0 25 10 10 C 15 2 25 0 35 10 C 45 15 50 25 45 35 C 40 42 35 40 30 40 Z" />
+      <!-- Duck Beak -->
+      <path d="M 0 15 L -12 18 L -2 22 Z" />
+      <!-- Duck Eye -->
+      <circle cx="18" cy="8" r="3" fill="black" />
+    </g>
+  </g>
+</svg>
