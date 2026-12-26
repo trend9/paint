@@ -1,184 +1,225 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
-  <defs>
-    <style>
-      .outline {
-        stroke: black;
-        stroke-width: 5;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-        fill: white;
-      }
-      .no-fill {
-        fill: none;
-        stroke: black;
-        stroke-width: 5;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-      }
-    </style>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1333" width="1000" height="1333">
+  <!-- Outer Border Frame -->
+  <rect x="40" y="40" width="920" height="1253" rx="40" fill="white" stroke="black" stroke-width="8" />
 
-  <!-- Background / Page Border -->
-  <rect x="20" y="20" width="760" height="960" rx="40" class="no-fill" stroke-width="6" />
-
-  <!-- SKY AND WEATHER (Clouds and Sun) -->
-  <g id="sky">
+  <!-- Background / Environment -->
+  <g id="environment">
     <!-- Sun -->
-    <circle cx="700" cy="120" r="50" class="outline" />
-    <path d="M 700 40 L 700 20 M 700 200 L 700 220 M 620 120 L 600 120 M 780 120 L 800 120 M 644 64 L 630 50 M 756 176 L 770 190 M 644 176 L 630 190 M 756 64 L 770 50" class="no-fill" stroke-width="4" />
+    <circle cx="820" cy="180" r="70" fill="white" stroke="black" stroke-width="5" />
+    <path d="M 820 80 L 820 50 M 820 280 L 820 310 M 720 180 L 690 180 M 920 180 L 950 180 M 750 110 L 730 90 M 890 250 L 910 270 M 750 250 L 730 270 M 890 110 L 910 90" stroke="black" stroke-width="5" stroke-linecap="round" />
 
-    <!-- Fluffy Cloud 1 -->
-    <path d="M 80 130 C 80 100 120 80 150 100 C 170 70 220 70 240 100 C 280 100 290 140 270 170 C 270 190 250 200 230 200 L 90 200 C 70 200 60 170 80 130 Z" class="outline" />
+    <!-- Clouds -->
+    <path d="M 120 160 C 120 130 160 120 180 150 C 200 120 240 130 250 160 C 280 160 290 200 260 220 C 260 240 120 240 120 220 C 90 200 100 160 120 160 Z" fill="white" stroke="black" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 520 100 C 520 80 550 70 565 90 C 580 70 610 80 615 100 C 640 100 650 130 625 145 C 625 160 515 160 515 145 C 495 130 500 100 520 100 Z" fill="white" stroke="black" stroke-width="5" stroke-linejoin="round" />
 
-    <!-- Fluffy Cloud 2 -->
-    <path d="M 450 80 C 450 60 480 45 505 55 C 520 35 560 35 575 55 C 605 55 615 85 600 110 C 600 125 585 130 570 130 L 470 130 C 455 130 445 110 450 80 Z" class="outline" />
+    <!-- Hills -->
+    <path d="M 40 1050 Q 300 900 600 980 T 960 950 L 960 1285 Q 960 1293 952 1293 L 48 1293 Q 40 1293 40 1285 Z" fill="white" stroke="black" stroke-width="5" />
+    <path d="M 40 1150 Q 250 1050 500 1120 T 960 1100" fill="none" stroke="black" stroke-width="5" />
+
+    <!-- Meadow flowers and grass tufts -->
+    <!-- Grass 1 -->
+    <path d="M 100 1050 L 100 1020 M 100 1050 L 110 1025 M 100 1050 L 90 1025" stroke="black" stroke-width="4" stroke-linecap="round" />
+    <path d="M 300 980 L 295 950 M 300 980 L 310 955" stroke="black" stroke-width="4" stroke-linecap="round" />
+    <path d="M 750 960 L 760 930 M 750 960 L 740 935" stroke="black" stroke-width="4" stroke-linecap="round" />
+    <path d="M 880 1120 L 890 1090 M 880 1120 L 870 1095" stroke="black" stroke-width="4" stroke-linecap="round" />
+    <path d="M 180 1170 L 175 1140 M 180 1170 L 190 1145" stroke="black" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Flowers -->
+    <g id="flower-1">
+      <circle cx="200" cy="1030" r="12" fill="white" stroke="black" stroke-width="4" />
+      <circle cx="200" cy="1030" r="4" fill="white" stroke="black" stroke-width="2" />
+      <circle cx="185" cy="1030" r="10" fill="white" stroke="black" stroke-width="4" />
+      <circle cx="215" cy="1030" r="10" fill="white" stroke="black" stroke-width="4" />
+      <circle cx="200" cy="1015" r="10" fill="white" stroke="black" stroke-width="4" />
+      <circle cx="200" cy="1045" r="10" fill="white" stroke="black" stroke-width="4" />
+      <path d="M 200 1057 L 200 1090" stroke="black" stroke-width="4" />
+    </g>
+
+    <g id="flower-2">
+      <circle cx="700" cy="1000" r="12" fill="white" stroke="black" stroke-width="4" />
+      <circle cx="700" cy="1000" r="4" fill="white" stroke="black" stroke-width="2" />
+      <circle cx="685" cy="1000" r="10" fill="white" stroke="black" stroke-width="4" />
+      <circle cx="715" cy="1000" r="10" fill="white" stroke="black" stroke-width="4" />
+      <circle cx="700" cy="985" r="10" fill="white" stroke="black" stroke-width="4" />
+      <circle cx="700" cy="1015" r="10" fill="white" stroke="black" stroke-width="4" />
+      <path d="M 700 1027 L 700 1060" stroke="black" stroke-width="4" />
+    </g>
+
+    <g id="flower-3">
+      <circle cx="820" cy="1150" r="10" fill="white" stroke="black" stroke-width="4" />
+      <circle cx="820" cy="1150" r="3" fill="white" stroke="black" stroke-width="2" />
+      <circle cx="808" cy="1150" r="8" fill="white" stroke="black" stroke-width="4" />
+      <circle cx="832" cy="1150" r="8" fill="white" stroke="black" stroke-width="4" />
+      <circle cx="820" cy="1138" r="8" fill="white" stroke="black" stroke-width="4" />
+      <circle cx="820" cy="1162" r="8" fill="white" stroke="black" stroke-width="4" />
+    </g>
   </g>
 
-  <!-- BACKGROUND PLANTS (Giant Leaves and Flowers) -->
-  <g id="background-plants">
-    <!-- Giant Leaf Left -->
-    <path d="M 30 750 C 30 650 100 600 150 550 C 150 620 120 700 30 750 Z" class="outline" />
-    <path d="M 90 670 Q 110 650 130 600" class="no-fill" />
-    <path d="M 75 700 Q 95 680 115 630" class="no-fill" />
-
-    <!-- Giant Leaf Right -->
-    <path d="M 770 730 C 770 630 700 580 650 530 C 650 600 680 680 770 730 Z" class="outline" />
-    <path d="M 710 650 Q 690 630 670 580" class="no-fill" />
-    <path d="M 725 680 Q 705 660 685 610" class="no-fill" />
-
-    <!-- Simple Flower Left -->
-    <circle cx="80" cy="450" r="25" class="outline" />
-    <circle cx="80" cy="400" r="18" class="outline" />
-    <circle cx="130" cy="450" r="18" class="outline" />
-    <circle cx="80" cy="500" r="18" class="outline" />
-    <circle cx="30" cy="450" r="18" class="outline" />
-    <path d="M 80 520 L 80 650" class="no-fill" />
-    <path d="M 80 580 Q 60 560 50 570" class="no-fill" />
-  </g>
-
-  <!-- GROUND / HILL -->
-  <g id="ground">
-    <path d="M 20 750 Q 200 700 400 750 Q 600 800 780 740 L 780 960 L 20 960 Z" class="outline" />
-  </g>
-
-  <!-- PICNIC BASKET AND FOOD -->
-  <g id="picnic-basket-and-food">
-    <!-- Picnic Blanket (Cheesboard pattern simplified with a few lines) -->
-    <path d="M 250 820 L 550 820 L 600 920 L 200 920 Z" class="outline" />
-    <path d="M 325 820 L 275 920" class="no-fill" />
-    <path d="M 400 820 L 350 920" class="no-fill" />
-    <path d="M 475 820 L 425 920" class="no-fill" />
-    <path d="M 230 870 L 575 870" class="no-fill" />
+  <!-- Picnic Blanket & Basket -->
+  <g id="picnic-setup">
+    <!-- Blanket (Perspective Rhombus/Rectangle) -->
+    <path d="M 200 1080 L 800 1080 L 900 1230 L 100 1230 Z" fill="white" stroke="black" stroke-width="5" stroke-linejoin="round" />
+    <!-- Blanket Checkered Lines -->
+    <line x1="350" y1="1080" x2="325" y2="1230" stroke="black" stroke-width="3" />
+    <line x1="500" y1="1080" x2="500" y2="1230" stroke="black" stroke-width="3" />
+    <line x1="650" y1="1080" x2="675" y2="1230" stroke="black" stroke-width="3" />
+    
+    <line x1="160" y1="1130" x2="840" y2="1130" stroke="black" stroke-width="3" />
+    <line x1="130" y1="1180" x2="870" y2="1180" stroke="black" stroke-width="3" />
 
     <!-- Picnic Basket -->
-    <path d="M 470 760 L 580 760 C 590 760 595 770 590 780 L 570 830 C 565 840 555 845 545 845 L 505 845 C 495 845 485 840 480 830 L 460 780 C 455 770 460 760 470 760 Z" class="outline" />
-    <path d="M 490 760 C 490 720 550 720 550 760" class="no-fill" />
-    <path d="M 465 790 L 585 790" class="no-fill" />
-    <path d="M 475 820 L 575 820" class="no-fill" />
-
-    <!-- Giant Sandwich -->
-    <g id="sandwich">
-      <!-- Bottom bread -->
-      <path d="M 300 835 Q 350 820 400 835 L 390 855 Q 350 865 310 855 Z" class="outline" />
-      <!-- Filling (Lettuce/Cheese) -->
-      <path d="M 298 835 Q 320 825 340 835 Q 360 825 385 835 L 390 838 Q 350 848 305 838 Z" class="outline" />
-      <!-- Top bread -->
-      <path d="M 302 820 Q 350 800 398 820 L 390 835 Q 350 820 310 835 Z" class="outline" />
+    <g id="basket">
+      <path d="M 450 1100 Q 500 1060 550 1100 L 530 1170 Q 500 1180 470 1170 Z" fill="white" stroke="black" stroke-width="5" stroke-linejoin="round" />
+      <!-- Basket weave -->
+      <path d="M 460 1120 L 540 1120 M 465 1140 L 535 1140 M 470 1160 L 530 1160" stroke="black" stroke-width="3" />
+      <path d="M 490 1104 L 485 1172 M 510 1104 L 515 1172" stroke="black" stroke-width="3" />
+      <!-- Handle -->
+      <path d="M 470 1100 C 470 1040 530 1040 530 1100" fill="none" stroke="black" stroke-width="5" stroke-linecap="round" />
     </g>
+
+    <!-- Plate with sandwich -->
+    <ellipse cx="360" cy="1140" rx="45" ry="20" fill="white" stroke="black" stroke-width="4" />
+    <ellipse cx="360" cy="1136" rx="35" ry="14" fill="white" stroke="black" stroke-width="3" />
+    <!-- Sandwich triangle -->
+    <path d="M 340 1140 L 380 1140 L 360 1120 Z" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 342 1138 L 378 1138 L 360 1123 Z" fill="white" stroke="black" stroke-width="2" /> <!-- filling layer -->
+
+    <!-- Apple on blanket -->
+    <circle cx="650" cy="1150" r="18" fill="white" stroke="black" stroke-width="4" />
+    <path d="M 650 1132 C 645 1120 655 1115 650 1110" fill="none" stroke="black" stroke-width="4" stroke-linecap="round" />
+    <path d="M 650 1135 C 655 1133 660 1138 657 1142" fill="none" stroke="black" stroke-width="3" /> <!-- leaf -->
   </g>
 
-  <!-- DINO 1: BRONTOSAURUS (Left side, friendly, bending down) -->
-  <g id="dino-bronto">
+  <!-- Left Dinosaur (Brontosaurus / Long-neck) -->
+  <g id="dino-left">
     <!-- Tail -->
-    <path d="M 120 850 C 60 850 40 800 60 770" class="outline" />
+    <path d="M 180 930 C 120 950 80 920 60 880 C 80 890 120 890 160 900 Z" fill="white" stroke="black" stroke-width="5" stroke-linejoin="round" />
     
     <!-- Body -->
-    <path d="M 90 860 C 90 750 190 750 210 860 Z" class="outline" />
+    <ellipse cx="250" cy="930" rx="90" ry="70" fill="white" stroke="black" stroke-width="5" />
 
-    <!-- Back Feet / Legs -->
-    <path d="M 110 850 L 100 910 C 100 920 120 920 130 910 L 140 860" class="outline" />
-    <path d="M 180 860 L 190 910 C 190 920 210 920 215 910 L 210 860" class="outline" />
+    <!-- Back plates/scales -->
+    <path d="M 180 865 Q 195 835 210 865" fill="white" stroke="black" stroke-width="4" />
+    <path d="M 225 860 Q 240 825 255 860" fill="white" stroke="black" stroke-width="4" />
+    <path d="M 270 865 Q 285 835 300 865" fill="white" stroke="black" stroke-width="4" />
+
+    <!-- Legs -->
+    <rect x="190" y="970" width="35" height="75" rx="17" fill="white" stroke="black" stroke-width="5" />
+    <rect x="270" y="970" width="35" height="75" rx="17" fill="white" stroke="black" stroke-width="5" />
+    <!-- Toes -->
+    <path d="M 190 1030 L 225 1030" stroke="black" stroke-width="4" />
+    <path d="M 270 1030 L 305 1030" stroke="black" stroke-width="4" />
 
     <!-- Long Neck -->
-    <path d="M 170 780 C 170 650 220 580 270 600 C 310 615 280 700 230 770" class="outline" />
+    <path d="M 310 910 C 370 900 390 750 350 680 C 330 650 300 640 280 660" fill="white" stroke="black" stroke-width="5" />
+    <path d="M 270 925 C 320 920 340 760 310 680 C 295 650 270 640 250 660" fill="none" stroke="black" stroke-width="5" /> <!-- Inner neck curve -->
 
     <!-- Head -->
-    <path d="M 270 580 C 310 570 340 600 320 630 C 300 645 260 620 270 580 Z" class="outline" />
+    <path d="M 280 660 C 250 640 230 670 250 700 C 280 710 300 680 280 660 Z" fill="white" stroke="black" stroke-width="5" stroke-linejoin="round" />
+    
+    <!-- Cute Face -->
+    <!-- Eye (Happy closed arch or open cute eye) -->
+    <circle cx="265" cy="670" r="6" fill="black" />
+    <circle cx="267" cy="668" r="2" fill="white" />
+    <!-- Smile -->
+    <path d="M 245 680 Q 260 695 275 685" fill="none" stroke="black" stroke-width="4" stroke-linecap="round" />
+    <!-- Rosy Cheek -->
+    <ellipse cx="250" cy="685" rx="8" ry="5" fill="white" stroke="black" stroke-width="3" />
 
-    <!-- Cute Eye & Smile -->
-    <circle cx="295" cy="595" r="6" fill="black" />
-    <path d="M 310 610 Q 325 615 315 625" class="no-fill" />
+    <!-- Spots on back -->
+    <circle cx="220" cy="910" r="12" fill="white" stroke="black" stroke-width="4" />
+    <circle cx="270" cy="940" r="10" fill="white" stroke="black" stroke-width="4" />
 
-    <!-- Cheek (Simple oval) -->
-    <ellipse cx="285" cy="610" rx="8" ry="5" class="no-fill" />
+    <!-- Arm holding juice box -->
+    <path d="M 315 910 C 330 920 335 940 320 950" fill="none" stroke="black" stroke-width="5" stroke-linecap="round" />
+    <path d="M 295 910 C 310 930 315 950 300 955" fill="none" stroke="black" stroke-width="5" stroke-linecap="round" />
 
-    <!-- Cute spots on back -->
-    <circle cx="120" cy="780" r="12" class="outline" />
-    <circle cx="150" cy="765" r="8" class="outline" />
-    <circle cx="180" cy="785" r="10" class="outline" />
-
-    <!-- Front Foot holding a juice box or leaf -->
-    <path d="M 140 840 Q 150 880 170 880 Q 190 880 175 835" class="outline" />
-  </g>
-
-  <!-- DINO 2: T-REX / FRIENDLY RAPTOR (Right side, sitting, eating sandwich) -->
-  <g id="dino-trex">
-    <!-- Tail -->
-    <path d="M 680 860 C 730 870 760 830 740 790" class="outline" />
-
-    <!-- Body & Sitting Legs -->
-    <path d="M 600 870 C 580 760 680 730 690 860 Z" class="outline" />
-
-    <!-- Big Foot -->
-    <path d="M 660 850 L 670 915 C 670 925 720 925 725 910 L 710 860" class="outline" />
-
-    <!-- Chubby Arms -->
-    <path d="M 630 790 Q 610 800 625 820" class="outline" />
-
-    <!-- Head & Neck -->
-    <path d="M 640 740 C 600 730 580 670 620 630 C 650 600 690 660 670 720 Z" class="outline" />
-
-    <!-- Friendly Eye & Smile -->
-    <circle cx="635" cy="655" r="6" fill="black" />
-    <path d="M 610 670 Q 625 690 640 675" class="no-fill" />
-    <ellipse cx="615" cy="665" rx="6" ry="4" class="no-fill" />
-
-    <!-- Cute spikes on head/back -->
-    <path d="M 650 622 L 640 610 L 660 615 Z" class="outline" />
-    <path d="M 670 640 L 665 625 L 685 635 Z" class="outline" />
-    <path d="M 645 760 L 630 755 L 640 770 Z" class="outline" />
-    <path d="M 665 800 L 655 795 L 660 815 Z" class="outline" />
-
-    <!-- Little party hat on T-Rex for extra cuteness -->
-    <path d="M 640 610 L 660 560 L 680 615 Z" class="outline" />
-    <circle cx="660" cy="555" r="8" class="outline" />
-    <path d="M 645 595 Q 660 605 675 600" class="no-fill" />
-  </g>
-
-  <!-- FOREGROUND DETAILS (Flowers & Grass Tufts) -->
-  <g id="foreground-details">
-    <!-- Grass tufts -->
-    <path d="M 150 900 L 155 870 L 165 905" class="no-fill" />
-    <path d="M 158 895 L 170 875 L 175 900" class="no-fill" />
-
-    <path d="M 580 910 L 590 880 L 600 912" class="no-fill" />
-
-    <!-- Small Flower Bottom Center -->
-    <circle cx="480" cy="890" r="12" class="outline" />
-    <circle cx="480" cy="866" r="8" class="outline" />
-    <circle cx="504" cy="890" r="8" class="outline" />
-    <circle cx="480" cy="914" r="8" class="outline" />
-    <circle cx="456" cy="890" r="8" class="outline" />
-    <path d="M 480 926 L 480 950" class="no-fill" />
-    <path d="M 480 940 Q 465 930 460 935" class="no-fill" />
-
-    <!-- Butterfly flying -->
-    <g id="butterfly" transform="translate(240, 480)">
-      <path d="M 0 0 C -30 -30 -40 10 0 20 C 40 10 30 -30 0 0 Z" class="outline" />
-      <path d="M 0 10 C -25 15 -35 45 0 40 C 35 45 25 15 0 10 Z" class="outline" />
-      <ellipse cx="0" cy="20" rx="3" ry="15" class="outline" />
-      <path d="M -2 5 Q -10 -5 -15 -2" class="no-fill" />
-      <path d="M 2 5 Q 10 -5 15 -2" class="no-fill" />
+    <!-- Juice Box -->
+    <g id="juice-box-1">
+      <rect x="295" y="930" width="30" height="40" rx="4" fill="white" stroke="black" stroke-width="4" />
+      <line x1="295" y1="940" x2="325" y2="940" stroke="black" stroke-width="3" />
+      <!-- Straw -->
+      <path d="M 305 930 L 295 905 L 290 900" fill="none" stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
     </g>
   </g>
+
+  <!-- Right Dinosaur (T-Rex / Friendly Raptor) -->
+  <g id="dino-right">
+    <!-- Tail -->
+    <path d="M 730 920 C 800 930 850 970 890 1010 C 830 980 780 970 710 950 Z" fill="white" stroke="black" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Body -->
+    <ellipse cx="640" cy="930" rx="80" ry="75" fill="white" stroke="black" stroke-width="5" />
+
+    <!-- Back spikes -->
+    <path d="M 680 850 L 695 825 L 710 855" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 625 855 L 640 825 L 655 855" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 575 870 L 585 845 L 600 870" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Legs -->
+    <path d="M 580 980 C 570 1040 610 1060 630 1040 C 640 1030 640 1000 630 980 Z" fill="white" stroke="black" stroke-width="5" stroke-linejoin="round" />
+    <path d="M 670 980 C 660 1040 700 1060 720 1040 C 730 1030 730 1000 720 980 Z" fill="white" stroke="black" stroke-width="5" stroke-linejoin="round" />
+    <!-- Feet/Toes -->
+    <path d="M 575 1040 L 635 1040" stroke="black" stroke-width="4" stroke-linecap="round" />
+    <path d="M 665 1040 L 725 1040" stroke="black" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Neck and Head -->
+    <path d="M 680 900 C 730 900 740 800 710 740 C 690 700 650 680 620 700" fill="white" stroke="black" stroke-width="5" />
+    <path d="M 630 900 C 670 900 680 810 660 750 C 645 710 615 690 590 710" fill="none" stroke="black" stroke-width="5" />
+
+    <!-- Head Shape -->
+    <path d="M 620 700 C 670 670 710 710 680 760 C 650 780 600 750 620 700 Z" fill="white" stroke="black" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Friendly Face -->
+    <!-- Eye (Happy glowing curve) -->
+    <path d="M 660 715 Q 670 705 680 715" fill="none" stroke="black" stroke-width="4" stroke-linecap="round" />
+    <!-- Smile -->
+    <path d="M 665 735 Q 685 745 680 730" fill="none" stroke="black" stroke-width="4" stroke-linecap="round" />
+    <!-- Rosy Cheek -->
+    <ellipse cx="655" cy="732" rx="7" ry="5" fill="white" stroke="black" stroke-width="3" />
+
+    <!-- Cute Spots on body -->
+    <circle cx="610" cy="910" r="11" fill="white" stroke="black" stroke-width="4" />
+    <circle cx="660" cy="940" r="8" fill="white" stroke="black" stroke-width="4" />
+
+    <!-- Arm holding Sandwich -->
+    <path d="M 605 890 C 560 900 550 930 575 940" fill="white" stroke="black" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- Sandwich in hand -->
+    <g id="sandwich-2">
+      <!-- Sandwich triangle -->
+      <path d="M 540 945 L 590 945 L 565 915 Z" fill="white" stroke="black" stroke-width="4" stroke-linejoin="round" />
+      <path d="M 543 943 L 587 943 L 565 918 Z" fill="white" stroke="black" stroke-width="2" /> <!-- crust/filling line -->
+    </g>
+  </g>
+
+  <!-- Center / Foreground elements (Butterfly and extra details) -->
+  <g id="butterflies">
+    <!-- Butterfly 1 -->
+    <g id="butterfly-1" transform="translate(480, 850) scale(0.8)">
+      <ellipse cx="0" cy="0" rx="4" ry="15" fill="white" stroke="black" stroke-width="3" />
+      <path d="M 0 -10 C -25 -30 -40 -10 -20 10 C -10 15 0 5 0 0 Z" fill="white" stroke="black" stroke-width="3" stroke-linejoin="round" />
+      <path d="M 0 -10 C 25 -30 40 -10 20 10 C 10 15 0 5 0 0 Z" fill="white" stroke="black" stroke-width="3" stroke-linejoin="round" />
+      <path d="M 0 5 C -20 10 -30 30 -10 25 C -5 20 0 10 0 5 Z" fill="white" stroke="black" stroke-width="3" stroke-linejoin="round" />
+      <path d="M 0 5 C 20 10 30 30 10 25 C 5 20 0 10 0 5 Z" fill="white" stroke="black" stroke-width="3" stroke-linejoin="round" />
+      <!-- Antennas -->
+      <path d="M -2 -14 L -10 -25 M 2 -14 L 10 -25" stroke="black" stroke-width="3" stroke-linecap="round" />
+    </g>
+
+    <!-- Butterfly 2 -->
+    <g id="butterfly-2" transform="translate(740, 780) scale(0.6) rotate(15)">
+      <ellipse cx="0" cy="0" rx="4" ry="15" fill="white" stroke="black" stroke-width="3" />
+      <path d="M 0 -10 C -25 -30 -40 -10 -20 10 C -10 15 0 5 0 0 Z" fill="white" stroke="black" stroke-width="3" stroke-linejoin="round" />
+      <path d="M 0 -10 C 25 -30 40 -10 20 10 C 10 15 0 5 0 0 Z" fill="white" stroke="black" stroke-width="3" stroke-linejoin="round" />
+      <path d="M 0 5 C -20 10 -30 30 -10 25 C -5 20 0 10 0 5 Z" fill="white" stroke="black" stroke-width="3" stroke-linejoin="round" />
+      <path d="M 0 5 C 20 10 30 30 10 25 C 5 20 0 10 0 5 Z" fill="white" stroke="black" stroke-width="3" stroke-linejoin="round" />
+      <!-- Antennas -->
+      <path d="M -2 -14 L -10 -25 M 2 -14 L 10 -25" stroke="black" stroke-width="3" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <!-- Tiny hatched details on ground for toddler interest -->
+  <path d="M 400 1050 L 410 1030 M 415 1060 L 420 1040" stroke="black" stroke-width="3" stroke-linecap="round" />
+  <path d="M 580 1065 L 585 1045 M 600 1055 L 605 1035" stroke="black" stroke-width="3" stroke-linecap="round" />
+
 </svg>
