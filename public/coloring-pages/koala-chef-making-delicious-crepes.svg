@@ -1,156 +1,210 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
   <defs>
     <style>
       .outline {
-        stroke: black;
-        stroke-width: 5;
+        stroke: #000000;
+        stroke-width: 4px;
         stroke-linecap: round;
         stroke-linejoin: round;
         fill: white;
       }
-      .thin-outline {
-        stroke: black;
-        stroke-width: 4;
+      .no-fill {
+        fill: none;
+        stroke: #000000;
+        stroke-width: 4px;
         stroke-linecap: round;
         stroke-linejoin: round;
-        fill: white;
       }
-      .bg-white {
+      .thick-outline {
+        stroke: #000000;
+        stroke-width: 5px;
+        stroke-linecap: round;
+        stroke-linejoin: round;
         fill: white;
       }
     </style>
   </defs>
 
-  <!-- Background for coloring book: Pure white -->
+  <!-- Background Layer (Pure White) -->
   <rect width="800" height="1000" fill="white" />
 
-  <!-- MAIN SCENE GROUP -->
-  <g id="coloring-page">
-    
-    <!-- COOKING TABLE / COUNTERTOP -->
-    <g id="counter">
-      <path class="outline" d="M 120 750 L 680 750 C 700 750, 720 770, 720 790 L 720 900 C 720 920, 700 940, 680 940 L 120 940 C 100 940, 80 920, 80 900 L 80 790 C 80 770, 100 750, 120 750 Z" />
-      <!-- Wood grain decoration simple lines -->
-      <path class="thin-outline" d="M 120 800 L 680 800" />
-      <path class="thin-outline" d="M 150 870 L 650 870" />
+  <!-- Outer Coloring Book Border -->
+  <rect x="30" y="30" width="740" height="940" rx="40" class="no-fill" stroke-width="6" />
+
+  <!-- SCENE GROUP: KOALA CHEF FLIPPING A CREPE -->
+  <g id="koala-chef-scene">
+
+    <!-- Chef Hat -->
+    <g id="chef-hat">
+      <!-- Hat Puffy Top -->
+      <path d="M 310,210 C 270,210 250,150 280,120 C 260,80 320,50 360,80 C 400,40 460,70 450,110 C 480,140 460,200 420,210 Z" class="outline" />
+      <!-- Hat Band -->
+      <path d="M 285,210 C 285,195 515,195 515,210 L 525,260 C 525,275 275,275 275,260 Z" class="outline" />
+      <!-- Hat fold line detail -->
+      <path d="M 365,195 C 365,130 365,130 365,85" class="no-fill" />
     </g>
 
-    <!-- FRUIT BOWL ON THE TABLE -->
-    <g id="fruit-bowl">
-      <!-- Bowl Base -->
-      <path class="outline" d="M 570 700 C 570 730, 630 730, 630 700 Z" />
-      <!-- Bowl Body -->
-      <path class="outline" d="M 520 620 C 520 670, 680 670, 680 620 Z" />
-      <!-- Fruits inside (Banana, Strawberry, Blueberry circles) -->
-      <circle class="thin-outline" cx="560" cy="600" r="25" />
-      <circle class="thin-outline" cx="610" cy="590" r="28" />
-      <path class="thin-outline" d="M 630 610 C 640 590, 660 580, 650 610 Z" /> <!-- Strawberry shape -->
-      <circle class="thin-outline" cx="590" cy="565" r="20" />
+    <!-- Head & Ears -->
+    <g id="koala-head">
+      <!-- Left Ear (Back) -->
+      <circle cx="270" cy="270" r="55" class="outline" />
+      <circle cx="270" cy="270" r="35" class="outline" />
+
+      <!-- Right Ear (Back) -->
+      <circle cx="530" cy="270" r="55" class="outline" />
+      <circle cx="530" cy="270" r="35" class="outline" />
+
+      <!-- Main Head Oval -->
+      <rect x="260" y="210" width="280" height="230" rx="115" class="thick-outline" />
+
+      <!-- Fluffy Ear Fur Details -->
+      <path d="M 225,260 Q 235,270 230,285" class="no-fill" />
+      <path d="M 575,260 Q 565,270 570,285" class="no-fill" />
+
+      <!-- Eyes (Big, Cute, Toddler-friendly with shine) -->
+      <g id="eyes">
+        <!-- Left Eye -->
+        <ellipse cx="340" cy="305" rx="22" ry="28" fill="black" />
+        <ellipse cx="333" cy="295" rx="7" ry="9" fill="white" />
+        
+        <!-- Right Eye -->
+        <ellipse cx="460" cy="305" rx="22" ry="28" fill="black" />
+        <ellipse cx="453" cy="295" rx="7" ry="9" fill="white" />
+      </g>
+
+      <!-- Big Cute Nose -->
+      <path d="M 365,340 C 365,330 435,330 435,340 C 445,370 425,400 400,400 C 375,400 355,370 365,340 Z" fill="black" />
+      <path d="M 380,348 Q 400,345 415,348" stroke="white" stroke-width="3" fill="none" stroke-linecap="round" />
+
+      <!-- Happy Smiling Mouth -->
+      <path d="M 370,415 Q 400,440 430,415" class="no-fill" />
+      <!-- Tongue line inside mouth for toddler interest -->
+      <path d="M 385,425 Q 400,440 415,425" class="no-fill" />
+      
+      <!-- Rosy Cheeks -->
+      <ellipse cx="310" cy="375" rx="20" ry="12" class="no-fill" />
+      <ellipse cx="490" cy="375" rx="20" ry="12" class="no-fill" />
     </g>
 
-    <!-- FRYING PAN & CREPE -->
+    <!-- Body & Chef Apron -->
+    <g id="koala-body">
+      <!-- Arms -->
+      <!-- Left Arm (Holding Pan Handle) -->
+      <path d="M 280,450 C 230,470 170,520 160,560 C 150,590 180,600 200,570 C 220,540 270,500 300,470 Z" class="outline" />
+      
+      <!-- Right Arm (Raised, balancing) -->
+      <path d="M 520,450 C 570,430 630,450 650,480 C 665,505 640,530 615,510 C 590,490 550,480 520,480 Z" class="outline" />
+
+      <!-- Torso -->
+      <rect x="290" y="420" width="220" height="260" rx="90" class="thick-outline" />
+
+      <!-- Chef Apron -->
+      <path d="M 330,450 L 470,450 L 490,670 C 490,685 310,685 310,670 Z" class="outline" />
+      <!-- Apron Neck Strap -->
+      <path d="M 360,450 Q 400,430 440,450" class="no-fill" />
+      <!-- Apron Pocket -->
+      <path d="M 360,540 L 440,540 L 440,610 C 440,620 360,620 360,610 Z" class="outline" />
+      <!-- Heart on Apron Pocket -->
+      <path d="M 400,565 C 390,555 375,570 390,585 L 400,595 L 410,585 C 425,570 410,555 400,565 Z" class="no-fill" />
+
+      <!-- Cute Legs/Feet at the bottom -->
+      <ellipse cx="350" cy="690" rx="40" ry="25" class="outline" />
+      <ellipse cx="450" cy="690" rx="40" ry="25" class="outline" />
+    </g>
+
+    <!-- Frying Pan and Crepe -->
     <g id="pan-and-crepe">
-      <!-- Pan Handle -->
-      <path class="outline" d="M 110 660 L 220 690 L 230 660 L 120 630 Z" />
-      <!-- Pan Body -->
-      <ellipse class="outline" cx="300" cy="680" rx="160" ry="50" />
-      <!-- Inner Pan Rim -->
-      <ellipse class="thin-outline" cx="300" cy="675" rx="140" ry="40" />
-      
-      <!-- Delicious Crepe (Folded circle/triangle shape inside pan) -->
-      <path class="outline" d="M 210 675 C 230 620, 370 620, 390 675 C 370 690, 230 690, 210 675 Z" />
-      
-      <!-- Fruits on Crepe (Banana slices, berries, syrup swirls) -->
-      <ellipse class="thin-outline" cx="260" cy="665" rx="15" ry="10" />
-      <ellipse class="thin-outline" cx="320" cy="660" rx="15" ry="10" />
-      <circle class="thin-outline" cx="290" cy="675" r="12" />
-      <circle class="thin-outline" cx="350" cy="670" r="10" />
-      <!-- Cute syrup drizzle -->
-      <path class="thin-outline" d="M 230 665 C 260 690, 320 630, 370 670" />
-    </g>
+      <!-- Frying Pan Handle -->
+      <path d="M 100,530 L 220,560 L 230,580 L 100,550 Z" class="outline" />
+      <circle cx="90" cy="542" r="10" class="outline" />
 
-    <!-- CUTE KOALA CHEF -->
-    <g id="koala-chef">
-      
-      <!-- CHEF HAT -->
-      <g id="chef-hat">
-        <!-- Hat Puffy Top -->
-        <path class="outline" d="M 310 170 C 260 170, 240 220, 260 270 C 230 280, 230 330, 270 340 C 300 370, 480 370, 510 340 C 550 330, 550 280, 520 270 C 540 220, 520 170, 470 170 C 440 140, 340 140, 310 170 Z" />
-        <!-- Hat Band -->
-        <path class="outline" d="M 265 340 L 515 340 L 525 390 L 255 390 Z" />
-      </g>
+      <!-- Frying Pan Body -->
+      <ellipse cx="280" cy="580" rx="90" ry="40" class="thick-outline" />
+      <!-- Pan inner rim for depth -->
+      <ellipse cx="280" cy="575" rx="75" ry="30" class="no-fill" />
 
-      <!-- BIG ROUND KOALA EARS -->
-      <g id="ears">
-        <!-- Left Ear -->
-        <circle class="outline" cx="240" cy="380" r="65" />
-        <circle class="thin-outline" cx="240" cy="380" r="40" />
-        
-        <!-- Right Ear -->
-        <circle class="outline" cx="540" cy="380" r="65" />
-        <circle class="thin-outline" cx="540" cy="380" r="40" />
-      </g>
-
-      <!-- KOALA HEAD -->
-      <g id="head">
-        <rect class="outline" x="260" y="320" width="260" height="230" rx="115" ry="115" />
-      </g>
-
-      <!-- CUTE FACE FEATURES -->
-      <g id="face">
-        <!-- Big Fluffy Cheeks -->
-        <circle class="thin-outline" cx="310" cy="470" r="35" />
-        <circle class="thin-outline" cx="470" cy="470" r="35" />
-
-        <!-- Big Shiny Eyes -->
-        <circle class="outline" cx="345" cy="410" r="22" />
-        <circle class="bg-white" cx="345" cy="410" r="22" /> <!-- Ensure white fill for coloring -->
-        <circle cx="340" cy="405" r="8" fill="black" /> <!-- Pupil -->
-        <circle cx="352" cy="418" r="4" fill="black" /> <!-- Sparkle -->
-
-        <circle class="outline" cx="435" cy="410" r="22" />
-        <circle class="bg-white" cx="435" cy="410" r="22" />
-        <circle cx="430" cy="405" r="8" fill="black" />
-        <circle cx="442" cy="418" r="4" fill="black" />
-
-        <!-- Big Leathery Nose -->
-        <path class="outline" d="M 370 430 C 360 430, 360 470, 390 475 C 420 470, 420 430, 410 430 Z" />
-        
-        <!-- Happy Simple Smile -->
-        <path class="thin-outline" d="M 375 480 C 385 495, 395 495, 405 480" />
-      </g>
-
-      <!-- KOALA BODY & CHEF APRON -->
-      <g id="body-and-apron">
-        <!-- Body / Torso -->
-        <path class="outline" d="M 290 520 C 270 520, 260 700, 310 720 C 350 740, 430 740, 470 720 C 520 700, 510 520, 490 520 Z" />
-        
-        <!-- Chef Apron -->
-        <path class="outline" d="M 330 540 L 450 540 L 470 715 C 470 725, 460 735, 450 735 L 330 735 C 320 735, 310 725, 310 715 Z" />
-        <!-- Apron Pocket -->
-        <path class="outline" d="M 360 600 L 420 600 L 420 670 C 420 680, 410 680, 400 680 L 380 680 C 370 680, 360 680, 360 670 Z" />
-        <!-- Spoon inside pocket -->
-        <path class="thin-outline" d="M 380 570 L 400 570 L 400 620 C 400 635, 380 635, 380 620 Z" />
-      </g>
-
-      <!-- ARMS & HANDS (Holding Pan) -->
-      <g id="arms">
-        <!-- Left Arm (Holding handle) -->
-        <path class="outline" d="M 280 530 C 220 540, 160 600, 180 650 C 190 670, 210 660, 200 630 C 190 600, 240 570, 290 560 Z" />
-        <!-- Right Arm (Waving / Happy pose) -->
-        <path class="outline" d="M 490 540 C 550 530, 580 480, 600 500 C 610 510, 600 530, 580 550 C 560 570, 520 570, 500 560 Z" />
+      <!-- Flying Crepe (Flips in the air) -->
+      <g id="flipping-crepe">
+        <path d="M 230,420 Q 280,390 350,410 Q 400,430 370,460 Q 320,490 250,470 Q 210,450 230,420 Z" class="thick-outline" />
+        <!-- Folded edges of crepe -->
+        <path d="M 245,432 Q 280,415 330,430" class="no-fill" />
+        <path d="M 265,455 Q 310,445 350,445" class="no-fill" />
       </g>
     </g>
 
-    <!-- EXTRA TODDLER-FRIENDLY ELEMENTS (Bubbles/Stars) -->
-    <g id="decoration-stars">
-      <!-- Simple 4-point star top left -->
-      <path class="thin-outline" d="M 120 200 C 120 230, 110 230, 100 230 C 110 230, 110 260, 120 230 C 130 260, 130 230, 140 230 C 130 230, 120 230, 120 200 Z" />
-      <!-- Simple 4-point star top right -->
-      <path class="thin-outline" d="M 680 150 C 680 170, 670 170, 660 170 C 670 170, 670 190, 680 170 C 690 190, 690 170, 700 170 C 690 170, 680 170, 680 150 Z" />
-      <!-- Heart near head -->
-      <path class="thin-outline" d="M 620 320 C 600 300, 580 320, 580 340 C 580 360, 620 390, 620 390 C 620 390, 660 360, 660 340 C 660 320, 640 300, 620 320 Z" />
+    <!-- Sweet Fruits and Whipped Cream (Plate / Side area) -->
+    <g id="fruits-and-treats">
+      <!-- Small Side Plate -->
+      <ellipse cx="620" cy="720" rx="120" ry="45" class="thick-outline" />
+      <ellipse cx="620" cy="715" rx="95" ry="32" class="no-fill" />
+
+      <!-- Whipped Cream Dollop on Plate -->
+      <path d="M 580,705 C 570,680 590,660 610,670 C 620,640 650,650 650,675 C 670,670 680,695 660,710 Z" class="outline" />
+      
+      <!-- Strawberry 1 -->
+      <g id="strawberry-1" transform="translate(530, 685)">
+        <path d="M 25,10 C 10,10 5,30 20,45 C 30,55 40,55 50,45 C 65,30 60,10 25,10 Z" class="outline" />
+        <!-- Stem/Leaves -->
+        <path d="M 20,10 L 25,2 L 30,10 L 38,4 L 35,12" class="no-fill" />
+        <!-- Seeds (Dotted dashes for kids to color around) -->
+        <circle cx="22" cy="25" r="1.5" fill="black" />
+        <circle cx="32" cy="22" r="1.5" fill="black" />
+        <circle cx="42" cy="27" r="1.5" fill="black" />
+        <circle cx="27" cy="35" r="1.5" fill="black" />
+        <circle cx="37" cy="37" r="1.5" fill="black" />
+      </g>
+
+      <!-- Strawberry 2 (Sliced or tilted) -->
+      <g id="strawberry-2" transform="translate(670, 675) rotate(25)">
+        <path d="M 20,8 C 8,8 4,24 16,36 C 24,44 32,44 40,36 C 52,24 48,8 20,8 Z" class="outline" />
+        <path d="M 16,8 L 20,2 L 24,8 L 30,3 L 28,10" class="no-fill" />
+        <circle cx="18" cy="20" r="1.5" fill="black" />
+        <circle cx="28" cy="18" r="1.5" fill="black" />
+        <circle cx="34" cy="24" r="1.5" fill="black" />
+        <circle cx="24" cy="29" r="1.5" fill="black" />
+      </g>
+
+      <!-- Banana Slices -->
+      <g id="banana-slices">
+        <!-- Banana Slice 1 -->
+        <circle cx="560" cy="735" r="18" class="outline" />
+        <circle cx="560" cy="735" r="8" class="no-fill" />
+
+        <!-- Banana Slice 2 -->
+        <circle cx="680" cy="725" r="16" class="outline" />
+        <circle cx="680" cy="725" r="7" class="no-fill" />
+      </g>
+
+      <!-- Blueberries / Sweet drops -->
+      <circle cx="610" cy="745" r="9" class="outline" />
+      <path d="M 607,739 Q 610,742 613,739" class="no-fill" />
+
+      <circle cx="640" cy="740" r="8" class="outline" />
+      <path d="M 638,735 Q 640,737 642,735" class="no-fill" />
+
+      <circle cx="655" cy="750" r="10" class="outline" />
+      <path d="M 652,744 Q 655,747 658,744" class="no-fill" />
     </g>
+
+    <!-- Fun Food Sparkles / Magic Bubbles for toddler engagement -->
+    <g id="sparkles">
+      <!-- Sparkle 1 -->
+      <path d="M 180,350 Q 190,350 190,340 Q 190,350 200,350 Q 190,350 190,360 Q 190,350 180,350 Z" fill="black" />
+      <!-- Sparkle 2 -->
+      <path d="M 620,200 Q 632,200 632,188 Q 632,200 644,200 Q 632,200 632,212 Q 632,200 620,200 Z" fill="black" />
+      <!-- Sparkle 3 -->
+      <path d="M 210,780 Q 220,780 220,770 Q 220,780 230,780 Q 220,780 220,790 Q 220,780 210,780 Z" fill="black" />
+      <!-- Sparkle 4 -->
+      <path d="M 500,820 Q 512,820 512,808 Q 512,820 524,820 Q 512,820 512,832 Q 512,820 500,820 Z" fill="black" />
+    </g>
+
+    <!-- Ground Line / Countertop -->
+    <path d="M 60,860 L 740,860" class="no-fill" stroke-width="5" />
+    <!-- Decorative dots on countertop -->
+    <circle cx="150" cy="900" r="15" class="no-fill" />
+    <circle cx="200" cy="900" r="25" class="no-fill" />
+    <circle cx="600" cy="900" r="20" class="no-fill" />
+    <circle cx="660" cy="900" r="12" class="no-fill" />
 
   </g>
 </svg>
