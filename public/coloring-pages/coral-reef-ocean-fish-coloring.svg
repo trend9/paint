@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <!-- Outer Border -->
+  <rect x="30" y="30" width="740" height="940" rx="30" fill="none" stroke="black" stroke-width="5" />
+  <rect x="45" y="45" width="710" height="910" rx="20" fill="none" stroke="black" stroke-width="3" />
+
+  <!-- Background / Sea Floor -->
+  <g id="sea-floor" fill="white">
+    <path d="M 35 900 C 150 860, 250 920, 400 880 C 550 840, 650 910, 765 890 L 765 955 C 765 960, 760 965, 755 965 L 45 965 C 40 965, 35 960, 35 955 Z" stroke="black" stroke-width="4" />
+  </g>
+
+  <!-- Coral Reefs (Bottom Left) -->
+  <g id="coral-left" fill="white" stroke="black" stroke-width="4">
+    <!-- Big rounded coral cluster -->
+    <path d="M 80 900 C 70 850, 110 820, 140 850 C 160 810, 210 820, 210 860 C 240 830, 280 870, 260 900 Z" />
+    <!-- Small bubbles/circles on coral -->
+    <circle cx="110" cy="855" r="12" />
+    <circle cx="175" cy="845" r="15" />
+    <circle cx="230" cy="870" r="10" />
+    <!-- Fan coral -->
+    <path d="M 50 900 C 40 830, 90 800, 110 900 Z" />
+    <path d="M 70 900 C 70 850, 85 840, 95 900 Z" fill="white" />
+  </g>
+
+  <!-- Coral Reefs & Seaweed (Bottom Right) -->
+  <g id="coral-right" fill="white" stroke="black" stroke-width="4">
+    <!-- Tall kelp / seaweed -->
+    <path d="M 700 900 C 670 820, 720 750, 690 680 C 660 620, 710 570, 700 520 C 695 500, 680 500, 685 520 C 695 570, 645 620, 675 680 C 705 750, 655 820, 685 900 Z" />
+    <!-- Round coral -->
+    <path d="M 620 900 C 600 840, 660 810, 690 900 Z" />
+    <circle cx="645" cy="860" r="12" />
+    <path d="M 550 900 C 530 830, 580 800, 610 850 C 630 820, 660 850, 650 900 Z" />
+  </g>
+
+  <!-- Friendly Sea Turtle 1 (Top Left, swimming down-right) -->
+  <g id="turtle-1" fill="white" stroke="black" stroke-width="4">
+    <!-- Shell Pattern / Outer Shell -->
+    <ellipse cx="250" cy="280" rx="75" ry="60" transform="rotate(-15 250 280)" />
+    <!-- Inner Shell Details -->
+    <path d="M 230 240 Q 250 230 270 240 Q 290 260 280 290 Q 260 310 240 290 Q 220 260 230 240 Z" />
+    <line x1="250" y1="235" x2="250" y2="295" />
+    <line x1="230" y1="255" x2="275" y2="265" />
+    <line x1="235" y1="280" x2="275" y2="280" />
+    
+    <!-- Head -->
+    <circle cx="340" cy="250" r="28" />
+    <!-- Cute Eyes & Smile -->
+    <circle cx="345" cy="242" r="5" fill="black" />
+    <circle cx="347" cy="240" r="2" fill="white" />
+    <path d="M 355 255 Q 362 260 360 268" fill="none" stroke="black" stroke-width="3" stroke-linecap="round" />
+    <!-- Neck -->
+    <path d="M 315 260 L 325 245" />
+    <path d="M 310 275 L 325 260" />
+
+    <!-- Flippers -->
+    <!-- Front Left Flipper -->
+    <path d="M 285 320 C 310 350, 340 370, 360 350 C 380 330, 370 300, 320 310 Z" />
+    <!-- Front Right Flipper -->
+    <path d="M 220 325 C 210 365, 190 390, 175 370 C 160 350, 180 320, 210 310 Z" />
+    <!-- Back Flippers -->
+    <path d="M 185 285 C 150 290, 140 270, 155 255 C 170 240, 185 260, 190 275 Z" />
+    <path d="M 195 240 C 165 230, 160 210, 180 205 C 200 200, 205 220, 205 235 Z" />
+    <!-- Tail -->
+    <path d="M 175 305 Q 160 315 168 322 Q 175 330 185 315 Z" />
+  </g>
+
+  <!-- Cute Fish 1 (Center Right, swimming left) -->
+  <g id="fish-1" fill="white" stroke="black" stroke-width="4">
+    <!-- Body -->
+    <ellipse cx="580" cy="420" rx="90" ry="65" />
+    <!-- Tail Fin -->
+    <path d="M 670 420 C 730 370, 750 380, 760 400 C 775 420, 775 420, 760 440 C 750 460, 730 470, 670 420 Z" />
+    <!-- Tail stripes -->
+    <path d="M 690 412 Q 730 400 745 408" fill="none" />
+    <path d="M 690 428 Q 730 440 745 432" fill="none" />
+    
+    <!-- Top Fin -->
+    <path d="M 560 355 C 570 320, 610 325, 615 358 Z" />
+    <!-- Bottom Fin -->
+    <path d="M 560 485 C 570 515, 600 510, 610 482 Z" />
+    <!-- Side/Pectoral Fin -->
+    <path d="M 550 435 C 530 460, 560 475, 580 450 Z" />
+
+    <!-- Face / Eye / Smile -->
+    <circle cx="510" cy="405" r="14" />
+    <circle cx="513" cy="401" r="5" fill="black" />
+    <circle cx="516" cy="399" r="2" fill="white" />
+    <path d="M 485 430 Q 500 445 515 430" fill="none" stroke-width="3" stroke-linecap="round" />
+    
+    <!-- Body stripes -->
+    <path d="M 610 365 Q 630 420 610 475" fill="none" />
+    <path d="M 640 375 Q 660 420 640 465" fill="none" />
+  </g>
+
+  <!-- Cute Fish 2 (Bottom Left, near coral) -->
+  <g id="fish-2" fill="white" stroke="black" stroke-width="4">
+    <!-- Round Body -->
+    <circle cx="200" cy="720" r="60" />
+    <!-- Tail Fin -->
+    <path d="M 260 720 C 310 680, 315 700, 320 720 C 325 740, 315 760, 260 720 Z" />
+    <!-- Top Fin -->
+    <path d="M 190 660 C 200 630, 230 635, 230 665 Z" />
+    <!-- Bottom Fin -->
+    <path d="M 190 780 C 200 810, 220 805, 225 778 Z" />
+    <!-- Side Fin -->
+    <path d="M 180 735 C 160 755, 180 775, 200 755 Z" />
+    
+    <!-- Eye & Smile -->
+    <circle cx="165" cy="705" r="10" />
+    <circle cx="167" cy="702" r="4" fill="black" />
+    <circle cx="169" cy="700" r="1.5" fill="white" />
+    <path d="M 145 725 Q 155 735 165 725" fill="none" stroke-width="3" stroke-linecap="round" />
+    
+    <!-- Cheek/Pattern -->
+    <path d="M 220 690 Q 240 720 220 750" fill="none" />
+  </g>
+
+  <!-- Friendly Sea Turtle 2 (Bottom Center-Right, swimming up) -->
+  <g id="turtle-2" fill="white" stroke="black" stroke-width="4" transform="translate(100, 380) rotate(25)">
+    <!-- Shell -->
+    <ellipse cx="380" cy="300" rx="65" ry="50" />
+    <!-- Inner Shell Pattern -->
+    <path d="M 365 268 Q 380 260 395 268 Q 410 285 400 310 Q 380 325 365 310 Q 355 285 365 268 Z" />
+    <line x1="380" y1="262" x2="380" y2="315" />
+    <line x1="360" y1="280" x2="400" y2="280" />
+    <line x1="365" y1="300" x2="395" y2="300" />
+    
+    <!-- Head -->
+    <circle cx="380" cy="210" r="22" />
+    <circle cx="374" cy="205" r="4" fill="black" />
+    <circle cx="375" cy="204" r="1.5" fill="white" />
+    <path d="M 383 218 Q 390 224 388 230" fill="none" stroke-width="3" stroke-linecap="round" />
+    <path d="M 375 232 L 375 250" />
+    <path d="M 385 232 L 385 250" />
+
+    <!-- Flippers -->
+    <!-- Front Left Flipper -->
+    <path d="M 420 280 C 460 280, 485 250, 470 230 C 455 210, 430 230, 420 260 Z" />
+    <!-- Front Right Flipper -->
+    <path d="M 340 285 C 300 285, 275 255, 290 235 C 305 215, 330 235, 340 265 Z" />
+    <!-- Back Flippers -->
+    <path d="M 415 340 C 445 360, 450 380, 435 385 C 420 390, 410 365, 405 345 Z" />
+    <path d="M 345 340 C 315 360, 310 380, 325 385 C 340 390, 350 365, 355 345 Z" />
+    <!-- Tail -->
+    <path d="M 380 350 Q 370 370 380 375 Q 390 370 380 350 Z" />
+  </g>
+
+  <!-- Small Happy Fish (Top Right) -->
+  <g id="fish-3" fill="white" stroke="black" stroke-width="4">
+    <!-- Body -->
+    <ellipse cx="640" cy="180" rx="50" ry="35" />
+    <!-- Tail -->
+    <path d="M 685 180 C 720 150, 725 160, 730 180 C 735 200, 720 210, 685 180 Z" />
+    <!-- Fins -->
+    <path d="M 630 145 C 635 120, 660 125, 660 148 Z" />
+    <path d="M 630 215 C 635 235, 655 230, 660 212 Z" />
+    <!-- Face -->
+    <circle cx="615" cy="172" r="7" />
+    <circle cx="617" cy="170" r="3" fill="black" />
+    <path d="M 600 188 Q 610 196 620 188" fill="none" stroke-width="3" stroke-linecap="round" />
+  </g>
+
+  <!-- Tiny Fish (Center Left) -->
+  <g id="fish-4" fill="white" stroke="black" stroke-width="4">
+    <!-- Body -->
+    <ellipse cx="150" cy="500" rx="40" ry="28" />
+    <!-- Tail -->
+    <path d="M 185 500 C 210 475, 215 485, 220 500 C 225 515, 210 525, 185 500 Z" />
+    <!-- Fins -->
+    <path d="M 140 472 C 145 450, 165 455, 165 475 Z" />
+    <path d="M 140 528 C 145 550, 165 545, 165 525 Z" />
+    <!-- Eye & Smile -->
+    <circle cx="135" cy="493" r="6" />
+    <circle cx="137" cy="491" r="2.5" fill="black" />
+    <path d="M 125 508 Q 133 514 140 508" fill="none" stroke-width="3" stroke-linecap="round" />
+  </g>
+
+  <!-- Bubbles (Scatter around for toddlers to color/trace) -->
+  <g id="bubbles" fill="white" stroke="black" stroke-width="3">
+    <circle cx="340" cy="380" r="15" />
+    <circle cx="355" cy="340" r="10" />
+    <circle cx="350" cy="310" r="6" />
+
+    <circle cx="500" cy="220" r="18" />
+    <circle cx="515" cy="180" r="12" />
+    <circle cx="505" cy="140" r="8" />
+    <circle cx="525" cy="110" r="5" />
+
+    <circle cx="200" cy="600" r="12" />
+    <circle cx="215" cy="565" r="8" />
+
+    <circle cx="630" cy="560" r="14" />
+    <circle cx="615" cy="525" r="10" />
+    <circle cx="625" cy="495" r="6" />
+  </g>
+
+  <!-- Sea Star on the Sea Floor -->
+  <g id="starfish" fill="white" stroke="black" stroke-width="4">
+    <path d="M 450 880 C 455 860, 460 840, 470 855 C 485 850, 500 845, 490 865 C 505 875, 520 885, 500 895 C 505 915, 510 935, 490 925 C 475 940, 460 955, 465 930 C 445 920, 425 910, 445 895 Z" />
+    <circle cx="475" cy="895" r="3" fill="black" />
+    <circle cx="485" cy="895" r="3" fill="black" />
+    <path d="M 475 910 Q 480 915 485 910" fill="none" stroke-width="3" stroke-linecap="round" />
+  </g>
+
+  <!-- Little Sea Shell on the Sea Floor -->
+  <g id="seashell" fill="white" stroke="black" stroke-width="4">
+    <path d="M 300 920 C 290 890, 330 870, 350 890 C 370 870, 410 890, 400 920 Z" />
+    <path d="M 350 890 L 350 920" />
+    <path d="M 350 890 Q 330 900, 315 920" />
+    <path d="M 350 890 Q 370 900, 385 920" />
+  </g>
+</svg>
