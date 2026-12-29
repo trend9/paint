@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <style>
+    .outline {
+      stroke: black;
+      stroke-width: 4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: white;
+    }
+    .outline-none {
+      stroke: black;
+      stroke-width: 4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+  </style>
+
+  <!-- Background / Page border -->
+  <rect x="20" y="20" width="760" height="960" rx="40" class="outline-none" stroke-width="6"/>
+
+  <!-- SNOWFLAKES -->
+  <g id="snowflakes">
+    <!-- Snowflake 1 -->
+    <path d="M 120 100 L 120 140 M 100 120 L 140 120 M 106 106 L 134 134 M 106 134 L 134 106" class="outline-none" stroke-width="3"/>
+    <!-- Snowflake 2 -->
+    <path d="M 680 120 L 680 160 M 660 140 L 700 140 M 666 126 L 694 154 M 666 154 L 694 126" class="outline-none" stroke-width="3"/>
+    <!-- Snowflake 3 -->
+    <path d="M 150 280 L 150 310 M 135 295 L 165 295 M 140 285 L 160 305 M 140 305 L 160 285" class="outline-none" stroke-width="3"/>
+    <!-- Snowflake 4 -->
+    <path d="M 650 300 L 650 330 M 635 315 L 665 315 M 640 305 L 660 325 M 640 325 L 660 305" class="outline-none" stroke-width="3"/>
+    <!-- Snowflake 5 -->
+    <path d="M 230 80 L 230 110 M 215 95 L 245 95" class="outline-none" stroke-width="3"/>
+    <!-- Snowflake 6 -->
+    <path d="M 570 90 L 570 120 M 555 105 L 585 105" class="outline-none" stroke-width="3"/>
+  </g>
+
+  <!-- SNOW BANKS (Background/Foreground context) -->
+  <g id="snow-banks">
+    <path d="M 20 400 Q 150 350 300 420 Q 500 370 780 410" class="outline-none" stroke-width="4"/>
+    <path d="M 20 480 Q 200 430 400 490 Q 650 440 780 470" class="outline-none" stroke-width="4"/>
+  </g>
+
+  <!-- STEAM / VAPOR -->
+  <g id="steam">
+    <path d="M 250 450 C 230 400 270 350 250 300" class="outline-none" stroke-width="4"/>
+    <path d="M 400 430 C 420 380 380 330 400 280" class="outline-none" stroke-width="4"/>
+    <path d="M 550 450 C 530 400 570 350 550 300" class="outline-none" stroke-width="4"/>
+  </g>
+
+  <!-- HOT SPRING / POOL -->
+  <g id="hot-spring">
+    <!-- Outer rim of the hot spring tub/pool -->
+    <ellipse cx="400" cy="650" rx="360" ry="180" class="outline" stroke-width="5"/>
+    <!-- Inner water line -->
+    <ellipse cx="400" cy="660" rx="330" ry="150" class="outline-none" stroke-width="4"/>
+    <!-- Cute ripples in water -->
+    <path d="M 250 630 Q 300 650 350 630" class="outline-none" stroke-width="3"/>
+    <path d="M 450 680 Q 500 700 550 680" class="outline-none" stroke-width="3"/>
+    <path d="M 320 700 Q 370 720 420 700" class="outline-none" stroke-width="3"/>
+  </g>
+
+  <!-- PENGUIN 1 (Left, wearing a little swim ring or just relaxing) -->
+  <g id="penguin-left">
+    <!-- Body -->
+    <ellipse cx="230" cy="560" rx="65" ry="85" class="outline"/>
+    <!-- Belly -->
+    <ellipse cx="230" cy="570" rx="45" ry="60" class="outline"/>
+    <!-- Head -->
+    <circle cx="230" cy="465" r="50" class="outline"/>
+    <!-- Cute Eyes -->
+    <circle cx="215" cy="460" r="6" fill="black"/>
+    <circle cx="245" cy="460" r="6" fill="black"/>
+    <!-- Cheeks -->
+    <ellipse cx="205" cy="475" rx="8" ry="5" class="outline-none"/>
+    <ellipse cx="255" cy="475" rx="8" ry="5" class="outline-none"/>
+    <!-- Beak -->
+    <path d="M 220 470 Q 230 485 240 470 Z" class="outline"/>
+    <!-- Flippers (Relaxed, resting on pool edge) -->
+    <path d="M 165 550 Q 140 580 165 600" class="outline"/>
+    <path d="M 295 550 Q 320 580 295 600" class="outline"/>
+    <!-- Happy eyebrows -->
+    <path d="M 205 445 Q 215 440 225 448" class="outline-none" stroke-width="3"/>
+    <path d="M 235 448 Q 245 440 255 445" class="outline-none" stroke-width="3"/>
+  </g>
+
+  <!-- PENGUIN 2 (Center, wearing a flower or just super happy with eyes closed) -->
+  <g id="penguin-center">
+    <!-- Body -->
+    <ellipse cx="400" cy="520" rx="75" ry="90" class="outline"/>
+    <!-- Belly -->
+    <ellipse cx="400" cy="530" rx="55" ry="65" class="outline"/>
+    <!-- Head -->
+    <circle cx="400" cy="415" r="55" class="outline"/>
+    <!-- Happy closed eyes (arcs) -->
+    <path d="M 375 410 Q 385 400 395 410" class="outline-none" stroke-width="4"/>
+    <path d="M 405 410 Q 415 400 425 410" class="outline-none" stroke-width="4"/>
+    <!-- Cheeks -->
+    <ellipse cx="370" cy="425" rx="9" ry="6" class="outline-none"/>
+    <ellipse cx="430" cy="425" rx="9" ry="6" class="outline-none"/>
+    <!-- Beak -->
+    <path d="M 390 420 Q 400 435 410 420 Z" class="outline"/>
+    <!-- Flippers -->
+    <path d="M 325 510 Q 300 540 325 570" class="outline"/>
+    <path d="M 475 510 Q 500 540 475 570" class="outline"/>
+    <!-- Little tuft of hair on head -->
+    <path d="M 400 360 Q 410 345 405 340 Q 395 345 395 360" class="outline"/>
+  </g>
+
+  <!-- PENGUIN 3 (Right, splashing happily) -->
+  <g id="penguin-right">
+    <!-- Body -->
+    <ellipse cx="570" cy="550" rx="65" ry="85" class="outline"/>
+    <!-- Belly -->
+    <ellipse cx="570" cy="560" rx="45" ry="60" class="outline"/>
+    <!-- Head -->
+    <circle cx="570" cy="455" r="50" class="outline"/>
+    <!-- Cute Eyes -->
+    <circle cx="555" cy="450" r="6" fill="black"/>
+    <circle cx="585" cy="450" r="6" fill="black"/>
+    <!-- Cheeks -->
+    <ellipse cx="545" cy="465" rx="8" ry="5" class="outline-none"/>
+    <ellipse cx="595" cy="465" rx="8" ry="5" class="outline-none"/>
+    <!-- Beak -->
+    <path d="M 560 460 Q 570 475 580 460 Z" class="outline"/>
+    <!-- Flippers raised up in joy -->
+    <path d="M 505 520 Q 480 480 505 450" class="outline"/>
+    <path d="M 635 520 Q 660 480 635 450" class="outline"/>
+    <!-- Happy eyebrows -->
+    <path d="M 545 435 Q 555 430 565 438" class="outline-none" stroke-width="3"/>
+    <path d="M 575 438 Q 585 430 595 435" class="outline-none" stroke-width="3"/>
+  </g>
+
+  <!-- BATH ACCESSORIES / DETAILS -->
+  <!-- Cute little floating duck in the pool -->
+  <g id="rubber-duck">
+    <path d="M 320 620 Q 330 605 345 615 Q 355 610 365 625 Q 365 635 320 635 Z" class="outline"/>
+    <!-- Duck head -->
+    <circle cx="350" cy="605" r="12" class="outline"/>
+    <!-- Duck beak -->
+    <path d="M 362 605 Q 372 608 362 612 Z" class="outline"/>
+    <!-- Duck eye -->
+    <circle cx="353" cy="602" r="2" fill="black"/>
+  </g>
+
+  <!-- Small towel on the side of the tub -->
+  <g id="towel">
+    <path d="M 120 680 Q 140 660 170 690 Q 150 720 110 700 Z" class="outline"/>
+    <!-- Towel stripes -->
+    <path d="M 130 685 Q 145 675 155 690" class="outline-none" stroke-width="3"/>
+    <path d="M 122 695 Q 137 685 147 700" class="outline-none" stroke-width="3"/>
+  </g>
+
+  <!-- EXTRA FALLING SNOWFLAKES NEAR BOTTOM -->
+  <g id="more-snow">
+    <path d="M 100 820 L 100 845 M 87 832 L 113 832" class="outline-none" stroke-width="3"/>
+    <path d="M 700 800 L 700 825 M 687 812 L 713 812" class="outline-none" stroke-width="3"/>
+    <path d="M 220 880 L 220 905 M 207 892 L 233 892" class="outline-none" stroke-width="3"/>
+    <path d="M 600 890 L 600 915 M 587 902 L 613 902" class="outline-none" stroke-width="3"/>
+  </g>
+
+</svg>
