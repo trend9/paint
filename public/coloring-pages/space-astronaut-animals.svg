@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <defs>
+    <style>
+      .outline {
+        stroke: black;
+        stroke-width: 4;
+        fill: white;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .no-fill {
+        fill: none;
+      }
+      .black-fill {
+        fill: black;
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="1000" fill="white" />
+
+  <!-- SPACE ELEMENTS (Stars & Planets) -->
+  <g id="space-background">
+    <!-- Star 1 -->
+    <path class="outline" d="M 100,120 Q 115,120 120,105 Q 125,120 140,120 Q 125,120 120,135 Q 115,120 100,120 Z" />
+    <!-- Star 2 -->
+    <path class="outline" d="M 680,150 Q 695,150 700,135 Q 705,150 720,150 Q 705,150 700,165 Q 695,150 680,150 Z" />
+    <!-- Star 3 -->
+    <path class="outline" d="M 120,800 Q 130,800 135,790 Q 140,800 150,800 Q 140,800 135,810 Q 130,800 120,800 Z" />
+    <!-- Star 4 -->
+    <path class="outline" d="M 700,850 Q 712,850 715,838 Q 718,850 730,850 Q 718,850 715,862 Q 712,850 700,850 Z" />
+    <!-- Star 5 -->
+    <path class="outline" d="M 650,350 Q 657,350 660,342 Q 663,350 670,350 Q 663,350 660,358 Q 657,350 650,350 Z" />
+
+    <!-- Planet 1 (Top Left Ringed Planet) -->
+    <g>
+      <circle class="outline" cx="150" cy="300" r="50" />
+      <ellipse class="outline" cx="150" cy="300" rx="80" ry="20" transform="rotate(-20 150 300)" />
+      <!-- Planet craters -->
+      <circle class="outline" cx="130" cy="280" r="8" />
+      <circle class="outline" cx="160" cy="320" r="6" />
+    </g>
+
+    <!-- Planet 2 (Bottom Right Polka-dot Planet) -->
+    <g>
+      <circle class="outline" cx="680" cy="700" r="70" />
+      <circle class="outline" cx="650" cy="670" r="12" />
+      <circle class="outline" cx="700" cy="650" r="10" />
+      <circle class="outline" cx="680" cy="740" r="15" />
+      <circle class="outline" cx="720" cy="710" r="8" />
+    </g>
+
+    <!-- Small floating moon -->
+    <circle class="outline" cx="200" cy="750" r="35" />
+    <path class="outline" d="M 180,735 Q 195,730 205,745" />
+    <path class="outline" d="M 190,770 Q 200,775 210,760" />
+  </g>
+
+  <!-- CHARACTER 1: CUTE BUNNY ASTRONAUT (Left) -->
+  <g id="bunny-astronaut">
+    <!-- Body/Suit -->
+    <ellipse class="outline" cx="280" cy="650" rx="65" ry="75" />
+    
+    <!-- Backpack -->
+    <rect class="outline" x="215" y="610" width="20" height="70" rx="10" />
+
+    <!-- Helmet (Glass Bubble) -->
+    <circle class="outline" cx="280" cy="500" r="75" />
+    
+    <!-- Bunny Head & Ears inside helmet -->
+    <!-- Left Ear -->
+    <ellipse class="outline" cx="250" cy="390" rx="15" ry="45" transform="rotate(-15 250 390)" />
+    <!-- Right Ear -->
+    <ellipse class="outline" cx="310" cy="390" rx="15" ry="45" transform="rotate(15 310 390)" />
+    <!-- Inner Ears -->
+    <ellipse class="no-fill" stroke="black" stroke-width="3" cx="250" cy="395" rx="7" ry="30" transform="rotate(-15 250 395)" />
+    <ellipse class="no-fill" stroke="black" stroke-width="3" cx="310" cy="395" rx="7" ry="30" transform="rotate(15 310 395)" />
+
+    <!-- Bunny Face -->
+    <circle class="outline" cx="280" cy="480" r="55" />
+    <!-- Eyes -->
+    <circle class="black-fill" cx="260" cy="470" r="6" />
+    <circle class="black-fill" cx="300" cy="470" r="6" />
+    <!-- Eye shines -->
+    <circle fill="white" cx="262" cy="468" r="2" />
+    <circle fill="white" cx="302" cy="468" r="2" />
+    <!-- Cute Nose/Mouth -->
+    <path class="outline" d="M 275,485 Q 280,490 285,485 Z" />
+    <path class="no-fill" stroke="black" stroke-width="3" d="M 280,490 Q 270,500 265,495" />
+    <path class="no-fill" stroke="black" stroke-width="3" d="M 280,490 Q 290,500 295,495" />
+    <!-- Rosy Cheeks -->
+    <ellipse class="no-fill" stroke="black" stroke-width="3" cx="245" cy="485" rx="8" ry="5" />
+    <ellipse class="no-fill" stroke="black" stroke-width="3" cx="315" cy="485" rx="8" ry="5" />
+
+    <!-- Helmet Collar -->
+    <path class="outline" d="M 230,555 Q 280,570 330,555 L 345,585 Q 280,600 215,585 Z" />
+
+    <!-- Arms (Paws in Gloves) -->
+    <circle class="outline" cx="215" cy="630" r="20" />
+    <circle class="outline" cx="345" cy="630" r="20" />
+
+    <!-- Boots -->
+    <ellipse class="outline" cx="245" cy="735" rx="25" ry="15" />
+    <ellipse class="outline" cx="315" cy="735" rx="25" ry="15" />
+  </g>
+
+  <!-- CHARACTER 2: CUTE BEAR ASTRONAUT (Right) -->
+  <g id="bear-astronaut">
+    <!-- Body/Suit -->
+    <ellipse class="outline" cx="540" cy="620" rx="75" ry="85" />
+
+    <!-- Backpack -->
+    <rect class="outline" x="595" cy="0" width="" height="" /> <!-- placeholder logic check -->
+    <rect class="outline" cx="0" cy="0" width="20" height="70" rx="10" transform="translate(615, 570)" />
+
+    <!-- Helmet (Glass Bubble) -->
+    <circle class="outline" cx="540" cy="460" r="85" />
+
+    <!-- Bear Ears inside helmet -->
+    <circle class="outline" cx="475" cy="385" r="20" />
+    <circle class="outline" cx="605" cy="385" r="20" />
+    <circle class="no-fill" stroke="black" stroke-width="3" cx="475" cy="385" r="10" />
+    <circle class="no-fill" stroke="black" stroke-width="3" cx="605" cy="385" r="10" />
+
+    <!-- Bear Head -->
+    <circle class="outline" cx="540" cy="450" r="65" />
+
+    <!-- Eyes -->
+    <circle class="black-fill" cx="515" cy="435" r="7" />
+    <circle class="black-fill" cx="565" cy="435" r="7" />
+    <circle fill="white" cx="517" cy="433" r="2" />
+    <circle fill="white" cx="567" cy="433" r="2" />
+
+    <!-- Snout & Nose -->
+    <ellipse class="outline" cx="540" cy="460" rx="25" ry="18" />
+    <path class="outline" d="M 530,452 Q 540,445 550,452 Q 555,462 540,465 Q 525,462 530,452 Z" />
+    <path class="no-fill" stroke="black" stroke-width="3" d="M 540,465 L 540,475" />
+    <path class="no-fill" stroke="black" stroke-width="3" d="M 525,478 Q 540,488 555,478" />
+
+    <!-- Rosy Cheeks -->
+    <ellipse class="no-fill" stroke="black" stroke-width="3" cx="490" cy="455" rx="9" ry="6" />
+    <ellipse class="no-fill" stroke="black" stroke-width="3" cx="590" cy="455" rx="9" ry="6" />
+
+    <!-- Helmet Collar -->
+    <path class="outline" d="M 480,520 Q 540,540 600,520 L 620,555 Q 540,575 460,555 Z" />
+
+    <!-- Arms (Waving!) -->
+    <circle class="outline" cx="455" cy="580" r="22" />
+    <!-- Waving arm up -->
+    <path class="outline" d="M 605,560 Q 640,530 650,500 Q 660,485 675,495 Q 685,510 660,535 Q 635,560 615,580 Z" />
+    <circle class="outline" cx="665" cy="495" r="15" />
+
+    <!-- Boots -->
+    <ellipse class="outline" cx="500" cy="715" rx="28" ry="16" />
+    <ellipse class="outline" cx="580" cy="715" rx="28" ry="16" />
+  </g>
+
+  <!-- GROUND / ALIEN LANDSCAPE (Bottom) -->
+  <g id="landscape">
+    <path class="outline" d="M -10,850 Q 200,780 400,850 Q 600,920 810,830 L 810,1010 L -10,1010 Z" />
+    
+    <!-- Landscape craters and rocks -->
+    <ellipse class="outline" cx="150" cy="890" rx="35" ry="15" />
+    <circle class="outline" cx="680" cy="910" r="25" />
+    <path class="outline" d="M 350,880 Q 370,840 400,870 Z" />
+    
+    <!-- Cute little alien plant/flower on the ground -->
+    <path class="no-fill" stroke="black" stroke-width="4" d="M 280,840 Q 285,810 280,785" />
+    <circle class="outline" cx="280" cy="775" r="15" />
+    <circle class="outline" cx="260" cy="775" r="10" />
+    <circle class="outline" cx="300" cy="775" r="10" />
+    <circle class="outline" cx="280" cy="755" r="10" />
+    <circle class="outline" cx="280" cy="795" r="10" />
+    <circle class="black-fill" cx="280" cy="775" r="6" />
+  </g>
+</svg>
