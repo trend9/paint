@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="100%" height="100%">
+  <!-- Background -->
+  <rect width="800" height="1000" fill="white" />
+
+  <!-- Outer Thick Coloring Page Border -->
+  <rect x="30" y="30" width="740" height="940" rx="35" ry="35" fill="none" stroke="black" stroke-width="6" />
+
+  <!-- ==================== BACKGROUND ELEMENTS ==================== -->
+  <g id="background-bubbles">
+    <!-- Bubbles -->
+    <circle cx="120" cy="300" r="18" fill="none" stroke="black" stroke-width="4" />
+    <circle cx="105" cy="240" r="12" fill="none" stroke="black" stroke-width="4" />
+    <circle cx="115" cy="200" r="8" fill="none" stroke="black" stroke-width="3" />
+    
+    <circle cx="680" cy="400" r="22" fill="none" stroke="black" stroke-width="4" />
+    <circle cx="695" cy="330" r="14" fill="none" stroke="black" stroke-width="4" />
+    
+    <circle cx="250" cy="150" r="15" fill="none" stroke="black" stroke-width="4" />
+    <circle cx="230" cy="110" r="10" fill="none" stroke="black" stroke-width="3" />
+  </g>
+
+  <!-- ==================== CORAL REEF & SEAFLOOR ==================== -->
+  <g id="seafloor-and-coral" fill="white" stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Seafloor wavy baseline -->
+    <path d="M 30 850 Q 200 830 400 860 Q 600 890 770 840 L 770 970 L 30 970 Z" fill="white" />
+
+    <!-- Left Coral (Branching) -->
+    <path d="M 80 850 C 70 750, 120 720, 120 660 C 120 720, 170 740, 160 845" fill="white" />
+    <path d="M 100 780 C 70 760, 60 700, 40 680" fill="white" />
+    <path d="M 130 740 C 160 710, 180 670, 200 650" fill="white" />
+    <!-- Cute details on coral -->
+    <circle cx="120" cy="690" r="8" />
+    <circle cx="60" cy="710" r="6" />
+    <circle cx="160" cy="680" r="7" />
+
+    <!-- Center-Left Rounded Bubble Coral / Sponge -->
+    <g>
+      <path d="M 220 855 C 210 770, 310 770, 300 855 Z" fill="white" />
+      <circle cx="260" cy="805" r="15" />
+      <circle cx="245" cy="835" r="10" />
+      <circle cx="275" cy="835" r="10" />
+    </g>
+
+    <!-- Center-Right Tall Fan Coral -->
+    <path d="M 520 870 C 490 730, 580 650, 550 550 C 600 650, 630 750, 590 860" fill="white" />
+    <path d="M 535 760 C 510 700, 530 630, 500 600" />
+    <path d="M 565 720 C 590 670, 590 620, 620 580" />
+
+    <!-- Right Clam with Pearl -->
+    <g id="clam">
+      <!-- Open Clam Shell Bottom -->
+      <path d="M 640 880 Q 700 810 750 880 Z" fill="white" />
+      <!-- Open Clam Shell Top -->
+      <path d="M 635 870 Q 695 760 755 870 Z" fill="white" />
+      <!-- Ribs on shell -->
+      <path d="M 695 870 L 695 820" />
+      <path d="M 670 875 L 665 835" />
+      <path d="M 720 875 L 725 835" />
+      <!-- Pearl inside -->
+      <circle cx="695" cy="855" r="15" fill="white" />
+    </g>
+
+    <!-- Far Right Small Seaweed/Kelp -->
+    <path d="M 610 865 C 630 810, 590 760, 610 700" fill="none" />
+    <path d="M 610 865 C 590 810, 630 760, 610 700" fill="none" /> <!-- makes it double/leafy -->
+    
+    <!-- Small starfishes on the ground -->
+    <path d="M 370 870 L 380 850 L 395 860 L 385 880 L 365 875 Z" fill="white" />
+    <path d="M 180 850 L 187 835 L 200 842 L 192 858 L 178 855 Z" fill="white" />
+  </g>
+
+  <!-- ==================== FISH 1: BIG CUTE FISH (Center) ==================== -->
+  <g id="main-fish" fill="white" stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Tail Fin -->
+    <path d="M 270 470 C 200 410, 160 380, 130 420 C 150 460, 150 500, 130 540 C 160 580, 200 550, 270 490 Z" />
+    <!-- Tail stripes/details -->
+    <path d="M 190 440 Q 220 470, 190 510" />
+
+    <!-- Main Body (Chubby Oval) -->
+    <ellipse cx="400" cy="480" rx="140" ry="100" />
+
+    <!-- Top Fin -->
+    <path d="M 360 380 C 340 310, 420 310, 410 380 Z" />
+    <path d="M 385 340 Q 395 360, 380 375" />
+
+    <!-- Bottom Fin -->
+    <path d="M 360 580 C 340 630, 400 630, 420 580 Z" />
+
+    <!-- Pectoral Fin (Cute Side Fin) -->
+    <path d="M 390 500 C 340 520, 330 570, 380 560 Z" />
+    <circle cx="365" cy="535" r="5" fill="black" />
+
+    <!-- Happy Face -->
+    <!-- Eye (Large toddler style) -->
+    <circle cx="470" cy="445" r="20" />
+    <circle cx="475" cy="440" r="8" fill="black" />
+    <circle cx="482" cy="433" r="3" fill="white" stroke="none" /> <!-- Cute highlight -->
+
+    <!-- Smiling Mouth -->
+    <path d="M 460 505 Q 490 530, 515 500" fill="none" stroke-linecap="round" />
+    <!-- Chubby Cheek -->
+    <path d="M 505 475 Q 525 485, 510 500" fill="none" />
+
+    <!-- Body Stripe Patterns (Large and easy to color) -->
+    <path d="M 320 395 C 290 480, 290 500, 320 565" />
+    <path d="M 300 410 C 270 480, 270 500, 300 550" />
+
+    <path d="M 410 383 C 380 460, 380 510, 410 577" />
+  </g>
+
+
+  <!-- ==================== FISH 2: SMALL CUTE FISH (Top Right) ==================== -->
+  <g id="small-fish-top" fill="white" stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="translate(150, -50)">
+    <!-- Body -->
+    <ellipse cx="450" cy="250" rx="70" ry="50" />
+    <!-- Tail -->
+    <path d="M 380 250 C 330 210, 310 220, 300 250 C 310 280, 330 290, 380 250 Z" />
+    <!-- Top Fin -->
+    <path d="M 450 200 C 430 150, 480 150, 475 200 Z" />
+    <!-- Bottom Fin -->
+    <path d="M 440 300 C 420 340, 460 340, 470 300 Z" />
+    <!-- Side Fin -->
+    <path d="M 440 260 C 410 280, 410 310, 440 290 Z" />
+    <!-- Eye -->
+    <circle cx="490" cy="235" r="10" />
+    <circle cx="492" cy="233" r="4" fill="black" />
+    <!-- Smile -->
+    <path d="M 485 270 Q 500 285, 515 270" fill="none" stroke-linecap="round" />
+    <!-- Stripe -->
+    <path d="M 405 215 C 390 250, 390 260, 405 285" />
+  </g>
+
+
+  <!-- ==================== FISH 3: ROUND PUFFERFISH (Bottom Left) ==================== -->
+  <g id="pufferfish" fill="white" stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="translate(-30, 80)">
+    <!-- Spikes around body -->
+    <path d="M 180 620 L 160 600 L 195 605 Z" />
+    <path d="M 155 650 L 130 645 L 165 640 Z" />
+    <path d="M 145 690 L 120 700 L 160 680 Z" />
+    <path d="M 160 730 L 140 750 L 180 720 Z" />
+    <path d="M 195 765 L 185 795 L 210 760 Z" />
+    
+    <path d="M 330 620 L 350 600 L 315 605 Z" />
+    <path d="M 355 650 L 380 645 L 345 640 Z" />
+    <path d="M 365 690 L 390 700 L 350 680 Z" />
+    <path d="M 350 730 L 370 750 L 330 720 Z" />
+    <path d="M 315 765 L 325 795 L 300 760 Z" />
+
+    <path d="M 220 595 L 210 570 L 235 590 Z" />
+    <path d="M 270 595 L 280 570 L 255 590 Z" />
+
+    <!-- Main Round Body -->
+    <circle cx="250" cy="680" rx="85" ry="85" />
+    <circle cx="250" cy="680" r="85" /> <!-- standard circle syntax -->
+
+    <!-- Cute Face -->
+    <circle cx="220" cy="660" r="12" />
+    <circle cx="222" cy="658" r="5" fill="black" />
+    
+    <circle cx="280" cy="660" r="12" />
+    <circle cx="278" cy="658" r="5" fill="black" />
+
+    <!-- Happy Smile -->
+    <path d="M 235 700 Q 250 715, 265 700" fill="none" stroke-linecap="round" />
+
+    <!-- Little Pectoral Fins -->
+    <path d="M 165 675 C 140 660, 140 700, 170 695 Z" />
+    <path d="M 335 675 C 360 660, 360 700, 330 695 Z" />
+  </g>
+
+  <!-- ==================== PLAYFUL LITTLE DETAILS ==================== -->
+  <!-- Floating Seaweed on Left -->
+  <g fill="white" stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 50 500 C 30 450, 70 400, 50 350 C 30 300, 70 250, 50 200" fill="none" />
+    <path d="M 50 500 C 70 450, 30 400, 50 350 C 70 300, 30 250, 50 200" fill="none" />
+  </g>
+
+  <!-- Starfish in upper right -->
+  <g fill="white" stroke="black" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="translate(630, 220) scale(0.8)">
+    <path d="M 50 10 L 62 35 L 90 40 L 70 60 L 75 88 L 50 75 L 25 88 L 30 60 L 10 40 L 38 35 Z" />
+    <circle cx="50" cy="55" r="5" />
+  </g>
+</svg>

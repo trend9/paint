@@ -1,5 +1,33 @@
 [
   {
+    "slug": "underwater-coral-reef-and-fish",
+    "title": "【無料】海の底のサンゴ礁と魚たち！カラフルにいっしょにぬろう、楽しい海のぬりえ",
+    "description": "きれいなサンゴ礁や、かわいいお魚たちがたくさん登場する海の底のぬりえです。お子様の色彩感覚を育みながら、親子で海の世界の冒険を楽しむことができます。無料でダウンロードしてすぐにお使いいただけます。",
+    "category": "動物・生き物",
+    "tags": [
+      "ぬりえ無料",
+      "海の生き物",
+      "サンゴ礁",
+      "知育"
+    ],
+    "prompt": "children coloring book sketch, clean thick outlines, bold black line-art, cute happy fish swimming around a beautiful underwater coral reef, pure white background, no shading, no gray fills, zero gradients, thick borders, highly simplified for toddlers, SVG vector look, beautiful ink lines --ar 3:4",
+    "article": "<h3>海の底にはどんな世界が広がっているかな？</h3><p>きれいなサンゴ礁や、楽しそうにおよいでいるお魚さんたちのぬりえだよ！どんな色の海にしたいかな？ピンクや黄色、あおなど、すきなクレヨンや色鉛筆で、じぶんだけのすてきな海のせかいをつくってみよう！</p><h4>お父様・お母様へ（知育・発達のポイント）</h4><p>海の生き物や植物に色を塗る作業は、お子様の色彩感覚や想像力を豊かに育みます。また、細かい部分をていねいに塗ることで手先の巧緻性を高めるトレーニングにもなります。「このお魚さんは何色にしようか？」と会話を楽しみながら、親子のコミュニケーションツールとしてもご活用ください。安心の太いアウトラインで、幼児のお子様でもはみ出しにくく楽しく取り組めます。</p>",
+    "seo": {
+      "h1": "【無料ダウンロード】海の底のサンゴ礁と魚たちのかわいいぬりえ（子供・幼児向け）",
+      "metaDescription": "無料でダウンロードできる「海の底のサンゴ礁と魚たち」の子供向けぬりえイラスト。太い線で幼児でも塗りやすく、色彩感覚や想像力を育む知育素材としておすすめです。",
+      "keywords": [
+        "ぬりえ 無料",
+        "子供 ぬりえ",
+        "海の生き物 ぬりえ",
+        "サンゴ礁"
+      ]
+    },
+    "image": "/coloring-pages/underwater-coral-reef-and-fish.svg",
+    "imageType": "svg",
+    "createdAt": "2027-01-01T19:12:49.552Z",
+    "id": "401"
+  },
+  {
     "slug": "snow-world-penguin-hot-spring",
     "title": "【無料ダウンロード】雪の世界ののんびりペンギン温泉ぬりえ",
     "description": "寒い雪景色の中で、温泉にゆっくり浸かってぽかぽか温まるペンギンさんの、心も体も癒やされるかわいい無料ぬりえです。幼児や子供が楽しく塗れる簡単で太い線画デザイン。",
